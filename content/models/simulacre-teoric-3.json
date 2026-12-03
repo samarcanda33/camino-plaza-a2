@@ -1,0 +1,572 @@
+[
+ {
+  "id": "T-M3-01",
+  "type": "teoric",
+  "topic": "t01",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quin organisme va elaborar i aprovar el setembre de 2016 l’Informe “Agenda 2030: transformar Catalunya, millorar el mon”.",
+  "options": [
+   "Consell Assessor per al Desenvolupament Sostenible (CADS).",
+   "Parlament de Catalunya.",
+   "Departament de Territori i Sostenibilitat.",
+   "Govern de la Generalitat de Catalunya."
+  ],
+  "answer": 0,
+  "explanation": "El CADS va ser qui va elaborar i aprovar l’informe “Agenda 2030: transformar Catalunya, millorar el món”. Aquest document va ser la base sobre la que s’elaborà el Pla Nacional per a la implementació de l’Agenda 2030 a Catalunya.",
+  "source": "Simulacre teòric 3 · pregunta 1",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-02",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria d’avaluació de polítiques públiques, quin d’aquests tipus d’avaluació només es pot fer ex-post?",
+  "options": [
+   "De necessitats.",
+   "Econòmica.",
+   "D’impacte.",
+   "D’implementació."
+  ],
+  "answer": 2,
+  "explanation": "L’avaluació de necessitats s’ha de fer sempre ex-ante perquè defineix el problema i qui el pateix; aquest anàlisi cal fer-lo abans de definir la política. Si no fem aquesta avaluació serà molt fàcil que després dissenyem malament la política perquè no podrem saber a qui afecta el problema ni l’haurem definit correctament. L’avaluació econòmica es pot fer tant ex-ante com ex-post. La de la implementació es pot fer tant in-itinere, el moment més convenient per fer-la, com ex-post. L’única que només es pot fer ex-post és la de l’impacte perquè no podrem calcular-lo fins que hagi acabat la intervenció i, a ser possible, hagi passat un cert temps.",
+  "source": "Simulacre teòric 3 · pregunta 2",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-03",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria d’avaluació econòmica de polítiques públiques, quin d’aquests no és un apartat de l’Informe d’Impacte Econòmic i Social?",
+  "options": [
+   "Resum executiu",
+   "Diagnosi de la situació.",
+   "Anàlisi financer.",
+   "Alternatives considerades."
+  ],
+  "answer": 2,
+  "explanation": "Totes les respostes són parts de l’Informe d’Impacte econòmic i Social (IIES) tret de l’anàlisi financer perquè l’IIES inclou una avaluació econòmica però no un anàlisi financer que es fa per calcular la rendibilitat d’una inversió privada.",
+  "source": "Simulacre teòric 3 · pregunta 3",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-04",
+  "type": "teoric",
+  "topic": "t04",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons la Llei 5/2020, quin canvi es va introduir en relació amb la naturalesa jurídica de les cartes de serveis?",
+  "options": [
+   "Van passar a tenir rang reglamentari.",
+   "Van passar a tenir rang de llei.",
+   "Van passar a ser obligatòries per a totes les administracions públiques.",
+   "Van perdre la naturalesa reglamentària."
+  ],
+  "answer": 3,
+  "explanation": "La Llei 5/2020 va modificar l’article 59 de la Llei 19/2014 i va eliminar el caràcter reglamentari de les cartes de serveis.",
+  "source": "Simulacre teòric 3 · pregunta 4",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-05",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "MASTER",
+  "context": "",
+  "question": "Si l’Administració tramita un procediment de lesivitat i no dicta la resolució en el termini màxim previst a l’article 107 Llei 39/2015, aquesta manca de resolució en termini comporta…",
+  "options": [
+   "Silenci administratiu estimatori.",
+   "Silenci administratiu desestimatori.",
+   "Caducitat del procediment.",
+   "Totes les respostes són incorrectes."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’art. 107.3 Llei 39/2015, si, un cop transcorregut el termini de sis mesos des de la iniciació del procediment, no s'ha declarat la lesivitat, es produeix la caducitat del procediment.",
+  "source": "Simulacre teòric 3 · pregunta 5",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-06",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la Llei 39/2015, quin és el termini per interposar un recurs extraordinari de revisió quan hi concorre com a motiu que en la resolució hagin influït essencialment documents o testimonis declarats falsos per una sentència judicial ferma, anterior o posterior a aquella resolució?",
+  "options": [
+   "3 mesos a comptar des de la data en què es va tenir coneixement dels documents o des que la sentència judicial va quedar ferma.",
+   "4 anys a comptar des de la data en què es va tenir coneixement dels documents o des que la sentència judicial va quedar ferma. .",
+   "1 mes a comptar des de la data en què es va tenir coneixement dels documents o des que la sentència judicial va quedar ferma.",
+   "3 anys a comptar des de la data en què es va tenir coneixement dels documents o des que la sentència judicial va quedar ferma."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’art. 125.2 Llei 39/2015, per al cas indicat a l’enunciat de la pregunta, el termini d’interposició és de 3 mesos a comptar del coneixement de la sentència judicial va quedar ferma.",
+  "source": "Simulacre teòric 3 · pregunta 6",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-07",
+  "type": "teoric",
+  "topic": "t06",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "D’acord amb la Llei 29/1998, de quin dels següents recursos judicials no coneix la Sala del contenciós administratiu del Tribunal Suprem?",
+  "options": [
+   "Recurs de cassació.",
+   "Recurs de revisió contra les resolucions del Tribunal de Comptes.",
+   "Recurs d'apel·lació contra sentències dels Jutjats contenciosos administratius.",
+   "Recurs de revisió contra sentències dels Tribunals Superiors de Justícia."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’art. 10 Llei 29/1998, el recurs d'apel·lació contra sentències dels Jutjats contenciosos administratius correspon als Tribunals Superiors de Justícia, no al Tribunal Suprem.",
+  "source": "Simulacre teòric 3 · pregunta 7",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-08",
+  "type": "teoric",
+  "topic": "t12",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "L’e-Valisa es caracteritza per:",
+  "options": [
+   "Permetre notificacions electròniques a la ciutadania amb evidència jurídica.",
+   "Ser l’eina de comunicació interna de la Generalitat amb justificant fidedigne de tramesa i recepció.",
+   "Substituir el sistema SIR.",
+   "No integrar-se amb el registre corporatiu."
+  ],
+  "answer": 1,
+  "explanation": "L’e-Valisa és l’eina corporativa de la Generalitat per dur a terme comunicacions internes, tramesa amb justificant de recepció i integració automàtica amb el registre corporatiu",
+  "source": "Simulacre teòric 3 · pregunta 8",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-09",
+  "type": "teoric",
+  "topic": "t08",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons la Llei 10/2001 d’arxius i gestió de documents, què és un fons documental?",
+  "options": [
+   "El conjunt de documents que es custodien en un arxiu històric.",
+   "El conjunt orgànic de documents generats o rebuts per una persona o entitat en l’exercici de les seves activitats.",
+   "El conjunt de documents electrònics d’una base de dades.",
+   "El conjunt de documents eliminats per l’Administració."
+  ],
+  "answer": 1,
+  "explanation": "La Llei 10/2001 defineix el fons documental com el conjunt orgànic de documents generats o rebuts per una persona física o jurídica en l’exercici de les seves funcions.",
+  "source": "Simulacre teòric 3 · pregunta 9",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-10",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb el que preveu l’article 62 de la Llei 9/2017, de contractes del sector públic (LCSP), els òrgans de contractació han de designar un responsable del contracte, que s’encarrega de…",
+  "options": [
+   "Fer un seguiment de l’execució i interlocutar entre l’òrgan de contractació i el contractista per garantir el bon fi del contracte.",
+   "Supervisar l’execució, i informar a l’òrgan de contractació sobre les instruccions necessàries que hauria de prendre per assegurar que la prestació del contracte es duu a terme correctament.",
+   "Supervisar l’execució, adoptar les decisions i dictar les instruccions necessàries per assegurar que la prestació del contracte es duu a terme correctament.",
+   "Dirimir sobre les controvèrsies produïdes en la fase d’execució del contracte, com a òrgan independent no-adscrit a cap Administració."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb el que preveu l’article 62 LCSP, els òrgans de contractació han de designar un responsable del contracte, que s’encarrega de supervisar l’execució, adoptar les decisions i dictar les instruccions necessàries per assegurar que la prestació del contracte es duu a terme correctament. El responsable pot ser una persona física o una persona jurídica, vinculada a l'ens, organisme o entitat contractant o aliena a aquest, i ajuda a prevenir o, en el seu cas, corregir les distorsions que es puguin produir durant l’execució dels contractes.",
+  "source": "Simulacre teòric 3 · pregunta 10",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-11",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "En matèria de contractació pública, en els contractes de subministrament de preus unitaris i tracte successiu:",
+  "options": [
+   "El contractista s'obliga a lliurar una pluralitat de béns de forma successiva i per preu unitari sense que la quantia total es defineixi amb exactitud al temps de celebrar el contracte, perquè els lliuraments estan subordinats a les necessitats de l'adquirent.",
+   "En el cas que, dins de la vigència del contracte, les necessitats reals siguin superiors a les estimades inicialment, caldrà tramitar la corresponent modificació contractual. A aquests efectes, la documentació que regeixi la licitació haurà de preveure la possibilitat que pugui modificar-se el contracte a conseqüència d'aquesta circumstància",
+   "S'ha d'aprovar un pressupost màxim de caràcter limitatiu fixant preus unitaris (es fixa el preu per cada unitat, i la quantitat es defineix en unitats màximes)",
+   "Es pot preveure la possibilitat d’incrementar el nombre d’unitats a subministrar fins a un 10% del preu del contracte, sense que sigui necessari tramitar la corresponent modificació contractual, sempre que així s’hagi previst al Plec."
+  ],
+  "answer": 3,
+  "explanation": "L’article 301.2 de la Llei 9/2017, de contractes del sector públic (LCSP), preveu la possibilitat d’incrementar el nombre d’unitats a subministrar fins a un 10% del preu del contracte, sense que sigui necessari tramitar la corresponent modificació contractual, sempre que així s’hagi previst al Plec de clàusules administratives particulars i s’hagi acreditat el corresponent finançament en l’expedient originari.",
+  "source": "Simulacre teòric 3 · pregunta 11",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-12",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "En matèria de contractació pública, quina de les següents afirmacions és correcte, pel que fa al règim jurídic aplicable als contractes administratius típics?",
+  "options": [
+   "Amb caràcter general, es regiran quant a la preparació, adjudicació, efectes i extinció, per la Llei 9/2017, de contractes del sector públic (LCSP) i les seves disposicions de desplegament. Supletòriament s’han d’aplicar les altres normes de dret administratiu.",
+   "Amb caràcter general, es regiran quant a la preparació, adjudicació, efectes i extinció, per la Llei 9/2017, de Contractes del Sector Públic (LCSP) i les seves disposicions de desplegament. Supletòriament s’han d’aplicar les altres normes de dret administratiu i, si no, les normes de dret privat.",
+   "Amb caràcter general, es regiran quant a la preparació, adjudicació, efectes i extinció, per la Llei 9/2017, de Contractes del Sector Públic (LCSP) i les seves disposicions de desplegament, sense possibilitat d’aplicació supletòria d’altres normes del dret administratiu.",
+   "Amb caràcter general, es regiran quant a la preparació, adjudicació, efectes i extinció, per les directives europees en matèria de contractació pública. Supletòriament, s’ha d’aplicar la Llei 9/2017, de Contractes del Sector Públic (LCSP) i la resta de normes de dret administratiu i, sinó, les normes de dret privat."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 25.2 de la LCSP, el règim jurídic aplicable als contractes administratius és respecte dels contractes administratius típics, quant a la preparació, adjudicació, efectes i extinció, per la LCSP i les seves disposicions de desplegament. Supletòriament s’han d’aplicar les altres normes de dret administratiu i, si no, les normes de dret privat.",
+  "source": "Simulacre teòric 3 · pregunta 12",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-13",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "D’acord amb la Llei 9/2017, de contractes del sector públic (LCSP), la durada dels contractes basats en un acord marc, amb caràcter general, és…",
+  "options": [
+   "5 anys.",
+   "Independent de la durada de l’acord marc i s'hi aplica el règim general de durada dels contractes de l’article 29 de la LCSP.",
+   "4 anys.",
+   "1 any."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 219.3 de la LCSP, la durada dels contractes basats en un acord marc és independent de la durada de l'acord marc, i es regeix pel que preveu l'article 29 de la LCSP, relatiu al termini de durada dels contractes i d'execució de la prestació, així com pels plecs reguladors de l'acord marc. Ara bé, només es poden adjudicar contractes basats en un acord marc durant la vigència de l'acord marc.",
+  "source": "Simulacre teòric 3 · pregunta 13",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-14",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "D’acord amb la Llei 9/2017, de Contractes del Sector Públic (LCSP) i pel que fa a la publicitat en la contractació menor, assenyala la resposta correcta:",
+  "options": [
+   "La publicació de la informació relativa als contractes menors s'ha de fer almenys trimestralment.",
+   "La informació a publicar per a aquest tipus de contractes serà el seu objecte, durada i l'import d'adjudicació.",
+   "La publicació de la informació relativa als contractes menors s'ha de fer almenys trimestralment en el Diari Oficial de la Unió Europea.",
+   "La publicació de la informació relativa als contractes menors s'ha de fer almenys semestralment."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 63.4 de la LCSP, quan es parla de la informació a publicar en el perfil del contractant, afirma: “La publicació de la informació relativa als contractes menors s'ha de fer almenys trimestralment. La informació a publicar per a aquest tipus de contractes serà, almenys, el seu objecte, durada, l'import d'adjudicació, inclòs l'impost sobre el valor afegit, i la identitat de l'adjudicatari, ordenant-se els contractes per la identitat de l’adjudicatari”.",
+  "source": "Simulacre teòric 3 · pregunta 14",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-15",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la normativa de contractes, què succeeix amb la garantia definitiva en els supòsits de modificacions del contracte?",
+  "options": [
+   "Únicament si varia el preu amb motiu de la modificació, la garantia definitiva s’ha de reajustar perquè guardi la deguda proporció amb el nou preu modificat. El contractista té un termini de 15 dies comptats des de la data en què se li notifica l'acord de modificació.",
+   "En qualsevol cas, la garantia definitiva s’ha de reajustar en un termini de 15 dies comptats des de la data en què se li notifica l'acord de modificació.",
+   "Si l’òrgan de contractació ho considera necessari, i varia el preu amb motiu de la modificació, la garantia definitiva es pot reajustar perquè guardi la deguda proporció amb el nou preu modificat. El contractista té un termini de 15 dies comptats des de la data en què se li notifica l'acord de modificació.",
+   "Totes les respostes anteriors són incorrectes."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l'article 122.3 de la Llei 9/2017, de Contractes del Sector Públic (LCSP), “Quan, com a conseqüència d'una modificació del contracte, experimenti variació el preu d'aquest, s'ha de reajustar la garantia perquè guardi la proporció deguda amb el nou preu modificat, en el termini de quinze dies comptats des de la data en què es notifiqui a l'empresari l'acord de modificació”.",
+  "source": "Simulacre teòric 3 · pregunta 15",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-16",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons la Llei 9/2017, de contractes del sector públic (LCSP), quan es presumeix que una entitat té \"vocació de mercat\" i, per tant, el seu conveni podria ser considerat contracte?",
+  "options": [
+   "Quan més del 50% de la seva activitat és pública.",
+   "Quan duu a terme en el mercat obert un percentatge igual o superior al 20% de les activitats de col·laboració.",
+   "Quan rep finançament de la Unió Europea.",
+   "No existeix tal presumpció a la llei actual."
+  ],
+  "answer": 1,
+  "explanation": "L'article 6 de la LCSP condiciona l'exclusió dels convenis al fet que les entitats no tinguin vocació de mercat, la qual es presumeix amb un llindar del 20%.",
+  "source": "Simulacre teòric 3 · pregunta 16",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-17",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de subvencions, quin instrument han de concretar els òrgans de les AP amb caràcter previ a l'establiment de les subvencions?",
+  "options": [
+   "Un pressupost de despeses corrents.",
+   "Un pla estratègic de subvencions.",
+   "Una memòria justificativa de la intervenció general.",
+   "Un conveni de col·laboració amb la Unió Europea."
+  ],
+  "answer": 1,
+  "explanation": "L'article 8 de la LGS i l'88.1 bis del TRLFPC exigeixen la concreció prèvia d'un pla estratègic que contingui objectius, costos i finançament.",
+  "source": "Simulacre teòric 3 · pregunta 17",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-18",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria de subvencions, no poden obtenir la condició de beneficiari les persones o entitats que…",
+  "options": [
+   "Tinguin més de 50 treballadors.",
+   "Hagin estat condemnades per sentència ferma per delictes de malversació o suborn.",
+   "Siguin d'una comunitat autònoma diferent a la concedent.",
+   "Hagin rebut ja altres subvencions en el mateix exercici pressupostari."
+  ],
+  "answer": 1,
+  "explanation": "L'article 13.2.a de la LGS estableix expressament la prohibició per a persones condemnades determinats delictes contra l'Administració Pública (prevaricació, suborn, malversació de cabals públics, tràfic d'influències, fraus i exaccions il·legals o delictes urbanístics).",
+  "source": "Simulacre teòric 3 · pregunta 18",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-19",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "MASTER",
+  "context": "",
+  "question": "Què disposa la legislació vigent sobre patrimoni de les administracions públiques, pel que fa a la publicitat possessòria?",
+  "options": [
+   "Que les administracions públiques han d’inscriure als registres corresponents els béns i drets del seu patrimoni, siguin demanials o patrimonials susceptibles d’inscripció.",
+   "Que no és necessari que les administracions públiques inscriguin als registres corresponents els béns i drets del seu patrimoni, siguin demanials o patrimonials susceptibles d’inscripció.",
+   "Que per imposició de la normativa de transparència és obligatori publicar als portals de transparència tota la informació sobre els béns demanials de les administracions públiques.",
+   "Totes les respostes són incorrectes."
+  ],
+  "answer": 0,
+  "explanation": "L’art. 36.1 Llei 33/2003, que té el caràcter de bàsic, disposa que les AP han d’inscriure als registres corresponents els béns i drets del seu patrimoni, siguin demanials o patrimonials susceptibles d’inscripció, així com tots els actes i contractes que puguin tenir accés als dits registres.",
+  "source": "Simulacre teòric 3 · pregunta 19",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-20",
+  "type": "teoric",
+  "topic": "t17",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Dins d’un contracte programa entre l’Administració (principal) i un ens públic (agent), el Marc Financer té com a funció principal:",
+  "options": [
+   "Establir exclusivament els indicadors de qualitat dels serveis públics.",
+   "Definir l’estructura organitzativa de l’ens públic i les seves unitats administratives.",
+   "Determinar els recursos econòmics i vincular el finançament als objectius i resultats previstos.",
+   "Regular el règim disciplinari del personal de l’ens públic."
+  ],
+  "answer": 2,
+  "explanation": "El marc financer del contracte programa és la part del document que estableix els recursos econòmics i la seva relació amb els objectius, activitats i resultats que l’ens públic es compromet a assolir davant l’Administració.",
+  "source": "Simulacre teòric 3 · pregunta 20",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-21",
+  "type": "teoric",
+  "topic": "t18",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Els Consellers de Comptes del Tribunal de Comptes:",
+  "options": [
+   "Seran designats per les Corts Generals, sis pel Congrés dels Diputats i sis pel Senat, mitjançant votació per majoria de tres cinquens de cadascuna de les Cambres, per un període de nou anys.",
+   "Seran designats pel Govern per un període de nou anys.",
+   "Seran designats per les Corts Generals, tres pel Congrés dels Diputats i tres pel Senat, mitjançant votació per majoria absoluta de cadascuna de les Cambres, per un període de nou anys.",
+   "Seran designats per les Corts Generals, sis pel Congrés dels Diputats i sis pel Senat, mitjançant votació per majoria absoluta de cadascuna de les Cambres, per un període de nou anys."
+  ],
+  "answer": 0,
+  "explanation": "L’article 30 de la Llei Orgànica, de 12 de maig, del Tribunal de Comptes disposa: “Els Consellers de Comptes seran designats per les Corts Generals, sis pel Congrés dels Diputats i sis pel Senat, mitjançant votació per majoria de tres cinquens de cadascuna de les Cambres, per un període de nou anys.",
+  "source": "Simulacre teòric 3 · pregunta 21",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-22",
+  "type": "teoric",
+  "topic": "t18",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de personal, quina afirmació sobre l’estructura organitzativa és correcta?",
+  "options": [
+   "Només indica els noms dels responsables.",
+   "Defineix jerarquies, unitats funcionals i responsabilitats.",
+   "Serveix únicament per establir llocs interins.",
+   "No és vinculant per distribuir funcions."
+  ],
+  "answer": 1,
+  "explanation": "L’estructura organitzativa serveix per jerarquitzar i distribuir funcions i responsabilitats dins de les unitats, no només per nomenaments.",
+  "source": "Simulacre teòric 3 · pregunta 22",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-23",
+  "type": "teoric",
+  "topic": "t19",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina modificació de la RLT requereix informe previ del Departament de Funció Pública?",
+  "options": [
+   "Incorporació d’un lloc temporal.",
+   "Modificació estructural de nivells de destinació.",
+   "Assignació de permisos dins del mateix lloc.",
+   "Substitució d’un interí per eventual."
+  ],
+  "answer": 1,
+  "explanation": "Les modificacions de la Relació de Llocs de Treball que afecten aspectes estructurals, com ara la creació, modificació o supressió de llocs, o bé canvis en els nivells de complement de destinació o específic, requereixen necessàriament l’actuació formal dels òrgans competents i l’informe previ del Departament de Funció Pública, ja que l’article 31 del Decret legislatiu 1/1997 estableix que qualsevol variació en el nombre de llocs, en els complements de destinació o específic, o en la valoració dels llocs, ha de ser aprovada pel Govern (o per la Comissió Tècnica de la Funció Pública si hi ha delegació). Això es reforça amb l’article 32 del mateix Decret, que preveu que tota creació, modificació o supressió de llocs de treball s’ha d’instrumentar mitjançant una modificació de la RLT. En conseqüència, només les modificacions estructurals, com la modificació dels nivells de destinació, requereixen aquest procediment formal. Per contra, els ajustos no estructurals o temporals, com reforços o substitucions, no modifiquen la RLT i per tant no necessiten informe previ.",
+  "source": "Simulacre teòric 3 · pregunta 23",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-24",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "La reducció de jornada per cura de familiar amb discapacitat:",
+  "options": [
+   "Pot ser d’un terç, amb 80% de retribució.",
+   "Sempre 50% de jornada, amb 50% de salari.",
+   "Només per fills menors de 6 anys.",
+   "No es reconeix a pares."
+  ],
+  "answer": 0,
+  "explanation": "La reducció de jornada per cura de familiar amb discapacitat és un dret de conciliació previst per la Llei 8/2006, que estableix que quan un funcionari ha de tenir cura d’un familiar amb una discapacitat igual o superior al 65%, pot sol·licitar una reducció d’un terç de la jornada, percebent el 80% de les retribucions. Aquesta reducció no es limita als fills ni a menors, sinó que s’aplica a qualsevol familiar fins al segon grau, sempre que compleixi els requisits legals. La norma defineix aquesta modalitat com una mesura de conciliació que permet ajustar la jornada laboral sense perdre completament les retribucions, diferenciant-la tant de la reducció ordinària com d’altres modalitats de permisos(Article 5 de la Llei 8/2006, de mesures de conciliació de la vida personal, familiar i laboral).",
+  "source": "Simulacre teòric 3 · pregunta 24",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-25",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Respecte a la determinació de la jornada i els horaris, indica l’opció correcta:",
+  "options": [
+   "Correspon exclusivament als empleats públics mitjançant acord individual.",
+   "És competència de l’Administració, sense cap intervenció de la negociació col·lectiva.",
+   "És fixada per l’Administració, sense perjudici de la negociació en les meses corresponents.",
+   "Depèn únicament del que estableixin els convenis col·lectius."
+  ],
+  "answer": 2,
+  "explanation": "La determinació de jornada i horaris és competència de l’Administració, amb participació sindical a través de la negociació col·lectiva, segons arts. 36 i 47 de l’EBEP.",
+  "source": "Simulacre teòric 3 · pregunta 25",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-26",
+  "type": "teoric",
+  "topic": "t21",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina de les següents retribucions està vinculada a la progressió professional del funcionari dins del sistema de carrera administrativa?",
+  "options": [
+   "Complement de destinació.",
+   "Complement de productivitat.",
+   "Complement específic.",
+   "Gratificacions per serveis extraordinaris."
+  ],
+  "answer": 0,
+  "explanation": "El complement de destinació és la retribució complementària vinculada directament a la progressió en la carrera administrativa, ja que la seva quantia depèn del nivell del lloc de treball que ocupa el funcionari. Segons l’article 24 del TREBEP, la determinació de les retribucions complementàries s’estableix atenent “la progressió assolida pel funcionari dins el sistema de carrera administrativa”. A més, l’article 103.1.a del Decret legislatiu 1/1997 especifica que aquest complement correspon al nivell del lloc de treball classificat, reforçant el seu caràcter de retribució vinculada a l’evolució professional i al grau personal consolidat. Així, el complement de destinació constitueix el mecanisme retributiu que reflecteix el progrés en responsabilitat, funcions i posició dins l’estructura administrativa.",
+  "source": "Simulacre teòric 3 · pregunta 26",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-27",
+  "type": "teoric",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina situació administrativa comporta reserva del lloc de treball?",
+  "options": [
+   "Excedència voluntària per interès particular.",
+   "Excedència voluntària general.",
+   "Suspensió ferma.",
+   "Serveis especials."
+  ],
+  "answer": 3,
+  "explanation": "Els serveis especials comporten reserva de lloc i antiguitat, diferenciant-se d’altres situacions administratives, segons art. 87 del TREBEP.",
+  "source": "Simulacre teòric 3 · pregunta 27",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-28",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de règim disciplinari del personal funcionari, la responsabilitat en la gestió dels serveis pot ser:",
+  "options": [
+   "Exclusivament política.",
+   "Disciplinària, civil o penal segons el cas.",
+   "Inexistent en l’Administració.",
+   "Limitada als càrrecs electes."
+  ],
+  "answer": 1,
+  "explanation": "La responsabilitat en la gestió dels serveis pot ser disciplinària, civil o penal segons la conducta, segons el TREBEP i Llei 40/2015.",
+  "source": "Simulacre teòric 3 · pregunta 28",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-29",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MASTER",
+  "context": "",
+  "question": "En el Protocol d’assetjament sexual de la Generalitat de 2023, quin és el contingut mínim obligatori que ha d’incloure l’informe que emet la subdirecció general instructora després de la investigació?",
+  "options": [
+   "La identificació de les persones sol·licitants i presumptament assetjadores, la descripció detallada dels fets, les proves i la metodologia emprada, la valoració tècnica dels indicis, els resultats de la investigació i la proposta de mesures correctores o d’inici d’expedient disciplinari, incloent-hi totes les actuacions justificades durant el procés.",
+   "Un resum genèric del clima laboral del centre de treball, una descripció superficial dels fets sense necessitat de detallar proves, una recomanació sobre possible mediació i una valoració preliminar sense obligació de proposar mesures concretes.",
+   "Un informe exclusivament psicològic elaborat per personal tècnic extern, centrat en l’impacte emocional de la situació i en les recomanacions terapèutiques adients, però sense necessitat d’analitzar proves ni fets, ni tampoc de suggerir mesures administratives.",
+   "Una valoració informal dels testimonis obtinguts, un resum de les opinions de les parts implicades i una proposta de derivació del cas a l’òrgan de govern sense necessitat d’acreditar indicis ni justificar el criteri de decisió."
+  ],
+  "answer": 0,
+  "explanation": "El Protocol de 2023 exigeix un informe complet, detallat i metòdic que acrediti la identificació de les parts, la descripció precisa dels fets, la metodologia investigadora, l’anàlisi tècnica dels indicis i les propostes de mesures, en aplicació del principi de diligència deguda i del marc normatiu que protegeix la dignitat i la integritat de les persones treballadores.",
+  "source": "Simulacre teòric 3 · pregunta 29",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M3-30",
+  "type": "teoric",
+  "topic": "t24",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "D’acord amb l’Acord GOV/146/2023, la cita prèvia:",
+  "options": [
+   "Només es pot establir per millorar l’atenció i no pot tenir caràcter obligatori.",
+   "Té caràcter obligatori per accedir als serveis presencials.",
+   "Només es pot concertar digitalment.",
+   "És competència exclusiva del CTTI."
+  ],
+  "answer": 0,
+  "explanation": "L’Acord GOV/146/2023 estableix que la cita prèvia únicament es pot establir per millorar l’atenció i en cap cas pot ser obligatòria.",
+  "source": "Simulacre teòric 3 · pregunta 30",
+  "origin": "model",
+  "status": "revisada"
+ }
+]

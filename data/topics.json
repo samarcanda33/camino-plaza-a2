@@ -1,0 +1,303 @@
+{
+ "version": 1,
+ "topics": [
+  {
+   "id": "t00",
+   "num": "0",
+   "title": "L'arquitectura de la Generalitat (síntesi transversal)",
+   "short": "Arquitectura Generalitat",
+   "block": "Transversal"
+  },
+  {
+   "id": "t01",
+   "num": "1",
+   "title": "L'Agenda 2030 a Catalunya: ODS i reptes",
+   "short": "Agenda 2030",
+   "block": "Part comuna",
+   "videos": [
+    {
+     "label": "Tema 1",
+     "youtube": "VNHJk2se_hQ"
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "num": "2-3",
+   "title": "Avaluació de polítiques públiques",
+   "short": "Avaluació polítiques",
+   "block": "Part comuna",
+   "videos": [
+    {
+     "label": "Tema 2",
+     "youtube": "zk-pZqKRuAY"
+    },
+    {
+     "label": "Tema 3",
+     "youtube": "xV28jnK7qXI"
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "num": "4",
+   "title": "Cartes de serveis i indicadors",
+   "short": "Cartes de serveis",
+   "block": "Part comuna",
+   "videos": [
+    {
+     "label": "Tema 4",
+     "youtube": "IKqtosIcDUE"
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "num": "5",
+   "title": "La revisió dels actes en via administrativa",
+   "short": "Revisió d'actes",
+   "block": "Dret administratiu",
+   "videos": [
+    {
+     "label": "Tema 5",
+     "youtube": "7PcTl-2k5og"
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "num": "6",
+   "title": "El control jurisdiccional de l'Administració pública",
+   "short": "Contenciós administratiu",
+   "block": "Dret administratiu",
+   "videos": [
+    {
+     "label": "Tema 6",
+     "youtube": "NPH_jddmaOY"
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "num": "7",
+   "title": "Les eines de tramitació electrònica a Catalunya",
+   "short": "Tramitació electrònica",
+   "block": "Administració digital",
+   "videos": [
+    {
+     "label": "Tema 7",
+     "youtube": "I79ClmGmb_I"
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "num": "8",
+   "title": "Gestió general dels documents administratius",
+   "short": "Gestió documental",
+   "block": "Administració digital",
+   "videos": [
+    {
+     "label": "Tema 8",
+     "youtube": "e-KrqU4iWjE"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "num": "9-11",
+   "title": "Contractació pública (part I)",
+   "short": "Contractació I",
+   "block": "Gestió econòmica",
+   "videos": [
+    {
+     "label": "Temes 9 a 13",
+     "youtube": "JGCgnOhUfoI"
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "num": "12-13",
+   "title": "Contractació pública (part II)",
+   "short": "Contractació II",
+   "block": "Gestió econòmica",
+   "videos": [
+    {
+     "label": "Temes 9 a 13",
+     "youtube": "JGCgnOhUfoI"
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "num": "14",
+   "title": "Els convenis",
+   "short": "Convenis",
+   "block": "Gestió econòmica",
+   "videos": [
+    {
+     "label": "Tema 14",
+     "youtube": "ybWUAM4WrTE"
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "num": "15",
+   "title": "Les subvencions",
+   "short": "Subvencions",
+   "block": "Gestió econòmica",
+   "videos": [
+    {
+     "label": "Tema 15",
+     "youtube": "y-f29lY-4Ak"
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "num": "16",
+   "title": "El patrimoni públic i l'expropiació forçosa",
+   "short": "Patrimoni i expropiació",
+   "block": "Gestió econòmica",
+   "videos": [
+    {
+     "label": "Tema 16",
+     "youtube": "1NO60WC6WkA"
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "num": "17",
+   "title": "Pressupostos per programes",
+   "short": "Pressupostos",
+   "block": "Gestió econòmica",
+   "videos": [
+    {
+     "label": "Tema 17",
+     "youtube": "laG0BG3zPp0"
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "num": "18",
+   "title": "Control, supervisió i fiscalització de les finances de la Generalitat",
+   "short": "Control financer",
+   "block": "Gestió econòmica",
+   "videos": [
+    {
+     "label": "Tema 18",
+     "youtube": "UW5NJZxlQrQ"
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "num": "19",
+   "title": "Òrgans competents i estructura de personal",
+   "short": "Òrgans de personal",
+   "block": "Recursos humans",
+   "videos": [
+    {
+     "label": "Tema 19",
+     "youtube": "LpxtzBthmLQ"
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "num": "20",
+   "title": "Condicions de treball, conciliació, permisos i incapacitat temporal",
+   "short": "Permisos i IT",
+   "block": "Recursos humans",
+   "videos": [
+    {
+     "label": "Tema 20",
+     "youtube": "ftxWkEJ-PTA"
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "num": "21",
+   "title": "Retribucions i indemnitzacions per raó del servei",
+   "short": "Retribucions",
+   "block": "Recursos humans",
+   "videos": [
+    {
+     "label": "Tema 21",
+     "youtube": "TTTEmNxx46o"
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "num": "22",
+   "title": "Registre general de personal. Situacions administratives",
+   "short": "Situacions administratives",
+   "block": "Recursos humans",
+   "videos": [
+    {
+     "label": "Tema 22",
+     "youtube": "KGsHVpHmf6g"
+    }
+   ]
+  },
+  {
+   "id": "t23",
+   "num": "23",
+   "title": "Competències en matèria de seguretat i salut en el treball",
+   "short": "Seguretat i salut",
+   "block": "Recursos humans",
+   "videos": [
+    {
+     "label": "Tema 23",
+     "youtube": "ZNk0me5nA0k"
+    }
+   ]
+  },
+  {
+   "id": "t24",
+   "num": "24",
+   "title": "El model d'atenció ciutadana",
+   "short": "Atenció ciutadana",
+   "block": "Administració digital",
+   "videos": [
+    {
+     "label": "Tema 24",
+     "youtube": "cqgSVHvc3aE"
+    }
+   ]
+  },
+  {
+   "id": "t25",
+   "num": "25",
+   "title": "La interoperabilitat a les administracions públiques",
+   "short": "Interoperabilitat",
+   "block": "Administració digital",
+   "videos": [
+    {
+     "label": "Tema 25",
+     "youtube": "0RXMRD3efrc"
+    }
+   ]
+  },
+  {
+   "id": "t26",
+   "num": "26",
+   "title": "Identificació i signatura electròniques",
+   "short": "Identificació i signatura",
+   "block": "Administració digital",
+   "videos": [
+    {
+     "label": "Tema 26",
+     "youtube": "9KtACLoOMFw"
+    }
+   ]
+  }
+ ],
+ "playlist": "https://www.youtube.com/playlist?list=PLFfrsuSO2JB4"
+}

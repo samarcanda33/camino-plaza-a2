@@ -1,0 +1,762 @@
+[
+ {
+  "id": "P-M2-01",
+  "type": "practic",
+  "topic": "t01",
+  "level": "MASTER",
+  "context": "Des de fa uns mesos heu començat a treballar com a tècnic/a superior a un departament de la Generalitat, i us trobeu que heu de resoldre les situacions i/o consultes següents:",
+  "question": "Treballes al Gabinet Tècnic del Departament de Territori, Habitatge i Transició ecològica i has de fer el seguiment del compliment dels compromisos del Pla nacional per a la implementació de l’Agenda 2030 adquirits pel teu Departament. Quin d’aquests compromisos no correspon a l’ODS 6: Garantir la disponibilitat i una gestió sostenible de l’aigua i el sanejament per a totes les persones?",
+  "options": [
+   "Impulsar la implantació de Plans de Seguretat del Sanejament o eines similars per aconseguir que el 40 % dels casos de reutilització d’aigua residual regenerada els tinguin implantats.",
+   "Conèixer a fons les característiques dels sòls agrícoles de Catalunya.",
+   "Promoure l’accés i ús sostenible, inclusiu i equitatiu dels recursos naturals, vetllant per la conservació de la biodiversitat i els serveis ambientals.",
+   "Millorar la competitivitat i sostenibilitat de les explotacions agràries de secà en zones amb limitacions climàtiques per incrementar la productivitat i la viabilitat de les produccions en zones semiàrides."
+  ],
+  "answer": 1,
+  "explanation": "La resposta b) correspon a un compromís del Pla nacional per a la implementació de l’Agenda 2030 a Catalunya de l’ODS 2: Posar fi a la fam, assolir la seguretat alimentària i la millora de la nutrició, i promoure l’agricultura sostenible però no a cap compromís del Pla nacional corresponent a l’ODS 6.",
+  "source": "Simulacre pràctic 2 · pregunta 1",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-02",
+  "type": "practic",
+  "topic": "t04",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En el teu departament es volen establir compromisos de qualitat comuns per tots els centres del departament que presten un mateix servei descentralitzat. Quin instrument es pot utilitzar?",
+  "options": [
+   "Carta base de serveis.",
+   "Pla estratègic departamental.",
+   "Catàleg de procediments.",
+   "Pla director sectorial."
+  ],
+  "answer": 0,
+  "explanation": "La normativa sobre cartes de serveis preveu que quan un servei es presta mitjançant xarxes de centres es puguin aprovar cartes base de serveis, que estableixen els estàndards mínims comuns de qualitat per a tots els centres que integren la xarxa.",
+  "source": "Simulacre pràctic 2 · pregunta 2",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-03",
+  "type": "practic",
+  "topic": "t04",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El teu departament vol incorporar indicadors per mesurar el compliment dels estàndards de qualitat. En una reunió sobre això, el teu superior et pregunta quina és la seva finalitat principal dels indicadors. Li contestes el següent:",
+  "options": [
+   "Controlar el pressupost.",
+   "Mesurar l’aplicació dels estàndards de qualitat del servei.",
+   "Controlar el personal.",
+   "Determinar sancions administratives."
+  ],
+  "answer": 1,
+  "explanation": "Els indicadors de qualitat permeten avaluar el grau de compliment dels estàndards de qualitat declarats en la carta de serveis.",
+  "source": "Simulacre pràctic 2 · pregunta 3",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-04",
+  "type": "practic",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "La unitat administrativa en la que treballes té coneixement que es va atorgar una subvenció fa 3 anys a una entitat. L'acte és favorable per a l'entitat, però conté un vici d'anul·labilitat. Què ha de fer l'Administració per anul·lar-lo?",
+  "options": [
+   "Declarar la nul·litat d'ofici directament.",
+   "Revocar l'acte per motius d'oportunitat.",
+   "Tramitar la declaració de lesivitat per a l'interès públic i posteriorment impugnar-lo judicialment.",
+   "Rectificar l'error material segons l'article 109.2."
+  ],
+  "answer": 2,
+  "explanation": "Els actes favorables que són anul·lables no poden ser anul·lats directament per l'Administració; cal una declaració de lesivitat prèvia a la impugnació judicial, que s'ha de fer abans dels 4 anys (art. 107 Llei 39/2015).",
+  "source": "Simulacre pràctic 2 · pregunta 4",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-05",
+  "type": "practic",
+  "topic": "t05",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "A la unitat on treballes una persona t’explica que ha rebut la notificació d’una resolució sancionadora en la que s’indica que no posa fi a la via administrativa, i et pregunta quin recurs pertoca presentar abans d’anar a la via judicial?",
+  "options": [
+   "Recurs potestatiu de reposició.",
+   "Recurs extraordinari de revisió.",
+   "Recurs d'alçada.",
+   "Reclamació econòmica administrativa, al tenir contingut econòmic."
+  ],
+  "answer": 2,
+  "explanation": "El recurs d'alçada és preceptiu per exhaurir la via administrativa quan l'acte no hi posa fi (art. 121 Llei 39/2015).",
+  "source": "Simulacre pràctic 2 · pregunta 5",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-06",
+  "type": "practic",
+  "topic": "t06",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "A la unitat on treballes es rep una notificació del secretari judicial d’un òrgan judicial, amb la qual reclama a la teva unitat la remissió d'un expedient administratiu per haver-se interposat un recurs contenciós. Quin és el termini màxim que tens per enviar-lo?",
+  "options": [
+   "10 dies.",
+   "15 dies.",
+   "20 dies.",
+   "Un mes."
+  ],
+  "answer": 2,
+  "explanation": "Segons l'article 48 de la Llei 29/1998, l'expedient administratiu s'ha de remetre a l'òrgan judicial en el termini de 20 dies.",
+  "source": "Simulacre pràctic 2 · pregunta 6",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-07",
+  "type": "practic",
+  "topic": "t06",
+  "level": "MASTER",
+  "context": "",
+  "question": "En el teu departament s’havia adjudicat una subvenció a una associació per mitjà d’un conveni signat per ambdues parts. Un cop arribat el termini indicat per efectuar el pagament, el departament no compleix la seva obligació. Un representant de l’associació et pregunta quines accions pot exercir, i li contestes el següent:",
+  "options": [
+   "Pot interposar directament recurs contenciós administratiu, atès que en matèria de subvencions tots els actes dictats posen fi a la via administrativa.",
+   "Ha de reclamar el pagament davant el departament, i un cop transcorreguts 3 mesos sense rebre el pagament, pot interposar recurs contenciós contra la inactivitat administrativa.",
+   "Ha de reclamar el pagament davant el departament, i un cop transcorreguts 3 mesos sense rebre el pagament, pot entendre desestimada per silenci la reclamació i ja pot interposar recurs contenciós contra aquest silenci.",
+   "Ha de reclamar el pagament davant el departament, i un cop transcorregut 1 mes sense rebre el pagament, pot entendre desestimada per silenci la reclamació i ja pot interposar recurs contenciós contra aquest silenci."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’art. 29.1 Llei 29/1998, la inactivitat impugnable es produeix quan l’Administració està obligada a fer una prestació concreta a favor d’una o diverses persones determinades, ja sigui en virtut d’una disposició que no requereix actes d’aplicació, o en virtut d’un acte, contracte o conveni administratiu. Davant aquest supòsit, les persones que tinguin dret a rebre aquesta prestació, poden reclamar de l’Administració el compliment de l’obligació. Transcorreguts 3 mesos des que els interessats amb dret a la prestació van presentar aquesta reclamació, si l’Administració continua sense complir la seva obligació, poden interposar recurs contenciós contra la inactivitat administrativa.",
+  "source": "Simulacre pràctic 2 · pregunta 7",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-08",
+  "type": "practic",
+  "topic": "t12",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En l’exercici de les teves funcions, necessites enviar un document intern a un altre departament i vols que en quedi constància fidedigna de la tramesa i recepció. Quina eina és la més adequada?",
+  "options": [
+   "Correu electrònic corporatiu amb confirmació de lectura.",
+   "e-Valisa.",
+   "e-Notum.",
+   "e-Tauler."
+  ],
+  "answer": 1,
+  "explanation": "L'e-Valisa permet enviar documentació electrònica dins l'Administració deixant constància fidedigna de la tramesa.",
+  "source": "Simulacre pràctic 2 · pregunta 8",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-09",
+  "type": "practic",
+  "topic": "t08",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Un expedient administratiu que es tramita a la teva unitat ha finalitzat la seva tramitació i deixa de ser necessari per a la unitat administrativa. Davant això, el teu superior et demana per l’actuació que s’ha de dur a terme, i li dius que…",
+  "options": [
+   "Transferir-lo a l’arxiu central administratiu del departament corresponent.",
+   "Transferir-lo a l’arxiu central administratiu del departament de Cultura.",
+   "Transferir-lo directament a l’arxiu històric.",
+   "Publicar-lo al portal de transparència."
+  ],
+  "answer": 0,
+  "explanation": "Quan acaba la tramitació, els expedients es transfereixen a l’arxiu central administratiu del departament corresponent.",
+  "source": "Simulacre pràctic 2 · pregunta 9",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-10",
+  "type": "practic",
+  "topic": "t08",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes en una unitat administrativa d’un departament de la Generalitat. Tens expedients tancats fa 3 anys, que encara consultes habitualment perquè hi ha actuacions relacionades. On s’han de custodiar aquests expedients segons el sistema de gestió documental?",
+  "options": [
+   "A l’arxiu central administratiu.",
+   "A l’arxiu nacional de Catalunya.",
+   "A l’arxiu històric.",
+   "A l’arxiu de gestió de la unitat administrativa."
+  ],
+  "answer": 3,
+  "explanation": "Els documents es troben en fase activa mentre tenen vigència administrativa i ús habitual. Durant aquesta fase es custodien als arxius de gestió de les unitats administratives, fins que finalitza la tramitació i deixen de ser necessaris per a l’activitat ordinària.",
+  "source": "Simulacre pràctic 2 · pregunta 10",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-11",
+  "type": "practic",
+  "topic": "t09",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes al Departament de Territori de la Generalitat de Catalunya, a la unitat de contractació. El departament vol licitar alguns contractes menors de subministrament de material de neteja. En els contractes menors de la Generalitat, l’òrgan de contractació és habitualment:",
+  "options": [
+   "El conseller o consellera.",
+   "El Govern de la Generalitat.",
+   "El secretari o secretària general del departament.",
+   "La mesa de contractació."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’article 45.1 de la Llei 16/2008, del 23 de desembre, de mesures fiscals i financeres preveu que en l’Administració de la Generalitat, l’adjudicació dels contractes menors correspon als secretaris generals dels departaments.",
+  "source": "Simulacre pràctic 2 · pregunta 11",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-12",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament de Salut vol licitar un contracte de subministrament d’equipament mèdic. Durant la valoració de les ofertes presentades en la licitació, la mesa de contractació detecta que una de les proposicions podria ser anormalment baixa. En aquest cas, la mesa ha de:",
+  "options": [
+   "Excloure automàticament l’oferta.",
+   "Formular una proposta de qualificació d’oferta anormalment baixa i tramitar el procediment contradictori corresponent.",
+   "Adjudicar el contracte directament a aquesta empresa.",
+   "Suspendre la licitació de manera definitiva."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 149.2 i 4 de la LCSP, correspon a la mesa de contractació identificar les ofertes anormals i tramitar la peça separada de justificació.",
+  "source": "Simulacre pràctic 2 · pregunta 12",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-13",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament d’Educació de la Generalitat de Catalunya preveu diverses actuacions per millorar les instal·lacions d’un institut públic. Per aquest motiu, decideix licitar la construcció d’un nou pavelló esportiu dins del recinte escolar. Durant la preparació del contracte del pavelló esportiu, el Departament analitza si és necessari disposar d’un projecte d’obres abans de licitar el contracte. En relació amb aquesta qüestió, és correcte afirmar que:",
+  "options": [
+   "El projecte d’obres és preceptiu amb caràcter general en els contractes d’obres.",
+   "Només és necessari si així ho estableix la normativa sectorial d’arquitectura.",
+   "Només és necessari si l’obra supera els 5 milions d’euros.",
+   "El projecte només és necessari en concessions d’obra."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 13 de la LCSP, el contracte d’obres té com a característica habitual que la seva execució requereix la tramitació i aprovació prèvia d’un projecte d’obres.",
+  "source": "Simulacre pràctic 2 · pregunta 13",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-14",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "Durant la preparació d’un contracte per a la construcció del nou edifici de laboratoris clínics, el Departament de Salut analitza quines característiques han de reunir les obres objecte d’un contracte d’obres. En aquest sentit, es recorda que la normativa de contractació pública estableix que les obres que constitueixen l’objecte del contracte han de reunir determinades condicions relatives a la seva funcionalitat. En relació amb aquesta qüestió, és correcte afirmar que:",
+  "options": [
+   "Les obres poden referir-se indistintament a béns mobles o immobles.",
+   "Les obres han de consistir en actuacions de manteniment ordinari d’instal·lacions.",
+   "Les obres han de constituir el resultat d’un conjunt de treballs destinats a complir una funció econòmica o tècnica.",
+   "Les obres només poden consistir en actuacions de reforma d’edificis existents."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’article 13 de la LCSP, una obra és el resultat d’un conjunt de treballs de construcció o enginyeria civil destinat a complir una funció econòmica o tècnica.",
+  "source": "Simulacre pràctic 2 · pregunta 14",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-15",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament d’Interior de la Generalitat de Catalunya inicia un procediment de licitació per contractar el subministrament de sistemes de comunicació mòbil per als vehicles policials. L’expedient de contractació es tramita íntegrament per mitjans electrònics utilitzant el Gestor electrònic d’expedients de contractació (GEEC). L’anunci de licitació i la documentació del contracte es publiquen a la Plataforma de Serveis de Contractació Pública (PSCP). En relació amb aquesta plataforma, és correcte afirmar que:",
+  "options": [
+   "Serveix exclusivament per gestionar expedients interns de contractació.",
+   "Constitueix el portal central d’informació de les licitacions del sector públic català.",
+   "Només poden accedir-hi els òrgans de contractació.",
+   "Només s’hi publiquen contractes harmonitzats."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 347 de la LCSP, les plataformes de contractació serveixen per donar publicitat a les licitacions i als resultats dels contractes, constituint un punt central d’informació.",
+  "source": "Simulacre pràctic 2 · pregunta 15",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-16",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament de Cultura de la Generalitat de Catalunya vol licitar un contracte per al subministrament i instal·lació d’equipament audiovisual per a diversos museus públics. L’òrgan de contractació decideix dividir el contracte en diversos lots per facilitar la participació de petites i mitjanes empreses. En relació amb aquesta decisió, és correcte afirmar que:",
+  "options": [
+   "La divisió en lots està prohibida en la contractació pública.",
+   "La divisió en lots és la regla general sempre que la naturalesa del contracte ho permeti.",
+   "Només es pot dividir en lots en contractes d’obres.",
+   "Només es pot dividir en lots si ho sol·liciten els licitadors."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 99.3 de la LCSP, sempre que la naturalesa del contracte ho permeti s’ha de preveure la divisió en lots, i cal justificar la decisió de no dividir-lo.",
+  "source": "Simulacre pràctic 2 · pregunta 16",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-17",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament de Territori vol licitar un contracte per al manteniment i actualització de sistemes informàtics de gestió del transport públic. En relació amb la presentació de proposicions per part dels licitadors, és correcte afirmar que:",
+  "options": [
+   "Cada licitador pot presentar diverses proposicions diferents.",
+   "Les proposicions són públiques des del moment de la seva presentació.",
+   "Les proposicions tenen caràcter secret fins al moment de la seva obertura.",
+   "Només poden presentar proposicions les empreses espanyoles."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’article 139 de la LCSP, les proposicions tenen caràcter secret fins al moment de l’obertura.",
+  "source": "Simulacre pràctic 2 · pregunta 17",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-18",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament d’Educació ha licitat un contracte per al subministrament de dispositius digitals per a centres educatius públics. Durant l’execució del contracte, l’empresa adjudicatària manifesta la seva intenció de subcontractar part del subministrament dels dispositius digitals amb una altra empresa especialitzada en equips informàtics. En relació amb la subcontractació en els contractes del sector públic, és correcte afirmar que:",
+  "options": [
+   "La subcontractació està prohibida en tots els contractes públics.",
+   "El contractista pot subcontractar part de l’execució del contracte, sempre que es compleixin les condicions establertes en els plecs i en la normativa aplicable.",
+   "Només es pot subcontractar amb autorització del responsable del contracte.",
+   "La subcontractació només és possible en contractes d’obres."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 215 de la LCSP, el contractista pot subcontractar part de la prestació, sempre que es compleixin les condicions previstes en els plecs i en la normativa.",
+  "source": "Simulacre pràctic 2 · pregunta 18",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-19",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament d’Acció Climàtica de la Generalitat de Catalunya vol licitar un contracte per al subministrament de sensors ambientals per monitoritzar la qualitat de l’aire en diversos municipis. Abans d’iniciar la licitació, el departament decideix realitzar consultes preliminars del mercat per conèixer les solucions tecnològiques disponibles. En relació amb la participació d’empreses en les consultes preliminars del mercat…",
+  "options": [
+   "Les empreses que participen queden excloses de la licitació posterior.",
+   "Les empreses que participen només poden presentar ofertes si ho autoritza l’òrgan de contractació.",
+   "La participació en les consultes preliminars no exclou cap empresa de la licitació posterior.",
+   "Les empreses participants tenen preferència en l’adjudicació."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’article 115.3 de la LCSP, la participació en consultes preliminars no exclou les empreses de la licitació, però l’òrgan de contractació ha d’adoptar mesures per garantir que la seva participació compleix amb els principis d’igualtat i transparència.",
+  "source": "Simulacre pràctic 2 · pregunta 19",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-20",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament de Justícia vol licitar un contracte per al servei de manteniment dels sistemes informàtics dels jutjats de Catalunya. Durant la preparació del contracte de manteniment dels sistemes informàtics dels jutjats, els tècnics del Departament de Justícia revisen el contingut dels plecs de clàusules administratives particulars per assegurar que inclouen tots els elements necessaris per a la licitació. Entre altres qüestions, aquest document ha de determinar diversos aspectes essencials del procediment. Quin dels següents elements és propi del contingut dels plecs de clàusules administratives particulars?",
+  "options": [
+   "Les característiques tècniques detallades del servei informàtic.",
+   "Els criteris d’adjudicació que s’utilitzaran, així com la seva justificació.",
+   "L’existència de crèdit suficient.",
+   "El disseny dels sistemes informàtics dels jutjats."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 122 de la LCSP, els plecs de clàusules administratives particulars estableixen les condicions jurídiques i econòmiques del contracte, incloent-hi els criteris d’adjudicació.",
+  "source": "Simulacre pràctic 2 · pregunta 20",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-21",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament de Salut de la Generalitat de Catalunya ha adjudicat un contracte de subministrament d’equipament mèdic per a diversos hospitals públics. El contracte es va formalitzar fa tres mesos. Durant l’execució del contracte, el departament detecta que cal augmentar el nombre d’equips a subministrar a causa d’un increment imprevist de l’activitat assistencial. Els plecs del contracte de subministrament preveien expressament la possibilitat d’introduir determinades modificacions durant l’execució del contracte. Quin és l’import màxim pel qual es podrà modificar el contracte en aquest cas?",
+  "options": [
+   "Poden arribar fins al 50% del preu inicial del contracte.",
+   "Poden arribar fins al 20% del preu inicial del contracte.",
+   "Poden arribar fins al 10% del preu inicial del contracte.",
+   "No tenen cap límit quantitatiu."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 204.1 de la LCSP, els contractes de les administracions públiques es poden modificar fins a un màxim del 20% del preu inicial sempre i quan s’hagi previst aquesta possibilitat en els plecs de clàusules administratives particulars.",
+  "source": "Simulacre pràctic 2 · pregunta 21",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-22",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament de Territori ha adjudicat un contracte de serveis per al manteniment de carreteres autonòmiques. Després de l’adjudicació del contracte, l’empresa adjudicatària rep el requeriment per constituir la garantia definitiva. El contracte s’ha adjudicat per un preu final ofert de 200.000 € (IVA exclòs). Quin import hauria de constituir l’empresa adjudicatària com a garantia definitiva?",
+  "options": [
+   "6.000 euros.",
+   "10.000 euros.",
+   "5.000 euros.",
+   "20.000 euros."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 107.1 de la LCSP, la garantia l'ha de constituir el licitador que presenti la millor oferta, i, en general, l'import correspon al 5% del preu final ofert per aquest (IVA exclòs).",
+  "source": "Simulacre pràctic 2 · pregunta 22",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-23",
+  "type": "practic",
+  "topic": "t12",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament d’Educació de la Generalitat de Catalunya ha adjudicat un contracte de subministrament de 3.000 ordinadors portàtils per a centres educatius públics amb un preu final ofert de 900.000 € (IVA exclòs). Un cop finalitzat el termini de garantia, el Departament d’Educació inicia l’expedient administratiu per retornar l’aval bancari constituït com a garantia definitiva. En quin termini s’ha d’adoptar i notificar a l’empresa adjudicatària l’acord de devolució de la garantia?",
+  "options": [
+   "En el termini d’1 mes.",
+   "En el termini de 2 mesos.",
+   "En el termini de 6 mesos.",
+   "En el termini d’1 any."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 111.2 de la LCSP, L’acord de devolució s’ha d’adoptar i notificar en el termini de 2 mesos des de la finalització del termini de garantia.",
+  "source": "Simulacre pràctic 2 · pregunta 23",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-24",
+  "type": "practic",
+  "topic": "t14",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Una unitat administrativa del teu departament vol subscriure un \"conveni\" amb una empresa de neteja per realitzar el manteniment d'una seu oficial a canvi d'un preu tancat. Què li hauries d'advertir al responsable de la unitat?",
+  "options": [
+   "Que els convenis no poden tenir per objecte prestacions pròpies dels contractes, per la qual cosa s'ha de tramitar segons la legislació de contractes del sector públic.",
+   "Que el termini de vigència no pot ser superior a 4 anys.",
+   "Que ha de sol·licitar primer un informe al Registre de Convenis.",
+   "Que és necessari que l'empresa de neteja tingui la consideració de “mitjà propi” de l’Administració."
+  ],
+  "answer": 0,
+  "explanation": "L'article 47.1 de la Llei 40/2015 i l'article 108 de la Llei 26/2010 prohibeixen expressament que els convenis tinguin per objecte prestacions pròpies dels contractes, com seria el cas del contracte de neteja, a l’encaixar en un contracte típic de serveis.",
+  "source": "Simulacre pràctic 2 · pregunta 24",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-25",
+  "type": "practic",
+  "topic": "t15",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes al Departament de Salut i et pregunten si una transferència a una empresa per fer un estudi clínic, on l'empresa es queda la propietat exclusiva dels resultats, és una subvenció o un contracte.",
+  "options": [
+   "És un contracte de serveis, ja que hi ha un producte final.",
+   "És un ajut d'estat incompatible segons el TFUE.",
+   "És un encàrrec de gestió per naturalesa.",
+   "És una subvenció subjecta a la LGS, ja que el resultat és de propietat i utilització exclusiva del subjecte privat."
+  ],
+  "answer": 3,
+  "explanation": "Estan compresos en l’àmbit d’aplicació de la LGS i el Reglament LGS els convenis de col·laboració pels quals els subjectes que preveu l’article 3 de la LGS assumeixen l’obligació de finançar, en tot o en part, una activitat realitzada o que han de realitzar persones subjectes al dret privat i el resultat de la qual, material o immaterial, resulti de propietat i utilització exclusiva del subjecte de dret privat (art. 2.3.b Reglament LGS).",
+  "source": "Simulacre pràctic 2 · pregunta 25",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-26",
+  "type": "practic",
+  "topic": "t15",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El teu superior et demana que facis un informe sobre unes bases reguladores d'una subvenció de concurrència competitiva el maig de 2026. Quin model has de seguir?",
+  "options": [
+   "El model lliure que decideixi l'assessoria jurídica.",
+   "El model tipus establert per la Instrucció 06/2025 de la Intervenció General.",
+   "El model del Reial decret estatal 887/2006, atès el seu caràcter bàsic.",
+   "Els models de la Sindicatura de Comptes."
+  ],
+  "answer": 1,
+  "explanation": "La Instrucció 06/2025 de la Intervenció General estableix els models tipus obligatoris per a procediments iniciats a partir del 16 de juny de 2025.",
+  "source": "Simulacre pràctic 2 · pregunta 26",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-27",
+  "type": "practic",
+  "topic": "t16",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Es detecta que els límits entre una finca de la Generalitat i una propietat privada són imprecisos. El teu superior et pregunta quin procediment ha d'iniciar l'Administració per fixar aquests límits de forma administrativa?",
+  "options": [
+   "Un procediment de desnonament administratiu.",
+   "Un procediment de recuperació d'ofici.",
+   "Una acció de reivindicació davant el jutge civil.",
+   "Un procediment d'atermenament."
+  ],
+  "answer": 3,
+  "explanation": "L'Administració té la facultat d'atermenar els béns del seu patrimoni quan els límits siguin imprecisos o hi hagi indicis d'usurpació (art. 50 Llei 33/2003).",
+  "source": "Simulacre pràctic 2 · pregunta 27",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-28",
+  "type": "practic",
+  "topic": "t17",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Arriba a la unitat pressupostària on treballes la documentació presentada pels tècnics del departament. Et demanen que revisis i que valoris si el programa que formulen està ben estructurat. Analitzant l’informe, observes que la secció anomenada “Missió del programa” descriu únicament el pressupost previst, el calendari de les activitats i les tasques dels educadors, però no sembla ajustar-se gaire al que s’entén per “missió”. La missió d’un programa ha d’explicar…",
+  "options": [
+   "El calendari d’execució.",
+   "Les funcions del personal.",
+   "Què fa, com ho fa, per a qui i per què.",
+   "El cost total del programa."
+  ],
+  "answer": 2,
+  "explanation": "La missió és una declaració del propòsit del programa, breu i comprensible. Ha d’incloure una referència a la població potencial a la qual aquest va dirigit i el mitjà a través del qual es vol actuar per tal d’assolir els resultats perseguits pel programa. La missió del programa és allò que fa, com ho fa, per a qui ho fa i amb quina finalitat.",
+  "source": "Simulacre pràctic 2 · pregunta 28",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-29",
+  "type": "practic",
+  "topic": "t17",
+  "level": "MASTER",
+  "context": "",
+  "question": "En el teu departament s’està dissenyant el Pla de Digitalització dels Centres 2027–2031, que preveu la renovació d’equipaments informàtics i la instal·lació de xarxes Wi-Fi. Atesa la dimensió del projecte i el seu cost global, és necessari distribuir la despesa en anualitats diferents, ja que alguns contractes superaran els quatre anys de durada. Durant una reunió de planificació alguns membres de l’equip creuen que poden estendre el projecte tants anys com vulguin, mentre que d’altres pensen que hi ha un límit fix que cal respectar. Per aclarir la situació, et demanen que ho especifiquis en l’informe de viabilitat pressupostària. Dins l’informe, respons la pregunta següent: Segons la normativa, quina és la regla general sobre el nombre d’anualitats d’una despesa pluriennal?",
+  "options": [
+   "No pot superar dues anualitats.",
+   "No pot superar tres anualitats.",
+   "No pot superar quatre anualitats.",
+   "No té límit."
+  ],
+  "answer": 2,
+  "explanation": "Segons disposa el punt 3 l’article 36 del Decret legislatiu 3/2002, de 24 de desembre, pel qual s'aprova el Text refós de la Llei de finances públiques de Catalunya, el nombre d'exercicis als quals es poden aplicar les despeses esmentades a les lletres a), b), c) i f) de l'apartat 2, no ha d'ésser superior a quatre ( a) Inversions reals i transferències de capital; b) Transferències corrents derivades de normes de rang de llei o de convenis o de contractes programa que emparin actuacions d'abast plurianual; c) Despeses en béns i serveis la contractació dels quals, sota les modalitats establertes en la Llei de contractes de les administracions públiques, no pugui ésser estipulada o resulti antieconòmica en el termini d'un any; f) Actius financers).",
+  "source": "Simulacre pràctic 2 · pregunta 29",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-30",
+  "type": "practic",
+  "topic": "t15",
+  "level": "MASTER",
+  "context": "",
+  "question": "La Unitat de Gestió Econòmica on treballes rep un expedient de subvencions nominatives destinat a una entitat cultural del territori. En revisar la documentació presentada pel beneficiari, comproves que: La sol·licitud està correcta. La documentació justificativa està completa. L’entitat ha aportat els seus estatuts, NIF i memòria d’activitats. Tot i això, t’adones que no consta la verificació que l’entitat no té deutes amb la Generalitat, requisit necessari abans d’emetre cap proposta de resolució. Tens dubtes si aquest control l’has de fer tu directament o si correspon a la Intervenció Delegada, que ha d’informar l’expedient abans de continuar amb la tramitació de la subvenció. El cap d’unitat et demana que revisis el marc normatiu i indiquis què ha de verificar la Intervenció en el cas de subvencions nominatives. Dins l’informe que prepares, respons la pregunta següent: Arriba un expedient de subvencions nominatives on es detecta que la documentació del beneficiari està completa, però manca la verificació de no tenir deutes amb la Generalitat. En el cas de les subvencions, la Intervenció ha de verificar:",
+  "options": [
+   "Exclusivament que el càlcul de l’import de les subvencions s’hagi realitzat correctament.",
+   "Que la memòria de l’activitat no inclogui els requisits de les bases de la subvenció.",
+   "Que els beneficiaris no tinguin deutes tributaris amb les administracions públiques",
+   "Només que l’aplicació de l’import de la subvenció ha estat l’adequat."
+  ],
+  "answer": 2,
+  "explanation": "El control financer s’exerceix sobre els perceptors de subvencions, préstecs, avals i altres ajuts o les entitats col·laboradores que participin en el seu procediment de concessió i de gestió, per comprovar la seva adequada i correcta obtenció, utilització i gaudiment. Una de les funcions de control és comprovar que els beneficiaris de subvencions estan al corrent de les seves obligacions tributàries i amb la Seguretat Social. Comprovar que els beneficiaris no tenen deutes tributaris forma part dels controls vinculats a les subvencions, encara que sovint aquesta comprovació inicial la fa l’òrgan gestor abans de concedir la subvenció.",
+  "source": "Simulacre pràctic 2 · pregunta 30",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-31",
+  "type": "practic",
+  "topic": "t19",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a la Secretaria General d'un departament i arriba una petició de compatibilitat per a una activitat privada. Qui és l'òrgan competent per resoldre-la?",
+  "options": [
+   "La persona titular del departament de la Presidència.",
+   "El propi departament al qual està adscrit el funcionari.",
+   "La Inspecció General de Serveis de Personal.",
+   "La Direcció General de Funció Pública, per delegació del titular del departament."
+  ],
+  "answer": 1,
+  "explanation": "Mitjançant l'Acord GOV/117/2022, la competència per declarar compatibilitats ha estat atribuïda temporalment a cadascun dels departaments respecte del seu personal.",
+  "source": "Simulacre pràctic 2 · pregunta 31",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-32",
+  "type": "practic",
+  "topic": "t19",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Durant una baixa per malaltia comuna de 3 dies, una funcionària pregunta si percebrà subsidis de la Seguretat Social. Què li dius?",
+  "options": [
+   "Es cobra subsidi a partir del primer dia.",
+   "Es percep a partir del cinquè dia de baixa.",
+   "Es percep a partir del quart dia, amb cobertura parcial.",
+   "No té dret a subsidi per baixes inferiors a 5 dies."
+  ],
+  "answer": 2,
+  "explanation": "Les incapacitats temporals per malaltia comuna generen subsidi segons el Reial decret legislatiu 8/2015, amb carència de tres dies i cobertura a partir del quart dia.",
+  "source": "Simulacre pràctic 2 · pregunta 32",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-33",
+  "type": "practic",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Un funcionari pregunta si pot canviar les guàrdies nocturnes per jornades de matí per compatibilitzar amb la cura familiar:",
+  "options": [
+   "El canvi és automàtic i obligatori per l’Administració.",
+   "Només aplicable a personal eventual.",
+   "Només es permet un canvi temporal sense registre.",
+   "Només es pot sol·licitar amb autorització de la direcció i registre oficial."
+  ],
+  "answer": 3,
+  "explanation": "Els canvis d’horari per conciliació requereixen autorització de la direcció i registre oficial segons art. 34 TREBEP i Decret 56/2012 sobre flexibilitat horària.",
+  "source": "Simulacre pràctic 2 · pregunta 33",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-34",
+  "type": "practic",
+  "topic": "t19",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Una interina de reforç acaba de començar a treballar al departament i pregunta si és possible assistir a un altre departament a teletreballar:",
+  "options": [
+   "No, els interinatges de reforç no tenen dret a teletreball.",
+   "Si, sempre que hagi superat la formació prèvia i ho tingui autoritzat i hi hagi espai suficient.",
+   "Si, i en aquest cas al ser temporal no cal tenir la formació prèvia.",
+   "En cap cas no té dret a anar a altres departaments a teletreballar."
+  ],
+  "answer": 1,
+  "explanation": "De conformitat amb el Decret 77/2020, l’Acord de Govern de 10 de maig de 2022, en relació amb mesures socials, laborals i de flexibilització i/o conciliació de la vida laboral i familiar preveu que la Direcció General de Funció Pública impulsarà i realitzarà les accions necessàries per a que es pugui prestar serveis en règim de teletreball en espais de cotreball en els departaments de l’Administració de la Generalitat i en aquelles seus corporatives de la Generalitat de Catalunya on es disposi d’espais suficients.",
+  "source": "Simulacre pràctic 2 · pregunta 34",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-35",
+  "type": "practic",
+  "topic": "t21",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Un funcionari ha prestat serveis durant 2 anys en un lloc del Cos de gestió (A2) i accedeix per promoció interna al Cos Superior (A1). Quan compleix el tercer any total de serveis (perfeccionament del primer trienni), a quin grup s'ha de computar l'import del trienni?",
+  "options": [
+   "Al subgrup A2, que és on ha passat la major part del temps.",
+   "Es fa una mitjana proporcional entre ambdós grups.",
+   "Al subgrup A1, que és on està en actiu en el moment de perfeccionar-lo.",
+   "El primer trienni sempre es paga segons el grup d'entrada a l'Administració."
+  ],
+  "answer": 2,
+  "explanation": "L'article 102.b del Decret legislatiu 1/1997 disposa que, als efectes dels triennis, si els tres anys de serveis ho són en grups diferents, es computa l'import corresponent al grup en el qual estigui en actiu el funcionari en el moment de perfeccionar el trienni.",
+  "source": "Simulacre pràctic 2 · pregunta 35",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-36",
+  "type": "practic",
+  "topic": "t22",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Un funcionari ocupa un lloc en comissió de serveis, i pregunta si en tal situació percebrà les retribucions completes associades al lloc on està prestant efectivament servei, o si mantindrà únicament les del seu lloc d’origen.",
+  "options": [
+   "Només percep retribucions bàsiques.",
+   "Manté exclusivament les retribucions del lloc d’origen, al ser aquesta la seva destinació definitiva.",
+   "Sí, percep retribucions bàsiques i complements específics vinculats al lloc de destinació.",
+   "Només percep complements personals, sense destinació."
+  ],
+  "answer": 2,
+  "explanation": "En comissió de serveis es perceben les retribucions corresponents al lloc efectivament ocupat perquè la situació administrativa és de servei actiu (art. 85 DL 1/1997).",
+  "source": "Simulacre pràctic 2 · pregunta 36",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-37",
+  "type": "practic",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Un funcionari és sancionat amb una suspensió de funcions de 8 mesos. Quina conseqüència té això sobre el seu lloc de treball?",
+  "options": [
+   "Manté la reserva del lloc de treball.",
+   "Se li canvia de localitat forçosament.",
+   "Passa a excedència voluntària automàticament.",
+   "Perd el lloc de treball."
+  ],
+  "answer": 3,
+  "explanation": "L’article 90.1 del TREBEP estableix que la suspensió de funcions determina la pèrdua del lloc de treball quan excedeixi de 6 mesos.",
+  "source": "Simulacre pràctic 2 · pregunta 37",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-38",
+  "type": "practic",
+  "topic": "t05",
+  "level": "MASTER",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Una funcionària interina comet una falta molt greu. Quina sanció específica se li pot aplicar segons el DL 1/1997, i quin seria el termini de prescripció aplicable a la falta?",
+  "options": [
+   "Trasllat forçós dins la mateixa localitat i 4 anys.",
+   "Revocació del nomenament d'interí i 4 anys.",
+   "Trasllat forçós dins la mateixa localitat i 3 anys.",
+   "Revocació del nomenament d'interí i 3 anys."
+  ],
+  "answer": 3,
+  "explanation": "L’article 119 del Decret legislatiu 1/1997 preveu la revocació del nomenament d'interí com a sanció. L'article 96 del TREBEP aclareix que aquesta revocació només pot sancionar faltes molt greus. I d’acord amb l’art. 97 TREBEP, el termini de prescripció seria de 3 anys.",
+  "source": "Simulacre pràctic 2 · pregunta 38",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-39",
+  "type": "practic",
+  "topic": "t23",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a un servei de personal d’un departament, i et plantegen la situació següent a la que has de donar resposta. En un centre de treball del teu departament hi ha destinats 40 empleats públics. Segons l'Acord de la Mesa General publicat el gener de 2025, quants Delegats de Prevenció corresponen a aquesta unitat?",
+  "options": [
+   "Cap, perquè no s'arriba a 50 treballadors.",
+   "2 Delegats de Prevenció.",
+   "1 Delegat de Prevenció.",
+   "3 Delegats de Prevenció."
+  ],
+  "answer": 2,
+  "explanation": "Tot i que la Llei 31/1995 (LPRL) comença l'escala en 50 treballadors, l’Acord de la Mesa General de Negociació publicat el gener de 2025 disposa que fins a 49 persones treballadores correspondrà 1 Delegat de Prevenció.",
+  "source": "Simulacre pràctic 2 · pregunta 39",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M2-40",
+  "type": "practic",
+  "topic": "t07",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Un ciutadà ha presentat una sol·licitud mitjançant petició genèrica quan existeix un formulari específic. Quina conseqüència tindrà?",
+  "options": [
+   "Es tramitarà igualment.",
+   "Es tindrà per presentada correctament.",
+   "Es rebutjarà per incomplir l’obligació d’utilitzar el model específic.",
+   "Es convertirà automàticament en el formulari correcte."
+  ],
+  "answer": 2,
+  "explanation": "L’art. 66.6 de la Llei 39/2015 obliga a fer servir els models específics quan existeixin, i l’article 16.8 disposa que no es tenen per presentats documents quan el règim especial estableixi una altra forma de presentació.",
+  "source": "Simulacre pràctic 2 · pregunta 40",
+  "origin": "model",
+  "status": "revisada"
+ }
+]

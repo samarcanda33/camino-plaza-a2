@@ -1,0 +1,572 @@
+[
+ {
+  "id": "T-M4-01",
+  "type": "teoric",
+  "topic": "t01",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quin any es va aprovar el Pla Nacional per a la implementació de l’Agenda 2030 a Catalunya?",
+  "options": [
+   "2016.",
+   "2017",
+   "2019.",
+   "2020."
+  ],
+  "answer": 2,
+  "explanation": "Per culpa de l’aplicació de l’article 155 de la Constitució el Pla Nacional per a la implementació de l’Agenda 2030 de Catalunya no es va aprovar, per part del Govern, fins el 25 de setembre de 2019, quan era President de la Generalitat el MHP Joaquim Torra. Justament quatre anys després de que s’aprovés l’Agenda 2030 per part de l’Assemblea General de les Nacions Unides.",
+  "source": "Simulacre teòric 4 · pregunta 1",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-02",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quin d’aquests organismes no forma part del consorci iVàlua?",
+  "options": [
+   "La Generalitat de Catalunya a través el Departament d’Economia i Finances.",
+   "La Diputació de Barcelona.",
+   "La Universitat Autònoma de Barcelona.",
+   "La Universitat Pompeu Fabra."
+  ],
+  "answer": 2,
+  "explanation": "La Universitat Autònoma de Barcelona no és un dels organismes que formen part del consorci iVàlua, els altres tres organismes si que en són.",
+  "source": "Simulacre teòric 4 · pregunta 2",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-03",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria d’avaluació econòmica de polítiques públiques, quin tipus d’avaluació és la que correspon al primer apartat de la Memòria d’Avaluació d’Impacte (MAI); “Anàlisi del context i identificació de les opcions”?",
+  "options": [
+   "Avaluació de necessitats.",
+   "Avaluació d’impacte.",
+   "Avaluació econòmica.",
+   "Avaluació de necessitats o diagnosi i part d’avaluació del disseny."
+  ],
+  "answer": 3,
+  "explanation": "El primer apartat de la MAI; “Anàlisi del context i identificació de les opcions” inclou aquests subapartats: “Els problemes que es pretenen solucionar”, “Els objectius que es volen assolir” i “Les possibles solucions alternatives normatives i no normatives”. El primer subapartat, com el seu títol indica, és la diagnosi dels problemes existents i els altres dos formen part d’una avaluació de necessitats.",
+  "source": "Simulacre teòric 4 · pregunta 3",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-04",
+  "type": "teoric",
+  "topic": "t04",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons la normativa vigent, les cartes de serveis de l’Administració de la Generalitat s’aproven:",
+  "options": [
+   "Per decret del Govern.",
+   "Per ordre del conseller competent.",
+   "Per resolució del titular del departament competent.",
+   "Per acord del Parlament."
+  ],
+  "answer": 2,
+  "explanation": "Actualment les cartes de serveis s’aproven per resolució del titular del departament competent, amb informe favorable de la unitat competent en qualitat.",
+  "source": "Simulacre teòric 4 · pregunta 4",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-05",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Si en el marc d’un procediment administratiu la persona interessada no està d’acord amb un acte administratiu de mer tràmit, què pot fer?",
+  "options": [
+   "Formular al·legacions.",
+   "Interposar un recurs de reposició.",
+   "Interposar un recurs d'alçada.",
+   "No es pot fer res."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’art. 112.1 Llei 39/2015, els actes de mer tràmit no són susceptibles de recurs administratiu, però les persones interessades poden formular al·legacions per manifestar la seva oposició, a fi que es tinguin en consideració en la resolució del procediment.",
+  "source": "Simulacre teòric 4 · pregunta 5",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-06",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "D’acord amb el previst a la Llei 39/2015, quin és el termini per resoldre un recurs de reposició?",
+  "options": [
+   "Tres mesos.",
+   "Un mes.",
+   "Dos mesos.",
+   "Un mes, ampliable en dos mesos més."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’art. 124.2 Llei 39/2015, el termini màxim per dictar i notificar la resolució del recurs de reposició és d’un mes.",
+  "source": "Simulacre teòric 4 · pregunta 6",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-07",
+  "type": "teoric",
+  "topic": "t06",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "D’acord amb la Llei 29/1998, qui es considera part demandada en un procés contenciós administratiu?",
+  "options": [
+   "Només les administracions públiques.",
+   "Només els òrgans constitucionals.",
+   "Les persones o entitats titulars de drets o interessos legítims que poden quedar afectats per la desestimació de les pretensions del demandant.",
+   "L'Administració pública autora de l'acte impugnat i, si escau, altres persones o entitats."
+  ],
+  "answer": 3,
+  "explanation": "En general, la part demandada és l'Administració pública autora de l'acte impugnat, però també poden ser-ho els òrgans constitucionals, l'Administració autora del reglament si el recurs es fonamenta en la il·legalitat d'aquest, les persones o entitats amb drets o interessos legítims afectats, i les asseguradores en reclamacions de responsabilitat patrimonial. En el recurs contenciós però que deriva del procediment de lesivitat, l’Administració serà la part demandant, i la persona o entitat afavorida per l’acte que es pretén anul·lar serà la part demandada.",
+  "source": "Simulacre teòric 4 · pregunta 7",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-08",
+  "type": "teoric",
+  "topic": "t06",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons el previst a la Llei 29/1998, quin dels següents assumptes no s’hauria de tramitar per procediment abreujat en l’àmbit de la jurisdicció contenciosa administrativa?",
+  "options": [
+   "Qüestions de personal al servei de les administracions.",
+   "Estrangeria i inadmissió de peticions d’asil polític.",
+   "Responsabilitat patrimonial fins a un màxim de 50.000 euros.",
+   "Aquells que els corresponguin, de quantia no superior a 30.000 euros."
+  ],
+  "answer": 2,
+  "explanation": "L’art. 78 Llei 29/1998 enumera els supòsits que s’han de tramitar per procediment abreujat, entre els quals estan els que la quantia no superi els 30.000 euros, de manera que el de responsabilitat patrimonial superior a aquesta xifra no es podria tramitar per abreujat.",
+  "source": "Simulacre teòric 4 · pregunta 8",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-09",
+  "type": "teoric",
+  "topic": "t26",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El sistema SIR (Sistema d’Interconnexió de Registres) permet:",
+  "options": [
+   "L’intercanvi d’assentaments electrònics de registre amb administracions no catalanes.",
+   "La publicació d’anuncis oficials.",
+   "La validació de signatures electròniques.",
+   "L’arxiu electrònic definitiu de documents."
+  ],
+  "answer": 0,
+  "explanation": "El SIR és el sistema que permet l’intercanvi d’assentaments electrònics de registre entre administracions de tot l’Estat.",
+  "source": "Simulacre teòric 4 · pregunta 9",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-10",
+  "type": "teoric",
+  "topic": "t25",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons l’Esquema Nacional d’Interoperabilitat (RD 4/2010), un document electrònic és:",
+  "options": [
+   "Qualsevol document digitalitzat.",
+   "Qualsevol document publicat a internet.",
+   "Informació en forma electrònica susceptible d’identificació i tractament diferenciat.",
+   "Exclusivament els documents signats electrònicament."
+  ],
+  "answer": 2,
+  "explanation": "L’ENI defineix document electrònic com informació de qualsevol naturalesa en forma electrònica arxivada en un suport electrònic i susceptible d’identificació i tractament diferenciat.",
+  "source": "Simulacre teòric 4 · pregunta 10",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-11",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "Assenyala la resposta correcta respecte a la vàlida constitució de la Mesa de Contractació:",
+  "options": [
+   "Hauran d’estar presents la majoria absoluta dels membres i, en tot cas, el President, el Secretari i els dos vocals amb funcions d’assessorament jurídic i de control econòmic-pressupostari.",
+   "hauran d’estar presents la majoria simple dels membres i, en tot cas, el President, el Secretari i els dos vocals amb funcions d’assessorament jurídic i de control econòmic-pressupostari.",
+   "Hauran d’estar presents la majoria absoluta dels membres i, en tot cas, el President, el Secretari i un dels dos vocals.",
+   "Hauran d’estar presents la majoria simple dels membres i, en tot cas, el President, el Secretari i un dels dos vocals."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 21.7 del Reial decret 817/2009, de 8 de maig, pel qual es desplega parcialment la Llei 30/2007, de 30 d'octubre, de contractes del sector públic, per a la vàlida constitució de la Mesa hauran d’estar presents la majoria absoluta dels membres i, en tot cas, el President, el Secretari i els dos vocals amb funcions d’assessorament jurídic i de control econòmic-pressupostari.",
+  "source": "Simulacre teòric 4 · pregunta 11",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-12",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Pel que fa al denominat «rènting», es considera una forma de contracte d'arrendament d'un bé que no inclou una opció de compra, però en el qual s'inclouen un altre tipus de prestacions de fer que, des de la qualificació dels contractes de les administracions públiques, coincideix amb el contracte de…",
+  "options": [
+   "Serveis.",
+   "Subministrament.",
+   "Mixt.",
+   "Els contractes de rènting no són contractes administratius."
+  ],
+  "answer": 2,
+  "explanation": "Pel que fa al denominat «rènting», es considera una forma de contracte d'arrendament d'un bé que no inclou una opció de compra, però en el qual s'inclouen un altre tipus de prestacions de fer (serveis) que, des de la qualificació dels contractes de les administracions públiques, coincideix amb el contracte mixt. La STS de 19 de gener de 2000 distingeix l'arrendament financer del rènting en el fet que l'arrendador en el rènting assumeix el risc de la inversió, ja que la seva finalitat és cedir únicament i exclusivament l'ús del bé. En darrer terme, cal recordar que, de conformitat amb l’article 298 de la Llei 9/2017, de contractes del sector públic (LCSP), en el contracte d’arrendament, l’arrendador o empresari assumeix l’obligació de manteniment de l’objecte del contracte durant la seva vigència. A aquests efectes, les quantitats que l’Administració hagi de satisfer en concepte de cànon de manteniment s’han de fixar de forma separada a les constitutives del preu de l’arrendament.",
+  "source": "Simulacre teòric 4 · pregunta 12",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-13",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb l’article 131.3 de la Llei 9/2017, de Contractes del Sector Públic (LCSP), els contractes menors es poden adjudicar…",
+  "options": [
+   "Directament a qualsevol empresari establert dins de l’Espai Econòmic Europeu, que disposi de capacitat d’obrar i de l’habilitació professional necessària per dur a terme la prestació.",
+   "Directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’habilitació professional necessària per dur a terme la prestació, si bé és obligatori haver sol·licitat, amb caràcter previ, un mínim de tres ofertes.",
+   "A qualsevol empresari, sense que sigui necessari acreditar cap tipus de solvència tècnica i/o econòmica.",
+   "Directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’habilitació professional necessària per dur a terme la prestació."
+  ],
+  "answer": 3,
+  "explanation": "D’acord amb l’article 131.3 de la LCSP, els contractes menors es poden adjudicar directament a qualsevol empresari amb capacitat d’obrar i que disposi de l’habilitació professional necessària per dur a terme la prestació.",
+  "source": "Simulacre teòric 4 · pregunta 13",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-14",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "En matèria de contractació pública i en relació amb la cessió d’un contracte, assenyala l’afirmació incorrecta:",
+  "options": [
+   "Perquè el contractista pugui cedir els seus drets i obligacions a tercers, la cessió contractual ha de ser establerta en els plecs.",
+   "El cessionari se subroga en tots els drets i les obligacions que corresponen al cedent.",
+   "La cessió s'ha de formalitzar en escriptura pública, entre cedent adjudicatari, el cessionari i l’Administració Pública.",
+   "Totes les afirmacions són incorrectes."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’article 214.2 lletra d) de la Llei 9/2017, de Contractes del Sector Públic (LCSP), cal que la cessió es formalitzi, entre l'adjudicatari i el cessionari, en escriptura pública. No es requereix que hi particip l’AP.",
+  "source": "Simulacre teòric 4 · pregunta 14",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-15",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la Llei 9/2017, de Contractes del Sector Públic (LCSP), entre la informació justificativa del contracte que s’ha d’incloure a l’expedient de contractació i que cal publicar, no hi figura...",
+  "options": [
+   "La justificació de dividir-lo en lots.",
+   "L'elecció del procediment utilitzat per adjudicar-lo, en qualsevol cas, però especialment quan s’utilitzi un procediment diferent de l’obert o el restringit.",
+   "Les necessitats que cal cobrir i la idoneïtat de l’objecte del contracte per cobrir- les.",
+   "Totes les anteriors són aspectes a incloure a l’expedient i a publicar al perfil de contractant."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 116 LCSP, s’han de justificar els motius per NO dividir-lo en lots.",
+  "source": "Simulacre teòric 4 · pregunta 15",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-16",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la Llei 9/2017, de Contractes del Sector Públic (LCSP), la garantia provisional…",
+  "options": [
+   "És excepcional i s’ha de basar en raons d’interès públic, i pot ser de fins al 3% del pressupost base de licitació del contracte (sense IVA).",
+   "S’extingeix automàticament i s’ha de tornar als licitadors immediatament després de la perfecció del contracte.",
+   "Pel que fa a l'adjudicatari del contracte, se li retorna quan constitueix la garantia definitiva, si bé també pot optar per restar de l'import de la garantia definitiva l'import de la provisional.",
+   "Totes les respostes són correctes."
+  ],
+  "answer": 3,
+  "explanation": "D’acord amb l’article 106 de la LCSP, la garantia provisional només es pot exigir als licitadors de manera excepcional. L’òrgan de contractació únicament en pot exigir la constitució quan ho consideri necessari per motius d’interès públic, justificats degudament en l'expedient. En aquest cas, la garantia provisional passa a ser obligatòria per a totes les empreses licitadores. En els plecs de clàusules s'ha de determinar l'exigència de garantia provisional i l'import, que no pot ser superior al 3% del pressupost base de licitació del contracte (exclòs IVA), i també s’hi ha d'establir el règim de devolució. En els acords marc i en els sistemes dinàmics d'adquisició, l'import de la garantia provisional, si s'exigeix, s’ha de fixar a tant alçat, sense que en cap cas pugui superar el 3% del valor estimat del contracte. La garantia provisional es pot prestar de les mateixes maneres que la garantia definitiva. En el cas de divisió en lots, la garantia provisional s’ha de fixar tenint en compte exclusivament l’import dels lots per als quals el licitador presenta oferta i no en funció de l’import del pressupost total del contracte. La garantia provisional s’extingeix automàticament i s’ha de tornar als licitadors immediatament després de la perfecció del contracte.",
+  "source": "Simulacre teòric 4 · pregunta 16",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-17",
+  "type": "teoric",
+  "topic": "t14",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Pot la subscripció d'un conveni suposar la cessió de la titularitat d'una competència?",
+  "options": [
+   "Sí, si es tracta de convenis interadministratius.",
+   "Sí, mitjançant els acords de cooperació de l'Estatut.",
+   "No, en cap cas pot suposar cessió de la titularitat de la competència.",
+   "Només si el conveni és per a més de 4 anys."
+  ],
+  "answer": 2,
+  "explanation": "L'article 48.1 de la Llei 40/2015 estableix que la subscripció de convenis no pot suposar cessió de la titularitat de la competència.",
+  "source": "Simulacre teòric 4 · pregunta 17",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-18",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Per a l'atorgament d'una subvenció, quin requisit econòmic és obligatori?",
+  "options": [
+   "Que l'import sigui sempre superior a 3.000 euros.",
+   "L'existència de crèdit adequat i suficient per atendre l'obligació.",
+   "Que el finançament provingui íntegrament de fons propis.",
+   "Que la despesa hagi estat auditada per la Sindicatura de Comptes prèviament."
+  ],
+  "answer": 1,
+  "explanation": "L'article 9.4.b de la LGS exigeix que hi hagi crèdit adequat i suficient per atendre les obligacions de la concessió.",
+  "source": "Simulacre teòric 4 · pregunta 18",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-19",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria de subvencions, quan s'ha de comunicar a l'òrgan concedent l'obtenció d'altres subvencions per a la mateixa finalitat?",
+  "options": [
+   "Tan aviat com es conegui i, en tot cas, abans de la justificació.",
+   "Al final de l'exercici pressupostari.",
+   "Només si l'import de la segona subvenció és superior a la primera.",
+   "No és obligatori si són de diferents administracions."
+  ],
+  "answer": 0,
+  "explanation": "L'article 14.1.d de la LGS imposa aquesta obligació de comunicació immediata al beneficiari, per tant s’ha de fer tan aviat com es conegui l’existència d’altres subvencions.",
+  "source": "Simulacre teòric 4 · pregunta 19",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-20",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "MASTER",
+  "context": "",
+  "question": "Quina és la naturalesa del Jurat d'Expropiació de Catalunya?",
+  "options": [
+   "Un òrgan judicial.",
+   "Un òrgan administratiu.",
+   "Un òrgan mixt, judicial i administratiu.",
+   "Totes les respostes són incorrectes."
+  ],
+  "answer": 1,
+  "explanation": "La Llei 9/2005 defineix el Jurat d'Expropiació de Catalunya com un òrgan col·legiat permanent de la Generalitat, de caràcter administratiu, que té com a funció la taxació, el peritatge i la determinació del preu just en els expedients d'expropiació.",
+  "source": "Simulacre teòric 4 · pregunta 20",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-21",
+  "type": "teoric",
+  "topic": "t17",
+  "level": "MASTER",
+  "context": "",
+  "question": "Segons l’article 36 del Decret legislatiu 3/2002, de 24 de desembre, pel qual s'aprova el Text refós de la Llei de finances públiques de Catalunya, es poden comprometre despeses amb un abast pluriennal, però:",
+  "options": [
+   "Restaran subordinades als crèdits que per a cada exercici consigni el pressupost de la Generalitat.",
+   "En cap cas podran ser superiors a quatre anualitats",
+   "S’exclouen els arrendaments de béns immobles a utilitzar per a la Generalitat, organismes, institucions o empreses que en depenguin.",
+   "Totes les respostes són correctes."
+  ],
+  "answer": 0,
+  "explanation": "L’esmentat article, en el seu punt 1 disposa que l'autorització de despeses amb un abast plurianual se subordinarà als crèdits que per a cada exercici consigni el pressupost de la Generalitat.",
+  "source": "Simulacre teòric 4 · pregunta 21",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-22",
+  "type": "teoric",
+  "topic": "t18",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Les formes de classificar els diversos tipus de control pressupostari són diferents, segons si tenim en compte la naturalesa de l’òrgan que efectua el control o si tenim en compte els criteris per fer aquest control. D’aquesta manera el control subjectiu es pot classificar en:",
+  "options": [
+   "Control intern, control extern i control polític.",
+   "Control de legalitat i control d’eficiència.",
+   "Control directe i control indirecte.",
+   "Control intern, control extern, control polític i control directe."
+  ],
+  "answer": 0,
+  "explanation": "La classificació subjectiva és aquella que es basa en la naturalesa de l’òrgan que efectua el control i, per tant, aquest pot ser intern (Intervenció); extern (Sindicatura de Comptes) i polític (Parlament).",
+  "source": "Simulacre teòric 4 · pregunta 22",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-23",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quina és la finalitat principal de les mesures de racionalització de recursos humans?",
+  "options": [
+   "Reduir el personal per ajustar pressupost.",
+   "Millorar l’eficiència i adaptar els recursos humans a les necessitats del servei.",
+   "Incrementar la càrrega de treball sense recursos addicionals.",
+   "Eliminar llocs interins i eventuals."
+  ],
+  "answer": 1,
+  "explanation": "La racionalització busca optimitzar recursos humans i adaptar-los a les necessitats reals, no simplement retallar personal ni sobrecarregar-lo (art. 69 TREBEP).",
+  "source": "Simulacre teòric 4 · pregunta 23",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-24",
+  "type": "teoric",
+  "topic": "t19",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En relació amb la naturalesa jurídica de la Relació de Llocs de Treball (RLT), quina afirmació és més ajustada a dret?",
+  "options": [
+   "Constitueix un registre nominatiu del personal al servei de l’Administració amb efectes exclusivament estadístics.",
+   "Té caràcter normatiu i estableix les condicions individuals de cada empleat públic.",
+   "És un instrument tècnic d’ordenació que defineix les característiques dels llocs, sense incloure dades personals.",
+   "És un mecanisme de provisió de llocs de treball amb efectes directes en els processos selectius."
+  ],
+  "answer": 2,
+  "explanation": "La RLT és un instrument tècnic que ordena els llocs de treball sense identificar persones ni afectar processos selectius, amb finalitat organitzativa i estructural, segons art. 74 de l’EBEP.",
+  "source": "Simulacre teòric 4 · pregunta 24",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-25",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina de les següents situacions no computa a efectes de triennis?",
+  "options": [
+   "Permís per malaltia comuna.",
+   "Excedència voluntària per interès particular.",
+   "Vacances anuals retribuïdes.",
+   "Llicència per atendre fill menor."
+  ],
+  "answer": 1,
+  "explanation": "L’excedència per interès particular no computa a efectes de triennis ni antiguitat, segons l’art. 89.1 del TREBEP.",
+  "source": "Simulacre teòric 4 · pregunta 25",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-26",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Pel que fa al règim de permisos dels empleats públics, assenyala l’opció correcta:",
+  "options": [
+   "Tots els permisos tenen caràcter retribuït per garantir drets socials.",
+   "No existeixen permisos no retribuïts en l’àmbit públic.",
+   "Els permisos poden ser retribuïts o no segons la seva naturalesa i regulació.",
+   "Els permisos substitueixen les situacions administratives."
+  ],
+  "answer": 2,
+  "explanation": "Els permisos poden ser retribuïts o no segons la seva naturalesa i regulació, garantint compatibilitat amb drets laborals i necessitats del servei, segons art. 48 de l’EBEP.",
+  "source": "Simulacre teòric 4 · pregunta 26",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-27",
+  "type": "teoric",
+  "topic": "t21",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de retribucions del personal de l’Administració, el complement específic retribueix principalment:",
+  "options": [
+   "El rendiment extraordinari del funcionari.",
+   "Les condicions particulars del lloc de treball.",
+   "L’antiguitat en l’administració.",
+   "La titulació acadèmica exigida."
+  ],
+  "answer": 1,
+  "explanation": "El complement específic retribueix exclusivament les condicions particulars del lloc de treball, és a dir, factors com la dificultat tècnica, el grau de responsabilitat, la dedicació, la penositat, la perillositat o la incompatibilitat exigible en determinats llocs. Això ho estableix expressament l’article 24.b del TREBEP, que preveu que les Administracions han de fixar les retribucions complementàries tenint en compte aquests elements singulars, i es desenvolupa en l’article 103.1.b del Decret legislatiu 1/1997, que determina que el complement específic s’assigna a cada lloc per retribuir les seves condicions especials, les quals han de constar a la RLT. Per això, el complement específic no està vinculat ni al rendiment, ni a l’antiguitat, ni a la titulació, sinó a les característiques materials i funcionals del lloc exercit, i constitueix el mecanisme retributiu destinat a compensar les exigències intrínseques de determinades funcions.",
+  "source": "Simulacre teòric 4 · pregunta 27",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-28",
+  "type": "teoric",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina situació administrativa, amb caràcter general, no comporta reserva del lloc de treball?",
+  "options": [
+   "Servei actiu.",
+   "Serveis especials.",
+   "Excedència voluntària per interès particular.",
+   "Excedència per cura de familiars."
+  ],
+  "answer": 2,
+  "explanation": "L’excedència voluntària per interès particular no comporta reserva del lloc de treball, a diferència de situacions com els serveis especials, segons art. 89 del TREBEP.",
+  "source": "Simulacre teòric 4 · pregunta 28",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-29",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de règim disciplinari del personal funcionari, la sanció de separació del servei implica…",
+  "options": [
+   "Suspensió temporal.",
+   "Canvi de lloc.",
+   "Pèrdua definitiva de la condició de funcionari.",
+   "Reducció de jornada."
+  ],
+  "answer": 2,
+  "explanation": "La separació del servei comporta la pèrdua definitiva de la condició de funcionari i constitueix la sanció més greu, segons art. 96 de l’EBEP.",
+  "source": "Simulacre teòric 4 · pregunta 29",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M4-30",
+  "type": "teoric",
+  "topic": "t23",
+  "level": "MASTER",
+  "context": "",
+  "question": "En relació amb les modalitats d’organització dels recursos preventius previstes al Reial decret 39/1997, quin dels següents supòsits obliga l’empresari a constituir un servei de prevenció propi, sense possibilitat d’optar per modalitats alternatives?",
+  "options": [
+   "Que l’empresa tingui menys de 10 persones treballadores, sempre que l’empresari estigui disposat a assumir personalment l’activitat preventiva i mantingui les condicions operatives mínimes per garantir l’aplicació d’una política interna de prevenció adaptada al funcionament diari del centre de treball.",
+   "Que l’empresa realitzi activitats no incloses a l’Annex I del Reglament dels serveis de prevenció, però que, a criteri de l’empresari, requereixin una supervisió més pròxima, sense que existeixi obligació normativa específica que determini la creació d’un servei propi.",
+   "Que l’empresa superi les 500 persones treballadores, cas en què la magnitud de la plantilla exigeix un dispositiu preventiu intern estructurat, dotat de mitjans humans i materials suficients, capaç d’assumir les funcions de planificació preventiva, vigilància de la salut i avaluació de riscos sense recórrer necessàriament a entitats externes.",
+   "Que la Inspecció de Treball recomani una revisió puntual del sistema preventiu, però sense emetre cap informe formal ni cap resolució que determini l’obligatorietat de modificar la modalitat organitzativa existent."
+  ],
+  "answer": 2,
+  "explanation": "El Reial decret 39/1997 estableix expressament que l’empresari ha de constituir un servei de prevenció propi quan la plantilla supera els 500 treballadors, d’acord amb els criteris que regulen les modalitats preventives i les exigències de capacitat organitzativa definides per la normativa vigent en prevenció de riscos laborals.",
+  "source": "Simulacre teòric 4 · pregunta 30",
+  "origin": "model",
+  "status": "revisada"
+ }
+]

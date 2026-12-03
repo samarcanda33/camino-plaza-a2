@@ -1,0 +1,762 @@
+[
+ {
+  "id": "P-M6-01",
+  "type": "practic",
+  "topic": "t02",
+  "level": "PRINCIPIANTE",
+  "context": "Des de fa uns mesos heu començat a treballar com a tècnic/a superior a un departament de la Generalitat, i us trobeu que heu de resoldre les situacions i/o consultes següents:",
+  "question": "Ets tècnic al Departament d’Interior i Seguretat Pública i has d’encarregar una avaluació externa perquè no teniu mitjans suficients per fer-la directament des de la vostra unitat. El teu cap et diu que l’encarreguis a l’agència de la Generalitat que té la funció d’avaluar les polítiques públiques dels departaments de la Generalitat. A qui l’encarregaràs?",
+  "options": [
+   "A l’AQUAS.",
+   "A IVÀLUA.",
+   "A l’AQU.",
+   "A ningú perquè no hi ha cap agència de la Generalitat que no sigui sectorial."
+  ],
+  "answer": 3,
+  "explanation": "L’AQUAS és l'Agència de Qualitat i Avaluació Sanitàries de Catalunya és una entitat de dret públic adscrita al Departament de Salut de la Generalitat de Catalunya que actua al servei de les polítiques públiques i està sotmesa a l'ordenament jurídic privat; fa avaluacions únicament del sector sanitari. IVÀLUA és l’Institut Català d’Avaluació de Polítiques Públiques; fa avaluacions de polítiques de diferents sectors per encàrrec dels organismes públics però no és una agència, és un consorci format per la Diputació de Barcelona, la Generalitat de Catalunya i la Universitat Pompeu Fabra. L'AQU és l’Agència per a la Qualitat del Sistema Universitari de Catalunya; té com a objectiu l'avaluació, l'acreditació i la certificació de la qualitat en l'àmbit de les universitats i dels centres d'ensenyament superior de Catalunya. Per tant la resposta correcta és la d) perquè les agències públiques d’avaluació que hi ha a Catalunya són sectorials.",
+  "source": "Simulacre pràctic 6 · pregunta 1",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-02",
+  "type": "practic",
+  "topic": "t02",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Has començat a treballar com a tècnic a la Direcció General de Polítiques Ambientals i Medi Natural i has de fer un Informe d’Impacte Econòmic i Social (IIES) d’una intervenció en la que has de calcular els beneficis socials d’un nou parc natural. Quin d’aquests no és un mètode de valoració que et pot servir per monetizar els beneficis socials de la creació d’un nou parc natural?",
+  "options": [
+   "Anàlisi financer.",
+   "Preus hedònics.",
+   "Cost del viatge.",
+   "Valoració contingent."
+  ],
+  "answer": 0,
+  "explanation": "Els preus hedònics és un mètode que es pot utilitzar per monetizar els beneficis socials d’un parc natural; el cost del viatge i la valoració contingent també. Contràriament l’anàlisi financer és el que cal fer per actualitzar els costos i beneficis nets al moment actual un cop monetitzats, però no permet monetitzar-los.",
+  "source": "Simulacre pràctic 6 · pregunta 2",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-03",
+  "type": "practic",
+  "topic": "t04",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El teu departament vol publicar els resultats de les enquestes de satisfacció dels serveis prestats. El teu superior et pregunta on s’han de publicar. Li contestes el següent:",
+  "options": [
+   "Exclusivament al DOGC.",
+   "Al Portal de la Transparència.",
+   "Al registre administratiu.",
+   "A la memòria pressupostària."
+  ],
+  "answer": 1,
+  "explanation": "L’art. 60 de la Llei 19/2014 estableix que el Portal de la Transparència ha de publicar els resultats de les enquestes de satisfacció dels usuaris dels serveis públics.",
+  "source": "Simulacre pràctic 6 · pregunta 3",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-04",
+  "type": "practic",
+  "topic": "t05",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "T’adones que a la unitat on treballes hi ha un procediment de declaració de lesivitat iniciat fa 7 mesos que no s'ha resolt. Quina decisió ha de prendre l'òrgan competent al respecte?",
+  "options": [
+   "Dictar la resolució de lesivitat immediatament, abans que transcorri més temps.",
+   "Declarar la caducitat del procediment i l'arxiu de les actuacions.",
+   "Declarar la caducitat del procediment si s’havia iniciat d’ofici, o entendre que s’ha produït silenci desestimatori si s’havia sol·licitat a instància de part.",
+   "Es podria prorrogar el termini per 6 mesos més, sense necessitat de motivació."
+  ],
+  "answer": 1,
+  "explanation": "En els procediments iniciats d'ofici (com és el cas de la lesivitat, en què només es pot iniciar d’ofici) que poden produir efectes desfavorables, el venciment del termini de 6 mesos produeix la caducitat (art. 107 Llei 39/2015).",
+  "source": "Simulacre pràctic 6 · pregunta 4",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-05",
+  "type": "practic",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Una persona va interposar recurs d’alçada contra una resolució, el qual se li ha desestimat i en la notificació s’indica que la resolució posa fi a la via administrativa. Davant això et pregunta si pot interposar recurs de reposició, i li contestes:",
+  "options": [
+   "Sí, perquè la resolució d'alçada posa fi a la via administrativa i per tant es pot interposar el recurs de reposició.",
+   "No, contra la resolució d'un recurs d'alçada no es pot interposar cap altre recurs ordinari.",
+   "No, contra la resolució d’un recurs d’alçada no es pot interposar cap altre recurs administratiu, ni ordinari ni extraordinari.",
+   "Només podria presentar aquest recurs si el vici és de nul·litat de ple dret."
+  ],
+  "answer": 1,
+  "explanation": "L'article 122.3 prohibeix interposar recursos ordinaris successius; un cop resolt el recurs d’alçada, la via administrativa està esgotada. Al respecte, l’article 122.3 Llei 39/2015 disposa expressament que “Contra la resolució d'un recurs d'alçada no es pot interposar cap altre recurs administratiu, llevat del recurs extraordinari de revisió, en els casos que estableix l'article 125.1.”",
+  "source": "Simulacre pràctic 6 · pregunta 5",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-06",
+  "type": "practic",
+  "topic": "t06",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En un recurs contenciós que una empresa presentà l’any 2025 davant un Jutjat del Contenciós Administratiu i que afecta la teva unitat on prestes servei, ja a l’any 2026 has de dirigir un escrit a aquest òrgan judicial. Com t’hi has de dirigir atesa la seva denominació vigent?",
+  "options": [
+   "Jutjat de Pau provincials Administratius.",
+   "Secció del contenciós administratiu del Tribunal d'Instància.",
+   "Sala Unipersonal de l'Audiència Nacional.",
+   "Tribunals Superiors de Primera Instància."
+  ],
+  "answer": 1,
+  "explanation": "La Llei orgànica 1/2025 ha creat els Tribunals d'Instància, on els antics jutjats s'integren com a Seccions del contenciós administratiu.",
+  "source": "Simulacre pràctic 6 · pregunta 6",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-07",
+  "type": "practic",
+  "topic": "t08",
+  "level": "MASTER",
+  "context": "",
+  "question": "Un ciutadà es presenta a la teva oficina de registre amb una sol·licitud en paper. Ell no és un subjecte obligat a relacionar-se electrònicament. Com has d'actuar d'acord amb el model d'oficina d'assistència?",
+  "options": [
+   "Obligar-lo a anar a un locutori per fer el tràmit en línia.",
+   "Recollir el paper i guardar-lo a l'arxiu físic departamental.",
+   "Digitalitzar la documentació, retornar-li els originals i lliurar-li un rebut de l'assentament registral electrònic.",
+   "Dir-li que només s'accepten instàncies electròniques segons la Llei 40/2015, i que en tot cas se li pot facilitar assistència per tal d’ajudar-lo a que ell mateix ho pugui fer."
+  ],
+  "answer": 2,
+  "explanation": "Les oficines de registre funcionen com a punts d'assistència on es digitalitza la documentació presentada en paper per integrar-la al sistema electrònic, retornant l'original al ciutadà.",
+  "source": "Simulacre pràctic 6 · pregunta 7",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-08",
+  "type": "practic",
+  "topic": "t07",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Un ciutadà rep el mateix acte notificat per correu postal certificat (en paper) el dia 26/3/2026 i a través de la Seu Electrònica el dia 27/3/2026. Quina data es pren com a vàlida per al còmput del termini de recursos?",
+  "options": [
+   "El 26/3/2026, perquè és la primera que s'ha produït.",
+   "El 27/3/2026, perquè el canal electrònic sempre és preferent.",
+   "La data per la qual opti la persona interessada.",
+   "Cap; la doble notificació anul·la el procediment."
+  ],
+  "answer": 0,
+  "explanation": "Segons l’art. 41.7 Llei 39/2015, si un acte es notifica per diverses vies, s’ha de prendre com a data de notificació la d’aquella que s’hagi produït en primer lloc.",
+  "source": "Simulacre pràctic 6 · pregunta 8",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-09",
+  "type": "practic",
+  "topic": "t08",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El teu departament vol garantir la recuperació i accés a documents al llarg del temps. Al respecte, el teu superior et pregunta per quina seria una mesura clau a tenir en compte:",
+  "options": [
+   "Utilitzar formats estandarditzats i sistemes de gestió documental.",
+   "Guardar només les còpies en paper als arxius centrals de cada departament.",
+   "Eliminar els documents electrònics periòdicament.",
+   "Publicar-los tots al web."
+  ],
+  "answer": 0,
+  "explanation": "La preservació digital exigeix formats adequats i sistemes de gestió documental que garanteixin l’accés al llarg del temps.",
+  "source": "Simulacre pràctic 6 · pregunta 9",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-10",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes al Departament de Territori de la Generalitat de Catalunya, a la unitat de contractació. El departament vol licitar un contracte de serveis de manteniment d’edificis administratius. Durant la preparació del procediment de contractació, l’òrgan de contractació ha de designar una persona que supervisi l’execució del contracte i que pugui donar instruccions al contractista per garantir que la prestació es realitza correctament. Aquesta figura és:",
+  "options": [
+   "El president de la mesa de contractació.",
+   "El responsable del contracte.",
+   "El secretari de la mesa de contractació.",
+   "L’interventor del departament."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 62.1 de la LCSP, els òrgans de contractació han de designar un responsable del contracte, que és l’encarregat de supervisar l’execució del contracte i adoptar les decisions i instruccions necessàries per assegurar la correcta realització de la prestació.",
+  "source": "Simulacre pràctic 6 · pregunta 10",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-11",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "En el marc de la preparació del contracte de subministrament d’equipament mèdic del Departament de Salut, sorgeixen diversos dubtes interpretatius sobre l’aplicació de la normativa de contractació pública. Davant aquesta situació, es planteja la possibilitat de sol·licitar informe a un òrgan especialitzat de l’Administració de la Generalitat que exerceix funcions consultives en aquesta matèria. En relació amb aquest òrgan, és correcte afirmar que:",
+  "options": [
+   "La Junta Consultiva de Contractació Pública de Catalunya és l’òrgan consultiu específic en matèria de contractació pública de la Generalitat i del seu sector públic.",
+   "La Junta Consultiva de Contractació Pública de Catalunya és l’òrgan de contractació de la Generalitat.",
+   "La Junta Consultiva de Contractació Pública de Catalunya és l’òrgan encarregat d’adjudicar contractes harmonitzats.",
+   "La Junta Consultiva de Contractació Pública de Catalunya és un òrgan dependent del Tribunal de Comptes."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 328 de la LCSP, les juntes consultives de contractació pública són òrgans col·legiats de consulta en matèria de contractació pública. En l’àmbit de Catalunya, la Junta Consultiva de Contractació Pública de Catalunya exerceix aquestes funcions consultives per a l’Administració de la Generalitat i el seu sector públic.",
+  "source": "Simulacre pràctic 6 · pregunta 11",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-12",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes a la Direcció General de Contractació Pública del Departament d’Economia i Hisenda de la Generalitat de Catalunya. En el marc d’una sessió formativa adreçada al personal de contractació dels diferents departaments es comenta que el paper de l’Oficina Independent de Regulació i Supervisió de la Contractació, creada amb la finalitat de garantir el correcte funcionament del sistema de contractació pública. En relació amb aquest òrgan, és correcte afirmar que:",
+  "options": [
+   "És l’òrgan encarregat d’adjudicar els contractes harmonitzats.",
+   "Té com a funció principal supervisar l’aplicació de la legislació de contractes del sector públic.",
+   "És l’òrgan encarregat d’elaborar els plecs de clàusules administratives particulars.",
+   "Té com a funció formalitzar els contractes del sector públic."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 332 de la LCSP, l’Oficina Independent de Regulació i Supervisió de la Contractació té com a finalitat vetllar per la correcta aplicació de la legislació de contractació pública.",
+  "source": "Simulacre pràctic 6 · pregunta 12",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-13",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament d’Educació de la Generalitat de Catalunya preveu diverses actuacions per millorar les instal·lacions d’un institut públic. En aquest àmbit, es planteja la possibilitat que una empresa privada construeixi i gestioni un aparcament subterrani al recinte escolar, que podria ser utilitzat també pels veïns del barri. En relació amb la possible concessió per construir i explotar l’aparcament subterrani del centre educatiu, els serveis jurídics recorden que perquè existeixi un contracte de concessió d’obres és necessari que es produeixi una circumstància determinada vinculada a l’explotació de l’obra. Aquesta circumstància consisteix en:",
+  "options": [
+   "La transferència al concessionari del risc operacional derivat de l’explotació de l’obra.",
+   "L’existència obligatòria d’una subvenció pública.",
+   "El pagament íntegre del contracte per part de l’Administració.",
+   "L’absència total de risc econòmic per al concessionari."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 14 de la LCSP, en els contractes de concessió d’obres el concessionari assumeix el risc operacional de l’explotació de l’obra, que pot consistir en el risc de demanda o de subministrament.",
+  "source": "Simulacre pràctic 6 · pregunta 13",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-14",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament de Salut vol licitar la construcció d’un nou edifici destinat a laboratoris clínics dins del recinte hospitalari. Durant la licitació del contracte per a la construcció del nou edifici hospitalari, un dels tècnics planteja si les comunicacions amb els licitadors poden realitzar- se oralment en determinades fases del procediment. En relació amb aquesta qüestió, la normativa de contractació pública estableix que:",
+  "options": [
+   "Les comunicacions en els procediments de contractació s’han de realitzar exclusivament per mitjans electrònics, excepte en determinats casos en què es permet la comunicació oral per a qüestions no essencials.",
+   "Les comunicacions amb els licitadors només poden realitzar-se oralment.",
+   "Les comunicacions amb els licitadors s’han de realitzar sempre per escrit en paper.",
+   "Les comunicacions orals són el sistema preferent en els procediments de contractació pública."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb la Disposició addicional 15a de la LCSP, les comunicacions en els procediments de contractació s’han de practicar per mitjans electrònics, tot i que es permet la comunicació oral per a qüestions diferents dels elements essencials del procediment, sempre que el seu contingut quedi degudament documentat.",
+  "source": "Simulacre pràctic 6 · pregunta 14",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-15",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament d’Interior de la Generalitat de Catalunya inicia un procediment de licitació per contractar el subministrament de sistemes de comunicació mòbil per als vehicles policials. Un cop adjudicat el contracte, l’òrgan de contractació ha de comunicar determinades dades del contracte al Registre públic de contractes de Catalunya (RPC). Algunes empreses participants estan inscrites al Registre d’empreses licitadores i classificades de Catalunya (RELIC). En relació amb aquesta obligació, és correcte afirmar que els poders adjudicadors han de comunicar:",
+  "options": [
+   "Només els contractes d’obres.",
+   "Les dades bàsiques dels contractes adjudicats.",
+   "Exclusivament els contractes harmonitzats.",
+   "Només els contractes superiors a 1 milió d’euros."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 346 de la LCSP, els poders adjudicadors han de comunicar al registre les dades bàsiques dels contractes adjudicats.",
+  "source": "Simulacre pràctic 6 · pregunta 15",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-16",
+  "type": "practic",
+  "topic": "t09",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El Departament de Cultura de la Generalitat de Catalunya vol licitar un contracte per al subministrament i instal·lació d’equipament audiovisual per a diversos museus públics. Per identificar correctament l’objecte del contracte en els anuncis de licitació, l’òrgan de contractació utilitza el sistema de codificació europeu corresponent. Aquest sistema és:",
+  "options": [
+   "El registre RELIC.",
+   "El sistema VEC.",
+   "El codi CPV.",
+   "El sistema DOUE."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’article 2.4 de la LCSP, les prestacions objecte dels contractes s’han d’identificar mitjançant la nomenclatura del CPV (Common Procurement Vocabulary).",
+  "source": "Simulacre pràctic 6 · pregunta 16",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-17",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament de Territori vol licitar un contracte per al manteniment i actualització de sistemes informàtics de gestió del transport públic. Un cop presentades les ofertes, un particular demana accedir íntegrament a l’oferta de l’empresa que s’ha presentat. Al respecte, consideres adequat invocar el principi de confidencialitat en la contractació pública, pel qual…",
+  "options": [
+   "L’òrgan de contractació pot divulgar tota la informació de les ofertes.",
+   "L’òrgan de contractació no pot divulgar informació designada com a confidencial pels licitadors.",
+   "Les ofertes no poden contenir informació confidencial.",
+   "La confidencialitat només s’aplica als contractes d’obres."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 133.1 de la LCSP, “sens perjudici del que disposa la legislació vigent en matèria d'accés a la informació pública i de les disposicions que conté aquesta Llei relatives a la publicitat de l'adjudicació ia la informació que s'ha de donar als candidats i als licitadors, els òrgans de contractació no poden divulgar la informació facilitada pels empresaris que aquests hagin designat com a confidencial en el moment de presentar la seva oferta. El caràcter de confidencial afecta, entre altres, els secrets tècnics o comercials, els aspectes confidencials de les ofertes i qualssevol altres informacions el contingut de les quals pugui ser utilitzat per falsejar la competència, ja sigui en aquest procediment de licitació o en altres posteriors”.",
+  "source": "Simulacre pràctic 6 · pregunta 17",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-18",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament d’Acció Climàtica de la Generalitat de Catalunya vol licitar un contracte per al subministrament de sensors ambientals per monitoritzar la qualitat de l’aire en diversos municipis. Un cop s’han incorporat a l’expedient de contractació la resolució d’inici, la memòria justificativa i els plecs que han de regir el contracte de sensors ambientals, l’òrgan de contractació ha de prendre una decisió formal abans que les empreses puguin presentar les seves ofertes. Quina és l’actuació administrativa que correspon realitzar en aquest moment del procediment?",
+  "options": [
+   "L’òrgan de contractació dicta una resolució aprovant l’expedient i acordant l’obertura del procediment d’adjudicació.",
+   "L’òrgan de contractació remet l’expedient a la intervenció general per tal que aprovi el crèdit de l’expedient.",
+   "Els licitadors poden presentar ofertes sense necessitat de cap actuació prèvia.",
+   "L’expedient es trasllada automàticament al Registre públic de contractes."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 116 de la LCSP, una vegada s’ha incorporat a l’expedient de contractació la resolució d’inici, la memòria i els plecs o document descriptiu – el que la LCSP anomena un cop completat l’expedient - l’òrgan de contractació ha de dictar una resolució motivada aprovant l’expedient i disposant l’obertura formal del procediment d’adjudicació i també l’aprovació de la despesa. No obstant això, l’article 117.1 de la LCSP preveu 2 excepcions a l’automatisme de l’aprovació de la despesa: - Quan es tracti de contractes en relació amb els quals no s’hagi pogut fixar prèviament el pressupost, i aquest s’hagi de presentar pel licitador. - Que es prevegi una altra cosa a les normes de desconcentració o de delegació. En aquest cas, l’aprovació l’ha de fer l’òrgan competent. Aquesta resolució ha de ser objecte de publicació al perfil de contractant.",
+  "source": "Simulacre pràctic 6 · pregunta 18",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-19",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament de Justícia vol licitar un contracte per al servei de manteniment dels sistemes informàtics dels jutjats de Catalunya. Durant la redacció dels plecs del contracte de manteniment informàtic dels jutjats, els tècnics del Departament de Justícia revisen el contingut del plec de prescripcions tècniques per assegurar-se que no inclou requisits que puguin restringir injustificadament la concurrència d’empreses en la licitació. Quina regla ha de respectar la definició de les prescripcions tècniques del contracte?",
+  "options": [
+   "Poden referir-se sempre a una marca concreta de producte.",
+   "Han d’evitar referències a una fabricació o procedència determinada que pugui afavorir o excloure determinades empreses, llevat que estigui justificat.",
+   "Només poden establir requisits tècnics si ho sol·liciten els licitadors.",
+   "Només poden referir-se a solucions tecnològiques desenvolupades per empreses espanyoles."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 126 de la LCSP, les prescripcions tècniques no poden fer referència a una fabricació, procedència o marca concreta si això té per efecte afavorir o excloure determinats operadors econòmics, llevat que estigui degudament justificat.",
+  "source": "Simulacre pràctic 6 · pregunta 19",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-20",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "El Departament de Cultura necessita contractar la restauració de diverses peces arqueològiques procedents d’un jaciment romà. El pressupost estimat del contracte és de 12.000 euros, motiu pel qual l’òrgan de contractació decideix tramitar-lo com a contracte menor. En tramitar el contracte menor de restauració, el contractista es posa en contacte amb tu per tal de procedir a la formalització del contracte ja que, al seu entendre, no es pot procedir a iniciar els treballs fins que no s’ha dut a terme. Què li has de dir?",
+  "options": [
+   "Que els contractes menors no requereixen formalització en document administratiu.",
+   "Que per tal de procedir a la formalització ha de transcórrer el termini legal de 15 dies hàbils des de la publicació de l’anunci d’adjudicació al perfil del contractant.",
+   "Que primer cal elevar el contracte a escriptura pública",
+   "Cap de les anteriors és correcte."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 153.2 de la LCSP, els contractes menors no requereixen la seva formalització en document administratiu del que seria el contracte.",
+  "source": "Simulacre pràctic 6 · pregunta 20",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-21",
+  "type": "practic",
+  "topic": "t12",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament de Salut de la Generalitat de Catalunya ha adjudicat un contracte de subministrament d’equipament mèdic per a diversos hospitals públics. El contracte es va formalitzar fa tres mesos i inclou una clàusula al plec de clàusules administratives particulars que preveu la possibilitat de modificar el contracte en determinades circumstàncies relacionades amb l’augment de la demanda hospitalària. Un cop aprovada una modificació del contracte de subministrament, el Departament de Salut ha de complir les obligacions de transparència previstes a la normativa. Quina actuació ha de realitzar l’òrgan de contractació?",
+  "options": [
+   "Publicar l’anunci de modificació al perfil de contractant.",
+   "Comunicar-la només al contractista.",
+   "Publicar l’anunci de modificació al Diari Oficial de la Generalitat de Catalunya.",
+   "No és necessari cap tràmit de publicitat."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 207.3 de la LCSP, els òrgans de contractació que hagin modificat un contracte durant la seva vigència, independentment de si aquest està o no subjecte a una regulació harmonitzada i de la causa que justifiqui la modificació, han de publicar en tot cas un anunci de modificació en el perfil de contractant de l’òrgan de contractació en el termini de 5 dies des de l’aprovació d’aquesta modificació, que s’ha d’acompanyar de les al·legacions del contractista i de tots els informes que, si s’escau, s’hagin sol·licitat amb caràcter previ a la seva aprovació, inclosos els aportats per l’adjudicatari o els emesos pel mateix òrgan de contractació.",
+  "source": "Simulacre pràctic 6 · pregunta 21",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-22",
+  "type": "practic",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En un contracte de manteniment de carreteres del Departament de Territori, l’empresa adjudicatària planteja constituir la garantia mitjançant la retenció de preu, és a dir, retenir un import en les factures que emeti en concepte de l’execució del contracte. En quina circumstància és possible constituir la garantia definitiva mitjançant retenció en el preu?",
+  "options": [
+   "Quan el contracte sigui d’obres, subministraments o serveis i aquesta possibilitat estigui prevista als plecs.",
+   "Només en contractes menors.",
+   "Només en contractes de concessió d’obres.",
+   "Només en contractes subjectes a regulació harmonitzada."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb els articles 108.2 de la LCSP, la garantia definitiva pot constituir-se mitjançant retenció en el preu en contractes d’obres, subministraments o serveis, sempre que aquesta possibilitat estigui prevista als plecs de clàusules administratives particulars.",
+  "source": "Simulacre pràctic 6 · pregunta 22",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-23",
+  "type": "practic",
+  "topic": "t12",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament d’Educació de la Generalitat de Catalunya ha adjudicat un contracte de subministrament de 3.000 ordinadors portàtils per a centres educatius públics amb un preu final ofert de 900.000 € (IVA exclòs). Durant el període de garantia, alguns centres educatius detecten defectes en diversos equips i el Departament d’Educació requereix al contractista que els repari. L’empresa no atén aquest requeriment dins del termini concedit. Davant d’aquesta situació, quin ús pot fer l’Administració de la garantia definitiva?",
+  "options": [
+   "Executar la garantia per cobrir les responsabilitats derivades del defectuós compliment del contracte.",
+   "Convertir la garantia en una penalitat administrativa sense més tràmit.",
+   "Retornar la garantia al contractista perquè ja s’ha lliurat el material.",
+   "Utilitzar la garantia únicament per pagar les factures pendents."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 110 de la LCSP, la garantia definitiva respon de les responsabilitats derivades de l’execució del contracte, incloent-hi els defectes en la prestació o l’incompliment de les obligacions del contractista.",
+  "source": "Simulacre pràctic 6 · pregunta 23",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-24",
+  "type": "practic",
+  "topic": "t15",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El teu departament ha de resoldre una convocatòria amb moltes sol·licituds que compleixen els requisits, però el crèdit és insuficient. Les bases preveuen repartir els diners proporcionalment entre tots. Com s'anomena aquest sistema?",
+  "options": [
+   "Concurrència competitiva amb prelació.",
+   "Concurrència no competitiva.",
+   "Concessió directa nominativa.",
+   "Subvenció per ordre de registre."
+  ],
+  "answer": 1,
+  "explanation": "El sistema de prorrateig és una excepció anomenada \"concurrència no competitiva\", on no es fa prelació sinó distribució proporcional ​(art. 55.1, 2n paràgraf, Reglament LGS).",
+  "source": "Simulacre pràctic 6 · pregunta 24",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-25",
+  "type": "practic",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Heu calculat que el cost de tramitar la revocació d'una petita subvenció és superior a la quantitat a recuperar. A partir de quin import mínim és obligatori iniciar el procediment segons la Resolució ECF/4655/2024?",
+  "options": [
+   "100 euros.",
+   "270 euros, exclosos els interessos.",
+   "250 euros, exclosos els interessos.",
+   "No hi ha mínim, s'ha de recuperar fins a l'últim cèntim."
+  ],
+  "answer": 1,
+  "explanation": "La Resolució ECF/4655/2024 fixa en 270 euros l'import mínim per iniciar el procediment de revocació per evitar que resulti antieconòmic per a la Generalitat.",
+  "source": "Simulacre pràctic 6 · pregunta 25",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-26",
+  "type": "practic",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament de Salut, en el qual treballes, vol expropiar unes finques per ampliar un hospital públic, i en la tramitació de l’expedient que instrueixes pertoca dur a terme la fase de declaració de necessitat d’ocupació. Quin termini d'informació pública s'ha d'obrir perquè els interessats puguin formular al·legacions?",
+  "options": [
+   "10 dies",
+   "15 dies",
+   "Un mes.",
+   "30 dies naturals."
+  ],
+  "answer": 1,
+  "explanation": "L'article 18 de la LEF fixa un període d'informació pública de 15 dies per a la declaració de necessitat d'ocupació.",
+  "source": "Simulacre pràctic 6 · pregunta 26",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-27",
+  "type": "practic",
+  "topic": "t16",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El departament de la Generalitat en el que treballes vol expropiar només una cantonada d'una finca, però el propietari al·lega que la part que li queda sense expropiar no li serveix per a res, i pregunta què pot fer davant aquesta situació?",
+  "options": [
+   "Res, ha de suportar el perjudici de l’expropiació perquè ja es compensa amb el preu just que se li abonarà.",
+   "Pot deixar que l’Administració ocupi per la via de fet també l’espai que no li serveix, i així reclamar una indemnització superior.",
+   "Pot denunciar els fets davant el Jurat d’Expropiació Forçosa.",
+   "Pot sol·licitar l'expropiació total de la finca."
+  ],
+  "answer": 3,
+  "explanation": "Si l'expropiació parcial fa que la resta de la finca sigui antieconòmica, el propietari pot demanar l'expropiació total (art. 23 LEF).",
+  "source": "Simulacre pràctic 6 · pregunta 27",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-28",
+  "type": "practic",
+  "topic": "t17",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "El Departament d’Habitatge de la Generalitat està preparant el pressupost per al nou Pla de Rehabilitació Energètica 2027–2030, que inclou actuacions que s’estendran durant diversos exercicis pressupostaris. Per garantir la continuïtat del pla, cal iniciar diversos contractes amb compromisos de despesa pluriennals. Durant una reunió interna, sorgeixen dubtes sobre quin òrgan és competent per aprovar aquests compromisos, ja que és una decisió que afecta la planificació financera de diversos anys i requereix el procediment establert per la normativa pressupostària de la Generalitat. El director tècnic del Pla et demana que ho aclareixis en un informe breu. Dins d’aquest informe, respons la pregunta següent: Quin òrgan aprova els compromisos de despesa pluriennals?",
+  "options": [
+   "La Direcció General del Programa",
+   "El Govern de la Generalitat",
+   "La Intervenció Delegada",
+   "El Parlament"
+  ],
+  "answer": 1,
+  "explanation": "Segons disposa el punt 3 l’article 36 del Decret legislatiu 3/2002, de 24 de desembre, pel qual s'aprova el Text refós de la Llei de finances públiques de Catalunya, la part de la despesa corresponent als exercicis futurs i l'ampliació, quan s'escaigui, del nombre d'anualitats ha d'ésser determinada pel Govern a proposta del conseller o de la consellera d'Economia i Finances.",
+  "source": "Simulacre pràctic 6 · pregunta 28",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-29",
+  "type": "practic",
+  "topic": "t17",
+  "level": "MASTER",
+  "context": "",
+  "question": "La Intervenció Delegada del teu departament rep l’encàrrec d’elaborar un informe de control posterior sobre l’execució d’una línia de despesa destinada al suport de projectes d’innovació tecnològica. Durant l’exercici anterior, aquesta línia de despesa ha finançat diferents actuacions, però s’han detectat possibles desviacions en terminis, execució pressupostària i justificació documental. Per aquest motiu, la Intervenció Delegada ha de dur a terme una revisió completa de les operacions realitzades, amb l’objectiu de determinar si el procediment s’ha ajustat a la normativa i si es poden introduir millores per a futures convocatòries. Un tècnic nou incorporat pregunta quin és exactament l’abast del control posterior, ja que sovint el confon amb el control previ o amb les auditories d’eficiència. Per aclarir la qüestió, en la nota explicativa que elabores respons la pregunta següent: Quina és la finalitat o en què consisteix el control posterior de la Intervenció?",
+  "options": [
+   "Té com a finalitat donar seguretat jurídica als actes, els expedients i els procediments de despesa de la gestió econòmica i financera, així com la seva millora a través de recomanacions per corregir les actuacions que així ho requereixin.",
+   "Consisteix en la verificació de l’eficàcia i l’eficiència, com també el registre i la comptabilització adequats de la totalitat de les operacions dutes a terme.",
+   "Consisteix en la intervenció prèvia de la liquidació de la despesa o reconeixement d’obligacions com la facultat de la intervenció per comprovar, abans que es dicti la resolució corresponent.",
+   "Consisteix exclusivament a determinar l’eficàcia de la gestió realitzada en relació als seus objectius i el grau d'economia i d’eficiència en l'ús dels recursos disponibles."
+  ],
+  "answer": 0,
+  "explanation": "El control posterior té per objecte comprovar que els actes, els expedients i els documents de despesa s’han ajustat a les normes jurídiques i procedimentals establertes per a cada matèria. El control posterior té com a finalitat donar seguretat jurídica als actes, els expedients i els procediments de despesa de la gestió econòmica i financera, així com la seva millora a través de recomanacions per corregir les actuacions que així ho requereixin. En el seu cas, també tindrà com a finalitat, determinar l’eficàcia de la gestió realitzada en relació amb els seus objectius i el grau d'economia i d’eficiència en l'ús dels recursos disponibles.",
+  "source": "Simulacre pràctic 6 · pregunta 29",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-30",
+  "type": "practic",
+  "topic": "t14",
+  "level": "MASTER",
+  "context": "",
+  "question": "La Intervenció Delegada del departament està revisant la justificació final d’un conveni nominatiu signat amb una fundació dedicada al foment de la innovació social. L’import total del conveni és de 1,8 milions d’euros, i la fundació ha presentat la memòria econòmica i justificativa dins del termini establert. Durant l’anàlisi dels documents, la Intervenció detecta diversos incompliments greus: S’hi imputen despeses que no tenen relació directa amb l’objecte del conveni. En la contractació de serveis a tercers, no s’acrediten els principis de publicitat i concurrència, malgrat que eren exigibles segons la normativa aplicable. Una part significativa del pressupost s’ha destinat a activitats no previstes en el conveni ni en les seves bases d’execució. Davant d’aquests fets, l’interventor/a formula una objecció suspensiva, atès que els incompliments podrien tenir un impacte econòmic rellevant i afectar la correcta aplicació dels fons públics. La situació es comunica a la Secretaria General per valorar les actuacions a seguir. Atenent la gravetat de les irregularitats, l’interventor/a es planteja si poden derivar en una responsabilitat comptable, és a dir, si podria existir un perjudici econòmic per a l’Administració susceptible de ser perseguible davant el Tribunal de Cuentas. Amb aquest context, cal respondre la següent qüestió: Quina és la funció principal del Tribunal de Cuentas en relació amb situacions com aquesta?",
+  "options": [
+   "Emetre informes de fiscalització externa sobre la gestió econòmica del Departament i validar les actuacions de la Intervenció Delegada.",
+   "Exercir el control intern de legalitat, disposant de la capacitat d’anul·lar convenis i ordenar la devolució de fons.",
+   "Exercir la jurisdicció comptable, investigant i exigint responsabilitat comptable quan es produeix un perjudici econòmic als fons públics.",
+   "Autoritzar prèviament qualsevol conveni que superi el milió d’euros de despesa anual en un departament de la Generalitat."
+  ],
+  "answer": 2,
+  "explanation": "El Tribunal de Cuentas no només és l’òrgan fiscalitzador extern de l’Estat, sinó que té una funció jurisdiccional pròpia: exigir responsabilitat comptable a les persones que, per acció o omissió, causen un perjudici econòmic als cabals públics. En un cas com el del supòsit, si hi ha indicis d’ús indegut de fons o mala gestió que comporti dany econòmic, les unitats de control intern poden traslladar la informació perquè el Tribunal determini si existeix responsabilitat comptable.",
+  "source": "Simulacre pràctic 6 · pregunta 30",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-31",
+  "type": "practic",
+  "topic": "t19",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a un servei de personal d’un departament i es necessita contractar personal laboral temporal per una substitució. Qui té la competència per formalitzar el contracte de treball?",
+  "options": [
+   "El Secretari o Secretaria General del departament.",
+   "La persona titular del departament competent en matèria de Treball.",
+   "La persona titular de la Direcció de Serveis del Departament.",
+   "Cap dels anteriors."
+  ],
+  "answer": 0,
+  "explanation": "La Llei 13/1989 atorga a la secretaria general la facultat de contractar el personal laboral del seu departament.",
+  "source": "Simulacre pràctic 6 · pregunta 31",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-32",
+  "type": "practic",
+  "topic": "t19",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a un servei de personal i al teu departament es vol fer un concurs de provisió de llocs de treball per a càrrecs de comandament del departament. Qui és l'òrgan competent per convocar-lo?",
+  "options": [
+   "El Director General de Funció Pública.",
+   "L’Escola d’Administració Pública de Catalunya.",
+   "La persona titular del departament d’adscripció dels llocs convocats.",
+   "La persona titular del departament competent en matèria de funció pública."
+  ],
+  "answer": 2,
+  "explanation": "Segons l'article 65 del Decret legislatiu 1/1997, els concursos per a llocs de comandament i singulars són competència del titular del departament d’adscripció dels llocs.",
+  "source": "Simulacre pràctic 6 · pregunta 32",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-33",
+  "type": "practic",
+  "topic": "t19",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Una funcionària, durant la seva baixa de 5 dies per malaltia comuna, pregunta si percebrà la prestació de la Seguretat Social. Què li contestes?",
+  "options": [
+   "El subsidi s’abona a partir del primer dia, sense carència.",
+   "Es percep a partir del tercer dia de baixa, segons el règim de malalties comunes.",
+   "Només es percep si la baixa supera 7 dies consecutius.",
+   "Es cobreix íntegrament només a personal amb més de 3 anys d’antiguitat."
+  ],
+  "answer": 1,
+  "explanation": "La prestació per IT per malaltia comuna es cobra a partir del tercer dia de baixa, segons RDL 8/2015, amb cobertura segons règim de Seguretat Social aplicable.",
+  "source": "Simulacre pràctic 6 · pregunta 33",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-34",
+  "type": "practic",
+  "topic": "t20",
+  "level": "MASTER",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta: una funcionària interina voldria so·licitar un permís per a atendre un familiar de segon grau . Quina de les opcions següents és incorrecta sobre el règim aplicable a aquest permís?",
+  "options": [
+   "Té caràcter retribuït.",
+   "Es pot concedir per període mínim de deu dies i màxim de tres mesos, prorrogable, excepcionalment, fins a tres mesos més.",
+   "És incompatible amb l'autorització de compatibilitat, que resta suspesa d'ofici fins al finiment del permís.",
+   "Hauria de sol·licitar-lo per mitjans electrònics."
+  ],
+  "answer": 0,
+  "explanation": "Tal com indica la seva pròpia denominació, el permís sense retribució per a atendre un familiar fins al segon grau de consanguinitat o afinitat, no té caràcter retribuït (article 20 de la Llei 8/2006)",
+  "source": "Simulacre pràctic 6 · pregunta 34",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-35",
+  "type": "practic",
+  "topic": "t20",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Un funcionari que té 24 anys de serveis prestats (8 triennis), quants dies addicionals de permís per assumptes personals té dret a gaudir, a banda dels 6 dies bàsics?",
+  "options": [
+   "2 dies addicionals.",
+   "3 dies addicionals.",
+   "4 dies addicionals.",
+   "Cap dia addicional fins als 30 anys de servei."
+  ],
+  "answer": 1,
+  "explanation": "Segons el Decret legislatiu 1/1997 i el TREBEP, corresponen 2 dies al 6è trienni (18 anys) i 1 dia addicional al 8è trienni (24 anys), sumant un total de 3 dies addicionals.",
+  "source": "Simulacre pràctic 6 · pregunta 35",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-36",
+  "type": "practic",
+  "topic": "t21",
+  "level": "MASTER",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Un funcionari cessa en el servei actiu per jubilació el dia 15 d'octubre. Com s'ha d'efectuar la liquidació de les seves retribucions del mes d'octubre?",
+  "options": [
+   "Se li paguen els 15 dies efectivament treballats.",
+   "Se li paga el mes complet, ja que el cessament és per jubilació.",
+   "No cobra res d'aquell mes i passa directament a la pensió, que ja la cobra completa en aquell mes.",
+   "Se li paga el 50% de les retribucions bàsiques i el 100% de les complementàries."
+  ],
+  "answer": 1,
+  "explanation": "Si el motiu del cessament és la jubilació (o mort/retir), la liquidació no es fa pels dies de servei actiu, sinó comptant el mes complet en el qual s'ha produït el fet causant.",
+  "source": "Simulacre pràctic 6 · pregunta 36",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-37",
+  "type": "practic",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. Un funcionari de carrera és elegit diputat al Parlament de Catalunya i decideix dedicar-se exclusivament a la cambra. Et pregunta quins drets manté en la seva situació administrativa:",
+  "options": [
+   "Només el dret a triennis.",
+   "Cap, perd la condició de funcionari.",
+   "Reserva de lloc de treball i còmput de triennis, grau i drets passius.",
+   "Només reserva de lloc, però sense cobrar triennis."
+  ],
+  "answer": 2,
+  "explanation": "Els funcionaris en serveis especials (com els membres del Parlament) tenen dret a la reserva de plaça i se’ls computa el temps a efectes de triennis, grau i drets passius segons l’article 88 del Decret legislatiu 1/1997.",
+  "source": "Simulacre pràctic 6 · pregunta 37",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-38",
+  "type": "practic",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Treballes a una unitat de personal i et plantegen la situació següent a la que has de donar resposta. En quina situació administrativa es troba un funcionari que està gaudint d'un permís per naixement de fill?",
+  "options": [
+   "Serveis especials.",
+   "Excedència per cura de fill.",
+   "Servei actiu.",
+   "Excedència voluntària."
+  ],
+  "answer": 2,
+  "explanation": "L’article 85 del Decret legislatiu 1/1997 assimila el gaudiment de permisos o llicències a la situació de servei actiu.",
+  "source": "Simulacre pràctic 6 · pregunta 38",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-39",
+  "type": "practic",
+  "topic": "t22",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Treballes a un servei de personal d’un departament, i et plantegen la situació següent a la que has de donar resposta. Un empleat t’explica que vol activar el Protocol d'assetjament sexual perquè ha vist conductes inapropiades cap a una companya, però la companya no vol denunciar. Et pregunta si pot iniciar-se igualment el protocol:",
+  "options": [
+   "Sí, però caldrà el consentiment exprés i informat de la persona afectada per iniciar les actuacions.",
+   "No, només la víctima directa pot presentar la sol·licitud.",
+   "Sí, el protocol s'activa automàticament sense consultar a la víctima si el denunciant és un testimoni.",
+   "No, si la víctima no denuncia, l'Administració té prohibit actuar."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb el protocol d’assetjament sexual, la sol·licitud pot provenir d'una persona de l'entorn de la persona afectada, però caldrà que aquesta doni el seu consentiment exprés i informat per iniciar les actuacions.",
+  "source": "Simulacre pràctic 6 · pregunta 39",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "P-M6-40",
+  "type": "practic",
+  "topic": "t24",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "A la teva unitat es persona un interessat en un procediment que està obligat a relacionar-se electrònicament. Et comunica que té una notificació pendent d’obrir i et demana que li notifiquis en aquell moment. És possible?",
+  "options": [
+   "No, només electrònicament.",
+   "Sí, si la persona ho sol·licita en aquell moment.",
+   "Només amb cita prèvia.",
+   "Només si hi ha representació acreditada."
+  ],
+  "answer": 1,
+  "explanation": "Les oficines poden practicar notificacions quan la persona interessada compareix espontàniament i ho sol·licita, inclús si és un subjecte obligat a relacionar-se electrònicament (art. 41.1.a Llei 39/2015).",
+  "source": "Simulacre pràctic 6 · pregunta 40",
+  "origin": "model",
+  "status": "revisada"
+ }
+]

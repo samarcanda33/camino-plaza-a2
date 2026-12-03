@@ -1,0 +1,572 @@
+[
+ {
+  "id": "T-M2-01",
+  "type": "teoric",
+  "topic": "t01",
+  "level": "MASTER",
+  "context": "",
+  "question": "Quin d’aquests no és cap dels 17 Objectius de Desenvolupament Sostenible inclosos a l’Agenda 2030?",
+  "options": [
+   "Erradicar la pobresa en el mon i en totes les seves formes.",
+   "Reduir el pes de la població mundial que viu en grans ciutats.",
+   "Reduir la desigualtat en i entre països.",
+   "Garantir modalitats de consum i producció sostenibles."
+  ],
+  "answer": 1,
+  "explanation": "“Reduir el pes de la població mundial que viu en grans ciutats” no és cap dels Objectius de Desenvolupament Sostenible de l'Agenda 2030. Tots ells s’emmarquen en una de les 5 grans àrees; partenariat, persones, planeta, prosperitat i pau. També es pot dir que tots els Objectius es mouen en el marc dels 3 eixos: social, econòmic i mediambiental.",
+  "source": "Simulacre teòric 2 · pregunta 1",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-02",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria d’avaluació de polítiques públiques, quin dels següents no és un tipus d’avaluació?",
+  "options": [
+   "In-tinere.",
+   "Valoració contingent.",
+   "De disseny.",
+   "De necessitats."
+  ],
+  "answer": 1,
+  "explanation": "La resposta a) és el nom que reben totes aquelles avaluacions que es fan durant l’execució de la intervenció pública, la c) és el tipus d’avaluació que analitza la coherència del conjunt de la teoria del canvi i la d) la que analitza el problema i qui n’està afectat. Contràriament, la resposta b) no és un tipus d’avaluació sinó una metodologia per monetitzar els costos i beneficis socials en una avaluació econòmica.",
+  "source": "Simulacre teòric 2 · pregunta 2",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-03",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina de les metodologies d’avaluació econòmica de polítiques públiques mesura la relació entre els costos d’una intervenció pública i els seus resultats en unitats físiques?",
+  "options": [
+   "L’Anàlisi Cost-Efectivitat.",
+   "L’Anàlisi Cost-Benefici.",
+   "L’Anàlisi Cost-Utilitat.",
+   "L’Anàlisi Cost-Minimització."
+  ],
+  "answer": 0,
+  "explanation": "La metodologia que serveix per comparar els costos d’una intervenció amb els seus resultats és l’anàlisi Cost-Efectivitat. S’utilitza quan no es poden calcular els beneficis socials de la política però sí que es tenen els costos i els resultats. S’utilitza molt en polítiques de salut. En aquest sector es comparen els costos de les intervencions amb unitats com ara el nombre d’anys de més de vida amb qualitat (anys de vida ajustats per qualitat; AVAQ o QALY en anglès).",
+  "source": "Simulacre teòric 2 · pregunta 3",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-04",
+  "type": "teoric",
+  "topic": "t04",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons l’article 59 de la Llei 19/2014, les cartes de serveis han d’incloure obligatòriament:",
+  "options": [
+   "El pressupost del servei.",
+   "Els estàndards mínims de qualitat del servei i els indicadors per avaluar-los.",
+   "L’organigrama complet del departament.",
+   "El règim disciplinari del personal."
+  ],
+  "answer": 1,
+  "explanation": "Entre el contingut mínim de les cartes hi ha els estàndards mínims de qualitat i els indicadors que permeten avaluar-ne l’aplicació.",
+  "source": "Simulacre teòric 2 · pregunta 4",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-05",
+  "type": "teoric",
+  "topic": "t04",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons la Llei 19/2014, els ciutadans poden formular propostes i suggeriments sobre els serveis públics principalment mitjançant:",
+  "options": [
+   "El registre general de documents.",
+   "El Portal de la Transparència.",
+   "El DOGC.",
+   "El portal de contractació pública."
+  ],
+  "answer": 1,
+  "explanation": "L’art. 61 reconeix el dret de formular propostes i suggeriments a través del Portal de la Transparència o altres canals habilitats.",
+  "source": "Simulacre teòric 2 · pregunta 5",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-06",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "D’acord amb l’article 106 Llei 39/2015, en quins casos es pot inadmetre a tràmit una sol·licitud de nul·litat d’un acte administratiu?",
+  "options": [
+   "Quan la sol·licitud no es basa en alguna de les causes de nul·litat de l'article 47.1 de la Llei 39/2015.",
+   "Quan la sol·licitud no està prou fonamentada.",
+   "Quan s'han estimat en el fons altres sol·licituds substancialment iguals.",
+   "En tots els supòsits indicats es pot inadmetre."
+  ],
+  "answer": 0,
+  "explanation": "Una de les causes d'inadmissió a tràmit d'una sol·licitud de nul·litat d’actes administratius és que aquesta no es basi en alguna de les causes de nul·litat que estableix l'article 47.1 de la Llei 39/2015.",
+  "source": "Simulacre teòric 2 · pregunta 6",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-07",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons el previst a la Llei 39/2015, entre els motius o supòsits en què es pot interposar el recurs extraordinari de revisió no s’inclou:",
+  "options": [
+   "Que apareguin documents de valor essencial per a la resolució de l’afer que, encara que siguin posteriors, evidenciïn l’error de la resolució recorreguda.",
+   "Que la resolució s’hagi dictat com a conseqüència de prevaricació, suborn, violència, maquinació fraudulenta o una altra conducta punible i s’hagi declarat així en virtut d’una sentència judicial ferma.",
+   "Que en la resolució hagin influït essencialment documents o testimonis declarats falsos per una sentència judicial ferma, anterior o posterior a aquella resolució.",
+   "Que en dictar-los s’hagi incorregut en error de dret, que resulti dels mateixos documents incorporats a l’expedient."
+  ],
+  "answer": 3,
+  "explanation": "Entre els supòsits enumerats a l’art. 125.1 Llei 39/2015 i que permeten interposar recurs extraordinari de revisió està el relatiu a que en dictar l’acte s’hagués incorregut en error de fet (no de dret).",
+  "source": "Simulacre teòric 2 · pregunta 7",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-08",
+  "type": "teoric",
+  "topic": "t06",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quin dels següents òrgans no forma part de la jurisdicció contenciosa administrativa?",
+  "options": [
+   "Secció del contenciós administratiu dels Tribunals d’Instància provincials.",
+   "Secció del contenciós administratiu del Tribunal Central d’Instància.",
+   "Sala del contenciós administratiu dels Tribunals Superiors de Justícia.",
+   "Tots els anteriors en formen part."
+  ],
+  "answer": 3,
+  "explanation": "Amb la modificació de la LO 6/1985 que ha entrat en vigor a partir de l’1/1/2026, els jutjats del contenciós administratiu s’han convertit en la denominació de l’opció de resposta a), i els jutjats centrals del contenciós administratiu en l’opció b. Per tant, com que l’opció c) també és correcta, tots són òrgans actualment existents.",
+  "source": "Simulacre teòric 2 · pregunta 8",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-09",
+  "type": "teoric",
+  "topic": "t25",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "La Plataforma d’integració i col·laboració administrativa (PICA) permet:",
+  "options": [
+   "Exclusivament la notificació electrònica a la ciutadania.",
+   "L’accés interoperable a dades d’altres administracions per evitar aportar documents ja disponibles.",
+   "La gestió interna de recursos humans.",
+   "Substituir el registre electrònic corporatiu."
+  ],
+  "answer": 1,
+  "explanation": "La PICA permet accedir a informació d’altres administracions, a través de la interoperabilitat, fer verificacions de les dades en aplicació de la DA 8ª de la LOPDGDD i evitar que la ciutadania aporti documents ja en poder de l’Administració.",
+  "source": "Simulacre teòric 2 · pregunta 9",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-10",
+  "type": "teoric",
+  "topic": "t08",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons la normativa de gestió documental, quin dels següents és un element bàsic del sistema general de gestió de la documentació administrativa?",
+  "options": [
+   "El registre electrònic.",
+   "Les memòries anuals.",
+   "El portal de transparència.",
+   "Els quadres de classificació."
+  ],
+  "answer": 3,
+  "explanation": "El Decret 76/1996 estableix com a elements bàsics del sistema els quadres de classificació, inventaris, taules d’avaluació i taules de transferències.",
+  "source": "Simulacre teòric 2 · pregunta 10",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-11",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "L’òrgan competent en el sistema de contractació centralitzada a la Generalitat de Catalunya és…",
+  "options": [
+   "El Conseller/a d’Economia i Finances.",
+   "La Comissió Central de Subministraments.",
+   "El Govern.",
+   "La Junta Consultiva de Contractació Pública de Catalunya."
+  ],
+  "answer": 1,
+  "explanation": "L’òrgan competent en el sistema de contractació centralitzada és la Comissió Central de Subministraments i és objecte de regulació pel Decret 96/2001. El Govern podria actuar com a òrgan de contractació amb relació a grans projectes estratègics de caràcter horitzontal i d'especial transcendència, amb la deliberació prèvia del Consell Tècnic, en què s'hi apreciï la concurrència de circumstàncies excepcionals (afegit per la Llei 5/2017, de 28 de març, de mesures fiscals, administratives, financeres i del sector públic).",
+  "source": "Simulacre teòric 2 · pregunta 11",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-12",
+  "type": "teoric",
+  "topic": "t07",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria de contractació pública, el punt únic i complet de difusió de la informació de l'activitat contractual i dels perfils de contractant dels òrgans de contractació de Catalunya s’anomena…",
+  "options": [
+   "Tramitador electrònic d'expedients de contractació (TEEC).",
+   "Plataforma de serveis de contractació pública (PSCP).",
+   "Registre públic de contractes (RPC).",
+   "Plataforma de Contractació del Sector Públic de l’Estat (PLACSP)."
+  ],
+  "answer": 1,
+  "explanation": "A Catalunya, la Plataforma de Serveis de Contractació Pública (PSCP) es va crear l’any 2008, mitjançant l’Ordre ECF/313/2008, amb la finalitat de constituir l’eina d’informació i prestació de serveis relacionats amb la contractació pública a Catalunya, així com ser el punt central d’informació en els aspectes relacionats amb les licitacions, les adjudicacions i d'altres relacionats amb la contractació pública.",
+  "source": "Simulacre teòric 2 · pregunta 12",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-13",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb l’article 99 de la Llei 9/2017, de contractes del sector públic (LCSP), relatiu a la divisió en lots dels contractes, quina de les següents afirmacions és correcta?",
+  "options": [
+   "Únicament si no fos possible licitar el contracte com a unitat funcional, es podrà preveure la divisió en lots del contracte.",
+   "Sempre que la naturalesa o l'objecte del contracte ho permetin, s'ha de preveure la realització independent de cadascuna de les parts mitjançant la divisió en lots, i es poden reservar lots a Centres Especials de Treball d’Iniciativa Social.",
+   "Sempre que la naturalesa o l'objecte del contracte ho permetin, s'ha de preveure la realització independent de cadascuna de les parts mitjançant procediments de licitació independents, i es poden reservar contractes a Centres Especials de Treball d’Iniciativa Social.",
+   "És obligatòria la realització independent de cadascuna de les parts mitjançant la divisió en lots, i es poden reservar contractes a Centres Especials de Treball d’Iniciativa Social."
+  ],
+  "answer": 1,
+  "explanation": "D’acord amb l’article 99.2 de la LCSP, la regla general és la divisió en lots, però no és obligatòria “Sempre que la naturalesa o l'objecte del contracte ho permetin, s'ha de preveure la realització independent de cadascuna de les parts mitjançant la divisió en lots, i es poden reservar lots de conformitat amb el que disposa la disposició addicional quarta.”",
+  "source": "Simulacre teòric 2 · pregunta 13",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-14",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "La resolució d’aprovació de l’expedient correspon a…",
+  "options": [
+   "L’òrgan de contractació.",
+   "la Mesa de contractació.",
+   "La unitat que té la necessitat de contractació, en la qual justificarà tal necessitat.",
+   "Tots els òrgans anteriors poden iniciar l’expedient de contractació, en funció del valor estimat del contracte."
+  ],
+  "answer": 0,
+  "explanation": "L’article 117 de la Llei 9/2017, de Contractes del Sector Públic (LCSP) estableix que un cop completat l'expedient de contractació, es dictarà resolució motivada per l'òrgan de contractació aprovant-lo i disposant l'obertura del procediment d'adjudicació.",
+  "source": "Simulacre teòric 2 · pregunta 14",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-15",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la Llei 9/2017, de Contractes del Sector Públic (LCSP), en cas que es facin efectives sobre la garantia definitiva les penalitats o indemnitzacions exigibles al contractista, aquest haurà de…",
+  "options": [
+   "Reposar o ampliar aquella, a la quantia que correspongui, en el termini de 15 dies des de l'execució de la garantia.",
+   "Reposar o ampliar aquella, a la quantia que correspongui, en el termini de 30 dies des de l'execució de la garantia.",
+   "Sol·licitar la devolució de l’import restant, i constituir una nova garantia per l’import inicial, en un termini de 15 dies des de l’execució de la garantia.",
+   "Sol·licitar la devolució de l’import restant, i constituir una nova garantia per l’import inicial, en un termini de 30 dies des de l’execució de la garantia."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 109.2 de la LCSP, En cas que es facin efectives sobre la garantia definitiva les penalitats o indemnitzacions exigibles al contractista, aquest haurà de reposar o ampliar aquella, a la quantia que correspongui, en el termini de quinze dies des de l'execució, incorrent en cas contrari en causa de resolució.",
+  "source": "Simulacre teòric 2 · pregunta 15",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-16",
+  "type": "teoric",
+  "topic": "t14",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quin és el caràcter de la relació entre les parts en un conveni segons l'article 109 de la Llei 26/2010?",
+  "options": [
+   "Jeràrquic, de l'Administració superior cap a la inferior.",
+   "Voluntari i en termes d'igualtat entre les parts.",
+   "De subjecció especial del subjecte privat cap al públic.",
+   "S'apliquen les prerrogatives pròpies de l'òrgan de contractació."
+  ],
+  "answer": 1,
+  "explanation": "Els convenis tenen caràcter voluntari i s'estipulen en termes d'igualtat, sense que siguin aplicables les prerrogatives de la contractació pública (art. 109.2 Llei 26/2010).",
+  "source": "Simulacre teòric 2 · pregunta 16",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-17",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quina d'aquestes prestacions no té caràcter de subvenció segons la Llei 38/2003, general de subvencions?",
+  "options": [
+   "Un ajut a la rehabilitació d'habitatges.",
+   "Les prestacions contributives i no contributives de la Seguretat Social.",
+   "Una beca d'estudis universitaris.",
+   "Totes les anteriors són subvencions."
+  ],
+  "answer": 1,
+  "explanation": "L'article 2.4 de la LGS exclou expressament les prestacions del sistema de la Seguretat Social del concepte de subvenció.",
+  "source": "Simulacre teòric 2 · pregunta 17",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-18",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Poden les agrupacions de persones físiques sense personalitat jurídica ser beneficiàries de subvencions públiques?",
+  "options": [
+   "No, és un requisit indispensable tenir personalitat jurídica.",
+   "Sí, si així ho preveu la Llei 38/2023, general de subvencions, i poden portar a terme l'activitat que motiva la concessió.",
+   "Només si són entitats sense ànim de lucre inscrites al Registre d’associacions d’utilitat pública.",
+   "Únicament si són societats mercantils participades."
+  ],
+  "answer": 1,
+  "explanation": "L'article 11.3 de la LGS permet que agrupacions de persones sense personalitat (com ara comunitats de béns) accedeixin a la condició de beneficiari de subvencions públiques.",
+  "source": "Simulacre teòric 2 · pregunta 18",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-19",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "D’acord amb el Decret legislatiu 1/2002, quin és l’òrgan competent per desafectar els béns de domini públic de la Generalitat?",
+  "options": [
+   "El Parlament de Catalunya.",
+   "La persona titular del departament competent en matèria de patrimoni.",
+   "El Govern de la Generalitat.",
+   "La persona titular de la direcció general competent en matèria de patrimoni."
+  ],
+  "answer": 1,
+  "explanation": "L’article 7 DL 1/2002 regula la desafectació dels béns de domini públic de la Generalitat, que correspon a la persona titular del departament competent en matèria de patrimoni, prèvia tramitació d’un expedient en què s’acrediti que no és necessària l’afectació del bé a l’ús general o als serveis públics.",
+  "source": "Simulacre teòric 2 · pregunta 19",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-20",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la legislació d’expropiació forçosa, el dret de reversió s’exclou en uns supòsits, entre els quals no s’inclou, el següent:",
+  "options": [
+   "Quan simultàniament a la desafectació s'acordi justificadament una nova afectació.",
+   "Quan l'afectació es perllongui durant 10 anys des de l'acabament de l'obra o l'establiment del servei.",
+   "Quan la persona originàriament expropiada hagi mort, atès que el dret de reversió no es transmet als hereus de la persona expropiada, al ser un dret personalíssim.",
+   "Tots els anteriors són supòsits d’exclusió del dret de reversió."
+  ],
+  "answer": 2,
+  "explanation": "L’art. 54.2 Llei d’expropiació forçosa enumera els supòsits d’exclusió del dret de reversió, entre els quals no figura el de l’opció de resposta c), atès que el dret de reversió es transmet als hereus de la persona expropiada.",
+  "source": "Simulacre teòric 2 · pregunta 20",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-21",
+  "type": "teoric",
+  "topic": "t17",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quina de les següents respostes és correcte en relació als continguts generals que ha de tenir un contracte programa:",
+  "options": [
+   "Objecte, naturalesa i vigència; Definició de l’estructura pressupostària; Previsions en relació amb el seguiment i control.",
+   "Objecte, naturalesa i vigència; Missió, Projectes, Actuacions; Definició de l’estructura pressupostària.",
+   "Definició de l’estructura pressupostària; Missió, Projectes, Actuacions; Previsions en relació amb el seguiment i control.",
+   "Objecte, naturalesa i vigència; Missió, Projectes, Actuacions; Previsions en relació amb el seguiment i control."
+  ],
+  "answer": 3,
+  "explanation": "Un contracte programa ha de contenir el propòsit general pel qual s’elabora; fer referència a la seva naturalesa, i fixar les dates d’entrada en vigor i de finalització de les obligacions establertes. També ha de contenir la Missió i els Objectius (Projectes i Actuacions; els compromisos entre les dues parts i les Precisions en relació amb el seguiment i control.",
+  "source": "Simulacre teòric 2 · pregunta 21",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-22",
+  "type": "teoric",
+  "topic": "t17",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "L'Autoritat Independent de Responsabilitat Fiscal (AIReF) està estructurada en 4 Divisions, al capdavant de les quals hi ha una persona directora. Quina de les següents respostes no és una Divisió de l’AIReF:",
+  "options": [
+   "La Divisió d'Anàlisi Econòmica.",
+   "La Divisió d’Anàlisi Pressupostària.",
+   "La Divisió d'Avaluació de la Despesa Pública.",
+   "La Divisió Político-Institucional."
+  ],
+  "answer": 3,
+  "explanation": "L’article 28 de l’Estatut Orgànic de l'Autoritat Independent de Responsabilitat Fiscal, publicat en el Reial decret 215/2014, pel qual s’aprova l’Estatut Orgànic de l’Autoritat Independent de Responsabilitat Fiscal disposa que l’AIReF estarà formada per 4 Divisions: la d’Anàlisi Econòmica; la d’Anàlisi Pressupostària; la d’Avaluació de la Despesa Pública i la Jurídico-Institucional.",
+  "source": "Simulacre teòric 2 · pregunta 22",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-23",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina mesura no forma part de la racionalització de plantilla de personal?",
+  "options": [
+   "Redistribuir llocs segons la càrrega real de treball.",
+   "Suprimir llocs sense estudi ni justificació.",
+   "Ajustar funcions a les necessitats del servei.",
+   "Revisió periòdica de les necessitats de personal."
+  ],
+  "answer": 1,
+  "explanation": "La racionalització exigeix planificació i justificació, no eliminar llocs arbitràriament (art. 69 TREBEP).",
+  "source": "Simulacre teòric 2 · pregunta 23",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-24",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de jornada i horari del personal, l’horari flexible permet:",
+  "options": [
+   "Accedir al lloc de treball només a hores fixes.",
+   "Adaptar horari segons necessitats de conciliació.",
+   "Treballar menys dies a la setmana sense reducció de salari.",
+   "No són reconegudes per la Generalitat."
+  ],
+  "answer": 1,
+  "explanation": "L’horari flexible forma part de les mesures de conciliació i adaptació de la jornada reconegudes al personal al servei de l’Administració de la Generalitat. Segons el Decret 56/2012, de jornada i horaris, la flexibilitat horària permet adaptar l’inici i la finalització de la jornada dins unes franges establertes, amb l’objectiu de facilitar la conciliació personal, familiar i laboral. Aquesta mesura no suposa una reducció de jornada ni un canvi en els dies de prestació del servei, sinó que permet modular l’horari dins els marges permesos. Per tant, l’horari flexible és un instrument de conciliació, reconegut explícitament a la normativa, i no limita l’accés a hores fixes ni altera el nombre total d’hores obligatòries (Decret 56/2012, sobre jornada i horaris del personal funcionari de la Generalitat).",
+  "source": "Simulacre teòric 2 · pregunta 24",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-25",
+  "type": "teoric",
+  "topic": "t19",
+  "level": "MASTER",
+  "context": "",
+  "question": "Un funcionari de carrera ocupa amb destinació definitiva un lloc de treball que és objecte de supressió per amortització arran d’una modificació de la relació de llocs de treball. L’Administració, mentre no obté una nova destinació definitiva, l’assigna temporalment a un altre lloc de treball adequat al seu cos i subgrup. Quin és el règim jurídic aplicable a la situació del funcionari?",
+  "options": [
+   "Es tracta d’una adscripció provisional, que s’aplica amb caràcter general en supòsits de supressió de llocs de treball.",
+   "Es tracta d’una reassignació d’efectius, atès que deriva d’un procés de supressió de llocs i comporta un sistema específic de recol·locació.",
+   "Es tracta d’una comissió de serveis, ja que l’assignació és temporal i respon a necessitats organitzatives urgents.",
+   "El funcionari queda en situació d’excedència forçosa fins a l’obtenció d’una nova destinació definitiva."
+  ],
+  "answer": 1,
+  "explanation": "Quan un funcionari de carrera amb destinació definitiva veu suprimit el seu lloc de treball com a conseqüència d’una modificació de la Relació de Llocs de Treball, s’activa el mecanisme específic de reassignació d’efectius, que és el procediment previst legalment per gestionar els supòsits d’amortització de llocs. Aquesta activació deriva directament del que estableix l’article 75.d del Decret legislatiu 1/1997, que inclou la supressió del lloc de treball com a causa de remoció, i es completa amb el que disposa l’article 92 del Decret 123/1997, segons el qual la supressió comporta l’aplicació del règim de remoció però sense perjudici de l’inici del procediment d’assignació i reassignació d’efectius, regulat als articles 118 i següents del mateix Decret. La normativa estableix que, un cop amortitzat el lloc, el funcionari passa obligatòriament al procés de reassignació d’efectius, que inclou una fase transitòria d’adscripció provisional mentre no se li pot adjudicar un nou lloc.",
+  "source": "Simulacre teòric 2 · pregunta 25",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-26",
+  "type": "teoric",
+  "topic": "t21",
+  "level": "MASTER",
+  "context": "",
+  "question": "Un funcionari de carrera de la Generalitat de Catalunya rep una sentència judicial d’embargament sobre la seva nòmina. La sentència no especifica l’import mensual a retenir. Segons la normativa vigent, quina afirmació descriu millor com s’ha de procedir a retenir els imports?",
+  "options": [
+   "S’ha d’embargar tota la nòmina íntegra, sense tenir en compte el salari mínim interprofessional, fins satisfer la totalitat del deute.",
+   "S’ha d’aplicar l’embargament només sobre la part que excedeixi el doble del salari mínim interprofessional, amb un percentatge fix del 50% sobre aquesta quantia.",
+   "S’ha de retenir la nòmina seguint l’escala progressiva de l’article 607 de la Llei 1/2000, d’enjudiciament civil, deixant inembargable la part equivalent al salari mínim interprofessional i aplicant percentatges progressius (30%, 50%, 60%, 75% i 90%) a les quantitats que superin aquest llindar.",
+   "Només es poden embargar les retribucions bàsiques, deixant inalterables complements de destinació, complement específic i altres pagues extraordinàries, independentment de l’import del salari mínim interprofessional."
+  ],
+  "answer": 2,
+  "explanation": "La retenció judicial sobre la nòmina es realitza d’acord amb l’article 607 de la Llei 1/2000, d’enjudiciament civil, quan la sentència no fixa un import concret. El salari mínim interprofessional és inembargable, i les quantitats que el superen s’embarguen aplicant percentatges progressius segons trams establerts. Aquesta regulació assegura la protecció del salari mínim mentre permet satisfer gradualment el deute sense embargar la totalitat de la nòmina.",
+  "source": "Simulacre teòric 2 · pregunta 26",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-27",
+  "type": "teoric",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de situacions administratives del personal funcionari, el servei actiu es caracteritza per:",
+  "options": [
+   "Constituir la situació ordinària de prestació de serveis.",
+   "Ser una situació excepcional.",
+   "Implicar suspensió de funcions.",
+   "No generar drets econòmics."
+  ],
+  "answer": 0,
+  "explanation": "El servei actiu és la situació ordinària de prestació de serveis del funcionari, generant drets i deures habituals, segons art. 85 del TREBEP.",
+  "source": "Simulacre teòric 2 · pregunta 27",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-28",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de règim disciplinari, les faltes disciplinàries es classifiquen en:",
+  "options": [
+   "Administratives i penals.",
+   "Només greus.",
+   "Lleus, greus i molt greus.",
+   "Civils i laborals."
+  ],
+  "answer": 2,
+  "explanation": "Les faltes disciplinàries es classifiquen en lleus, greus i molt greus, segons gravetat i procediment sancionador, segons art. 95 del TREBEP.",
+  "source": "Simulacre teòric 2 · pregunta 28",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-29",
+  "type": "teoric",
+  "topic": "t19",
+  "level": "MASTER",
+  "context": "",
+  "question": "En el Protocol per a la prevenció, detecció, actuació i resolució de situacions d’assetjament psicològic laboral aprovat el 28 de març de 2023, quin òrgan és responsable de constituir l’òrgan tècnic d’investigació quan una sol·licitud supera l’anàlisi inicial i cal iniciar una investigació formal?",
+  "options": [
+   "Les Direccions de Serveis, que actuen com a òrgans de trasllat d’informació cap al Comitè de Seguretat i Salut i vehiculen les comunicacions internes relacionades amb el cas, però que no tenen competència per crear l’equip investigador ni per dirigir les actuacions tècniques d’anàlisi.",
+   "La Unitat Directiva afectada, que és l’encarregada d’aplicar mesures preventives i correctores dins el seu àmbit organitzatiu i de col·laborar amb el servei de prevenció, però que no té la potestat per constituir l’òrgan investigador ni per determinar la seva composició.",
+   "Les Delegades i Delegats de Prevenció, que tenen funcions d’acompanyament i assessorament a les persones afectades i testimonis, així com de recepció de la informació rellevant, però que no poden activar ni conformar formalment l’òrgan tècnic d’investigació.",
+   "La Secretaria d’Administració i Funció Pública, que un cop comprovat que la sol·licitud s’adequa a l’àmbit del Protocol, impulsa l’inici de les actuacions tècniques, designa les persones amb coneixements especialitzats i assegura que les entrevistes, la recopilació de proves i l’avaluació dels fets es duguin a terme amb plenes garanties i dins dels terminis previstos."
+  ],
+  "answer": 3,
+  "explanation": "La Secretaria d’Administració i Funció Pública és la que, segons el Protocol de 2023 i en coherència amb els principis de diligència deguda, confidencialitat i protecció a les persones afectades, té atribuïda la potestat de verificar la correspondència de la sol·licitud amb l’àmbit normatiu i, en cas favorable, impulsar la investigació mitjançant la constitució de l’òrgan tècnic especialitzat encarregat de recollir proves, entrevistar testimonis i emetre l’informe tècnic corresponent.",
+  "source": "Simulacre teòric 2 · pregunta 29",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M2-30",
+  "type": "teoric",
+  "topic": "t19",
+  "level": "MASTER",
+  "context": "",
+  "question": "La Finestreta Única Empresarial (FUE) té com a finalitat principal:",
+  "options": [
+   "Centralitzar exclusivament els tràmits tributaris de les empreses davant la Generalitat.",
+   "Facilitar que les empreses i professionals puguin realitzar, a traves d’un punt únic, els tràmits necessaris per iniciar i desenvolupar una activitat econòmica.",
+   "Substituir totes les administracions locals en matèria d’activitat econòmica.",
+   "Establir un sistema d’autorització prèvia obligatòria per a qualsevol activitat empresarial."
+  ],
+  "answer": 1,
+  "explanation": "La FUE està regulada en el marc de la Llei 18/2020, de facilitació de l’activitat econòmica, i té com a objectiu simplificar i integrar els tràmits necessaris per iniciar i exercir activitats econòmiques, mitjançant un punt únic d’accés.",
+  "source": "Simulacre teòric 2 · pregunta 30",
+  "origin": "model",
+  "status": "revisada"
+ }
+]

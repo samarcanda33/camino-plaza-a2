@@ -1,0 +1,874 @@
+{
+ "version": "202612032224",
+ "total": 437,
+ "totals": {
+  "teoric": 192,
+  "practic": 245
+ },
+ "shards": [
+  {
+   "type": "practic",
+   "topic": "t01",
+   "level": "MASTER",
+   "file": "questions/practic/t01-master.json",
+   "count": 2,
+   "hash": "48291d1f93"
+  },
+  {
+   "type": "practic",
+   "topic": "t02",
+   "level": "MASTER",
+   "file": "questions/practic/t02-master.json",
+   "count": 4,
+   "hash": "635b6b7649"
+  },
+  {
+   "type": "practic",
+   "topic": "t02",
+   "level": "MEDIUM",
+   "file": "questions/practic/t02-medium.json",
+   "count": 2,
+   "hash": "8935b9b3f0"
+  },
+  {
+   "type": "practic",
+   "topic": "t02",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t02-principiante.json",
+   "count": 4,
+   "hash": "364478e94c"
+  },
+  {
+   "type": "practic",
+   "topic": "t04",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t04-principiante.json",
+   "count": 9,
+   "hash": "a1c63d73f0"
+  },
+  {
+   "type": "practic",
+   "topic": "t05",
+   "level": "MASTER",
+   "file": "questions/practic/t05-master.json",
+   "count": 4,
+   "hash": "e640e4342a"
+  },
+  {
+   "type": "practic",
+   "topic": "t05",
+   "level": "MEDIUM",
+   "file": "questions/practic/t05-medium.json",
+   "count": 7,
+   "hash": "eff99a6edd"
+  },
+  {
+   "type": "practic",
+   "topic": "t05",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t05-principiante.json",
+   "count": 3,
+   "hash": "d9f32a207d"
+  },
+  {
+   "type": "practic",
+   "topic": "t06",
+   "level": "MASTER",
+   "file": "questions/practic/t06-master.json",
+   "count": 3,
+   "hash": "9e2493153f"
+  },
+  {
+   "type": "practic",
+   "topic": "t06",
+   "level": "MEDIUM",
+   "file": "questions/practic/t06-medium.json",
+   "count": 2,
+   "hash": "a0e6ae49df"
+  },
+  {
+   "type": "practic",
+   "topic": "t06",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t06-principiante.json",
+   "count": 5,
+   "hash": "5c87b32166"
+  },
+  {
+   "type": "practic",
+   "topic": "t07",
+   "level": "MASTER",
+   "file": "questions/practic/t07-master.json",
+   "count": 2,
+   "hash": "ec7a08d37f"
+  },
+  {
+   "type": "practic",
+   "topic": "t07",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t07-principiante.json",
+   "count": 5,
+   "hash": "44c1248c0b"
+  },
+  {
+   "type": "practic",
+   "topic": "t08",
+   "level": "MASTER",
+   "file": "questions/practic/t08-master.json",
+   "count": 1,
+   "hash": "5c110ca07d"
+  },
+  {
+   "type": "practic",
+   "topic": "t08",
+   "level": "MEDIUM",
+   "file": "questions/practic/t08-medium.json",
+   "count": 1,
+   "hash": "8860c76224"
+  },
+  {
+   "type": "practic",
+   "topic": "t08",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t08-principiante.json",
+   "count": 4,
+   "hash": "968db41bdc"
+  },
+  {
+   "type": "practic",
+   "topic": "t09",
+   "level": "MASTER",
+   "file": "questions/practic/t09-master.json",
+   "count": 23,
+   "hash": "9211b3fdef"
+  },
+  {
+   "type": "practic",
+   "topic": "t09",
+   "level": "MEDIUM",
+   "file": "questions/practic/t09-medium.json",
+   "count": 37,
+   "hash": "9f3a824ce1"
+  },
+  {
+   "type": "practic",
+   "topic": "t09",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t09-principiante.json",
+   "count": 5,
+   "hash": "96bcc5c91e"
+  },
+  {
+   "type": "practic",
+   "topic": "t12",
+   "level": "MASTER",
+   "file": "questions/practic/t12-master.json",
+   "count": 3,
+   "hash": "97f72da224"
+  },
+  {
+   "type": "practic",
+   "topic": "t12",
+   "level": "MEDIUM",
+   "file": "questions/practic/t12-medium.json",
+   "count": 10,
+   "hash": "5a86a04f08"
+  },
+  {
+   "type": "practic",
+   "topic": "t12",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t12-principiante.json",
+   "count": 3,
+   "hash": "384a48e7fa"
+  },
+  {
+   "type": "practic",
+   "topic": "t14",
+   "level": "MASTER",
+   "file": "questions/practic/t14-master.json",
+   "count": 1,
+   "hash": "8dc625fe6a"
+  },
+  {
+   "type": "practic",
+   "topic": "t14",
+   "level": "MEDIUM",
+   "file": "questions/practic/t14-medium.json",
+   "count": 2,
+   "hash": "1421c11447"
+  },
+  {
+   "type": "practic",
+   "topic": "t14",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t14-principiante.json",
+   "count": 2,
+   "hash": "d4a37b90f0"
+  },
+  {
+   "type": "practic",
+   "topic": "t15",
+   "level": "MASTER",
+   "file": "questions/practic/t15-master.json",
+   "count": 2,
+   "hash": "31acd18c07"
+  },
+  {
+   "type": "practic",
+   "topic": "t15",
+   "level": "MEDIUM",
+   "file": "questions/practic/t15-medium.json",
+   "count": 3,
+   "hash": "75bb17e9b6"
+  },
+  {
+   "type": "practic",
+   "topic": "t15",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t15-principiante.json",
+   "count": 6,
+   "hash": "c3d48c1c58"
+  },
+  {
+   "type": "practic",
+   "topic": "t16",
+   "level": "MEDIUM",
+   "file": "questions/practic/t16-medium.json",
+   "count": 3,
+   "hash": "34e2c1f49b"
+  },
+  {
+   "type": "practic",
+   "topic": "t16",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t16-principiante.json",
+   "count": 5,
+   "hash": "a88b414da7"
+  },
+  {
+   "type": "practic",
+   "topic": "t17",
+   "level": "MASTER",
+   "file": "questions/practic/t17-master.json",
+   "count": 3,
+   "hash": "dff63a9cd2"
+  },
+  {
+   "type": "practic",
+   "topic": "t17",
+   "level": "MEDIUM",
+   "file": "questions/practic/t17-medium.json",
+   "count": 4,
+   "hash": "ccfa5ae267"
+  },
+  {
+   "type": "practic",
+   "topic": "t17",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t17-principiante.json",
+   "count": 1,
+   "hash": "c62f6419af"
+  },
+  {
+   "type": "practic",
+   "topic": "t18",
+   "level": "MASTER",
+   "file": "questions/practic/t18-master.json",
+   "count": 5,
+   "hash": "bcc7a4d086"
+  },
+  {
+   "type": "practic",
+   "topic": "t18",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t18-principiante.json",
+   "count": 1,
+   "hash": "75f9021269"
+  },
+  {
+   "type": "practic",
+   "topic": "t19",
+   "level": "MEDIUM",
+   "file": "questions/practic/t19-medium.json",
+   "count": 6,
+   "hash": "72e5cad90d"
+  },
+  {
+   "type": "practic",
+   "topic": "t19",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t19-principiante.json",
+   "count": 11,
+   "hash": "3f8841a2eb"
+  },
+  {
+   "type": "practic",
+   "topic": "t20",
+   "level": "MASTER",
+   "file": "questions/practic/t20-master.json",
+   "count": 2,
+   "hash": "bb3839bc86"
+  },
+  {
+   "type": "practic",
+   "topic": "t20",
+   "level": "MEDIUM",
+   "file": "questions/practic/t20-medium.json",
+   "count": 5,
+   "hash": "4210a088bf"
+  },
+  {
+   "type": "practic",
+   "topic": "t20",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t20-principiante.json",
+   "count": 6,
+   "hash": "aff935316a"
+  },
+  {
+   "type": "practic",
+   "topic": "t21",
+   "level": "MASTER",
+   "file": "questions/practic/t21-master.json",
+   "count": 3,
+   "hash": "ce031dc740"
+  },
+  {
+   "type": "practic",
+   "topic": "t21",
+   "level": "MEDIUM",
+   "file": "questions/practic/t21-medium.json",
+   "count": 2,
+   "hash": "7d9d55f578"
+  },
+  {
+   "type": "practic",
+   "topic": "t21",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t21-principiante.json",
+   "count": 2,
+   "hash": "f1a6f07a17"
+  },
+  {
+   "type": "practic",
+   "topic": "t22",
+   "level": "MASTER",
+   "file": "questions/practic/t22-master.json",
+   "count": 1,
+   "hash": "79ceec4018"
+  },
+  {
+   "type": "practic",
+   "topic": "t22",
+   "level": "MEDIUM",
+   "file": "questions/practic/t22-medium.json",
+   "count": 8,
+   "hash": "3b5ecdb855"
+  },
+  {
+   "type": "practic",
+   "topic": "t22",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t22-principiante.json",
+   "count": 6,
+   "hash": "932a3624b0"
+  },
+  {
+   "type": "practic",
+   "topic": "t23",
+   "level": "MEDIUM",
+   "file": "questions/practic/t23-medium.json",
+   "count": 3,
+   "hash": "52b76d6dd3"
+  },
+  {
+   "type": "practic",
+   "topic": "t23",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t23-principiante.json",
+   "count": 2,
+   "hash": "536da46c36"
+  },
+  {
+   "type": "practic",
+   "topic": "t24",
+   "level": "MEDIUM",
+   "file": "questions/practic/t24-medium.json",
+   "count": 2,
+   "hash": "c7e29718b7"
+  },
+  {
+   "type": "practic",
+   "topic": "t24",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t24-principiante.json",
+   "count": 3,
+   "hash": "bef47b00e2"
+  },
+  {
+   "type": "practic",
+   "topic": "t25",
+   "level": "MASTER",
+   "file": "questions/practic/t25-master.json",
+   "count": 2,
+   "hash": "f68c8952c2"
+  },
+  {
+   "type": "practic",
+   "topic": "t25",
+   "level": "MEDIUM",
+   "file": "questions/practic/t25-medium.json",
+   "count": 1,
+   "hash": "17ba5dcb18"
+  },
+  {
+   "type": "practic",
+   "topic": "t26",
+   "level": "MASTER",
+   "file": "questions/practic/t26-master.json",
+   "count": 1,
+   "hash": "3518af3549"
+  },
+  {
+   "type": "practic",
+   "topic": "t26",
+   "level": "MEDIUM",
+   "file": "questions/practic/t26-medium.json",
+   "count": 1,
+   "hash": "66be668172"
+  },
+  {
+   "type": "practic",
+   "topic": "t26",
+   "level": "PRINCIPIANTE",
+   "file": "questions/practic/t26-principiante.json",
+   "count": 1,
+   "hash": "1c673c9b08"
+  },
+  {
+   "type": "teoric",
+   "topic": "t01",
+   "level": "MASTER",
+   "file": "questions/teoric/t01-master.json",
+   "count": 2,
+   "hash": "f0fe0f5e4e"
+  },
+  {
+   "type": "teoric",
+   "topic": "t01",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t01-medium.json",
+   "count": 2,
+   "hash": "ce6f35736c"
+  },
+  {
+   "type": "teoric",
+   "topic": "t01",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t01-principiante.json",
+   "count": 2,
+   "hash": "1e08ece15f"
+  },
+  {
+   "type": "teoric",
+   "topic": "t02",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t02-medium.json",
+   "count": 6,
+   "hash": "4cf8b5518b"
+  },
+  {
+   "type": "teoric",
+   "topic": "t02",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t02-principiante.json",
+   "count": 7,
+   "hash": "1a00f023f0"
+  },
+  {
+   "type": "teoric",
+   "topic": "t04",
+   "level": "MASTER",
+   "file": "questions/teoric/t04-master.json",
+   "count": 1,
+   "hash": "0a0ecff0bc"
+  },
+  {
+   "type": "teoric",
+   "topic": "t04",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t04-medium.json",
+   "count": 4,
+   "hash": "eec3041892"
+  },
+  {
+   "type": "teoric",
+   "topic": "t04",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t04-principiante.json",
+   "count": 4,
+   "hash": "ea37dd3c39"
+  },
+  {
+   "type": "teoric",
+   "topic": "t05",
+   "level": "MASTER",
+   "file": "questions/teoric/t05-master.json",
+   "count": 4,
+   "hash": "3b6426af25"
+  },
+  {
+   "type": "teoric",
+   "topic": "t05",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t05-medium.json",
+   "count": 4,
+   "hash": "e63302c39d"
+  },
+  {
+   "type": "teoric",
+   "topic": "t05",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t05-principiante.json",
+   "count": 3,
+   "hash": "74b1dd100f"
+  },
+  {
+   "type": "teoric",
+   "topic": "t06",
+   "level": "MASTER",
+   "file": "questions/teoric/t06-master.json",
+   "count": 5,
+   "hash": "ac9089f5f1"
+  },
+  {
+   "type": "teoric",
+   "topic": "t06",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t06-medium.json",
+   "count": 4,
+   "hash": "5696784006"
+  },
+  {
+   "type": "teoric",
+   "topic": "t06",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t06-principiante.json",
+   "count": 1,
+   "hash": "91ca1d608a"
+  },
+  {
+   "type": "teoric",
+   "topic": "t07",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t07-medium.json",
+   "count": 2,
+   "hash": "4db95d4b5f"
+  },
+  {
+   "type": "teoric",
+   "topic": "t07",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t07-principiante.json",
+   "count": 2,
+   "hash": "841158aa9f"
+  },
+  {
+   "type": "teoric",
+   "topic": "t08",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t08-medium.json",
+   "count": 1,
+   "hash": "988db6d5b1"
+  },
+  {
+   "type": "teoric",
+   "topic": "t08",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t08-principiante.json",
+   "count": 4,
+   "hash": "1c981aaee7"
+  },
+  {
+   "type": "teoric",
+   "topic": "t09",
+   "level": "MASTER",
+   "file": "questions/teoric/t09-master.json",
+   "count": 20,
+   "hash": "7b83d8728b"
+  },
+  {
+   "type": "teoric",
+   "topic": "t09",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t09-medium.json",
+   "count": 9,
+   "hash": "9ac964742e"
+  },
+  {
+   "type": "teoric",
+   "topic": "t09",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t09-principiante.json",
+   "count": 5,
+   "hash": "12e716d2a3"
+  },
+  {
+   "type": "teoric",
+   "topic": "t12",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t12-medium.json",
+   "count": 1,
+   "hash": "4a751130b4"
+  },
+  {
+   "type": "teoric",
+   "topic": "t12",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t12-principiante.json",
+   "count": 1,
+   "hash": "8c9152d893"
+  },
+  {
+   "type": "teoric",
+   "topic": "t14",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t14-medium.json",
+   "count": 2,
+   "hash": "26b595217e"
+  },
+  {
+   "type": "teoric",
+   "topic": "t14",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t14-principiante.json",
+   "count": 3,
+   "hash": "d2fd055a08"
+  },
+  {
+   "type": "teoric",
+   "topic": "t15",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t15-medium.json",
+   "count": 8,
+   "hash": "68c9b1b7e4"
+  },
+  {
+   "type": "teoric",
+   "topic": "t15",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t15-principiante.json",
+   "count": 5,
+   "hash": "999ef682bb"
+  },
+  {
+   "type": "teoric",
+   "topic": "t16",
+   "level": "MASTER",
+   "file": "questions/teoric/t16-master.json",
+   "count": 3,
+   "hash": "e73a5ca71a"
+  },
+  {
+   "type": "teoric",
+   "topic": "t16",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t16-medium.json",
+   "count": 4,
+   "hash": "cd942a940f"
+  },
+  {
+   "type": "teoric",
+   "topic": "t16",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t16-principiante.json",
+   "count": 2,
+   "hash": "4eb62f345f"
+  },
+  {
+   "type": "teoric",
+   "topic": "t17",
+   "level": "MASTER",
+   "file": "questions/teoric/t17-master.json",
+   "count": 1,
+   "hash": "32e5345a8b"
+  },
+  {
+   "type": "teoric",
+   "topic": "t17",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t17-medium.json",
+   "count": 5,
+   "hash": "637f031e8d"
+  },
+  {
+   "type": "teoric",
+   "topic": "t18",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t18-medium.json",
+   "count": 4,
+   "hash": "65b18ba198"
+  },
+  {
+   "type": "teoric",
+   "topic": "t18",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t18-principiante.json",
+   "count": 2,
+   "hash": "89d6a286b0"
+  },
+  {
+   "type": "teoric",
+   "topic": "t19",
+   "level": "MASTER",
+   "file": "questions/teoric/t19-master.json",
+   "count": 4,
+   "hash": "66a6dd50e8"
+  },
+  {
+   "type": "teoric",
+   "topic": "t19",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t19-medium.json",
+   "count": 3,
+   "hash": "b7682b5a5d"
+  },
+  {
+   "type": "teoric",
+   "topic": "t19",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t19-principiante.json",
+   "count": 1,
+   "hash": "5957c6eaa4"
+  },
+  {
+   "type": "teoric",
+   "topic": "t20",
+   "level": "MASTER",
+   "file": "questions/teoric/t20-master.json",
+   "count": 3,
+   "hash": "831aad4611"
+  },
+  {
+   "type": "teoric",
+   "topic": "t20",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t20-medium.json",
+   "count": 6,
+   "hash": "aeff6f4a43"
+  },
+  {
+   "type": "teoric",
+   "topic": "t20",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t20-principiante.json",
+   "count": 8,
+   "hash": "8bdee806dc"
+  },
+  {
+   "type": "teoric",
+   "topic": "t21",
+   "level": "MASTER",
+   "file": "questions/teoric/t21-master.json",
+   "count": 1,
+   "hash": "f193244a7a"
+  },
+  {
+   "type": "teoric",
+   "topic": "t21",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t21-medium.json",
+   "count": 1,
+   "hash": "4dbcf54808"
+  },
+  {
+   "type": "teoric",
+   "topic": "t21",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t21-principiante.json",
+   "count": 4,
+   "hash": "2a7d4b9bd6"
+  },
+  {
+   "type": "teoric",
+   "topic": "t22",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t22-principiante.json",
+   "count": 8,
+   "hash": "ea9a3f6ebc"
+  },
+  {
+   "type": "teoric",
+   "topic": "t23",
+   "level": "MASTER",
+   "file": "questions/teoric/t23-master.json",
+   "count": 4,
+   "hash": "41abf86035"
+  },
+  {
+   "type": "teoric",
+   "topic": "t24",
+   "level": "MASTER",
+   "file": "questions/teoric/t24-master.json",
+   "count": 1,
+   "hash": "06c0656298"
+  },
+  {
+   "type": "teoric",
+   "topic": "t24",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t24-medium.json",
+   "count": 1,
+   "hash": "d43745dffc"
+  },
+  {
+   "type": "teoric",
+   "topic": "t24",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t24-principiante.json",
+   "count": 2,
+   "hash": "948288fad8"
+  },
+  {
+   "type": "teoric",
+   "topic": "t25",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t25-medium.json",
+   "count": 2,
+   "hash": "7f2e8a9260"
+  },
+  {
+   "type": "teoric",
+   "topic": "t25",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t25-principiante.json",
+   "count": 4,
+   "hash": "f6a4fef5bd"
+  },
+  {
+   "type": "teoric",
+   "topic": "t26",
+   "level": "MASTER",
+   "file": "questions/teoric/t26-master.json",
+   "count": 2,
+   "hash": "fc53146b48"
+  },
+  {
+   "type": "teoric",
+   "topic": "t26",
+   "level": "MEDIUM",
+   "file": "questions/teoric/t26-medium.json",
+   "count": 2,
+   "hash": "06169d308b"
+  },
+  {
+   "type": "teoric",
+   "topic": "t26",
+   "level": "PRINCIPIANTE",
+   "file": "questions/teoric/t26-principiante.json",
+   "count": 2,
+   "hash": "efa90fbf9b"
+  }
+ ]
+}

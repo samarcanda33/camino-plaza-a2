@@ -1,0 +1,572 @@
+[
+ {
+  "id": "T-M1-01",
+  "type": "teoric",
+  "topic": "t01",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quina d’aquestes no és una de les 5 àrees clau del document “Transformar el nostre món: l’Agenda 2030 per al Desenvolupament Sostenible?",
+  "options": [
+   "Persones.",
+   "Planeta.",
+   "Prosperitat.",
+   "Paritat."
+  ],
+  "answer": 3,
+  "explanation": "Les 5 grans àrees clau de l’Agenda 2030 són les 3 primeres opcions de la resposta més la Pau i el Partenariat. Totes 5 comencen per P tant en català com en anglès però “Paritat” no és una d’elles.",
+  "source": "Simulacre teòric 1 · pregunta 1",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-02",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria d’avaluació de polítiques públiques, quin d’aquests no és un objectiu de l’avaluació?",
+  "options": [
+   "Ser un instrument per a millorar les intervencions públiques.",
+   "Estimar l’impacte d’una intervenció pública.",
+   "Calcular els costos financers d’una intervenció pública.",
+   "Calcular la relació entre els recursos emprats i l’impacte d’una intervenció pública."
+  ],
+  "answer": 2,
+  "explanation": "La resposta a) és molt genèrica però realment defineix quin és l’objectiu general que té qualsevol tipus d’avaluació. La resposta b) descriu l’objectiu de l’avaluació d’impacte. La resposta d) descriu l’objectiu de l’avaluació econòmica i, finalment, la resposta c) no és l’objectiu de cap avaluació sinó de l’anàlisi financer.",
+  "source": "Simulacre teòric 1 · pregunta 2",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-03",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quina informació podem obtenir d’una avaluació econòmica de polítiques públiques?",
+  "options": [
+   "El resultat de les intervencions públiques.",
+   "La relació entre recursos emprats i impactes d’una política; la seva eficiència.",
+   "La definició acurada del problema sobre el que cal intervenir.",
+   "La coherència entre les diferents parts de la teoria del canvi."
+  ],
+  "answer": 1,
+  "explanation": "L’avaluació econòmica quantifica els costos de la intervenció però, sobretot, els compara amb els impactes obtinguts; per això també se’n diu avaluació de l’eficiència, perquè mesura la relació entre recursos econòmics emprats i resultats.",
+  "source": "Simulacre teòric 1 · pregunta 3",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-04",
+  "type": "teoric",
+  "topic": "t04",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons l’article 59 de la Llei 19/2014, les cartes de serveis tenen com a finalitat principal:",
+  "options": [
+   "Regular el funcionament intern dels departaments.",
+   "Establir normes sancionadores aplicables als usuaris.",
+   "Informar la ciutadania dels serveis, compromisos de qualitat i drets i obligacions.",
+   "Determinar l’estructura organitzativa dels serveis públics."
+  ],
+  "answer": 2,
+  "explanation": "Les cartes de serveis són una eina de gestió de la qualitat i comunicació amb la ciutadania, mitjançant la qual s’informa dels serveis, compromisos de qualitat i drets i deures dels usuaris.",
+  "source": "Simulacre teòric 1 · pregunta 4",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-05",
+  "type": "teoric",
+  "topic": "t04",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons la normativa, el dret dels usuaris a ser consultats sobre la qualitat dels serveis públics s’exerceix principalment mitjançant:",
+  "options": [
+   "Enquestes de satisfacció.",
+   "Procediments sancionadors.",
+   "Auditories internes.",
+   "Procediments d’inspecció administrativa."
+  ],
+  "answer": 0,
+  "explanation": "L’art. 60 de la Llei 19/2014 preveu consultes periòdiques als usuaris mitjançant enquestes de satisfacció.",
+  "source": "Simulacre teòric 1 · pregunta 5",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-06",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "D’acord amb l’art. 106 Llei 39/2015, quins actes poden ser objecte de revisió d'ofici?",
+  "options": [
+   "Només els actes administratius resolutoris.",
+   "Tant els actes administratius i privats resolutoris com els de tràmit qualificats.",
+   "Tant els actes administratius resolutoris com els de tràmit qualificats.",
+   "Només els actes administratius que hagin posat fi a la via administrativa."
+  ],
+  "answer": 2,
+  "explanation": "La revisió d'ofici pot afectar tant als actes administratius resolutoris com als de tràmit qualificats. Cal però que aquests actes hagin esdevinguts ferms, ja sigui perquè posaven fi a la via administrativa o perquè no s’havia interposat recurs en termini contra aquells que no posaven fi a la vi administrativa (art. 106.1 Llei 39/2015).",
+  "source": "Simulacre teòric 1 · pregunta 6",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-07",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la Llei 39/2015, l’òrgan administratiu al qui competeix resoldre el recurs administratiu, amb la ponderació prèvia, suficientment raonada, entre el perjudici que causaria a l'interès públic o a tercers la suspensió i l'ocasionat al recurrent com a conseqüència de l'eficàcia immediata de l'acte recorregut, pot suspendre, d'ofici o a sol·licitud del recurrent, l'execució de l'acte impugnat quan concorrin alguna de les circumstàncies següents:",
+  "options": [
+   "Que l'execució pugui causar perjudicis de reparació impossible o difícil.",
+   "Que la impugnació es fonamenti en alguna de les causes de nul·litat de ple dret que preveu l'article 48.1 de la Llei 39/2015.",
+   "Que la impugnació es fonamenti en alguna de les causes d’anul·labilitat que preveu l'article 47.1 de la Llei 39/2015.",
+   "Totes les respostes són correctes."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’art. 117.2 Llei 39/2015, l’òrgan competent per resoldre el recurs pot suspendre l’execució en el cas indicat a la lletra a). En les opcions b i c s’han invertit els preceptes que enumeren les causes de nul·litat i anul·labilitat.",
+  "source": "Simulacre teòric 1 · pregunta 7",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-08",
+  "type": "teoric",
+  "topic": "t06",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la Llei 29/1998, quina de les següents afirmacions sobre el recurs contenciós administratiu és incorrecta?",
+  "options": [
+   "Es pot interposar contra qualsevol acte administratiu.",
+   "S'ha d'interposar davant l'òrgan jurisdiccional competent.",
+   "S'ha de formalitzar per escrit.",
+   "Totes les anteriors són correctes."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’art. 25 Llei 29/1998, el recurs contenciós administratiu només es pot interposar contra els actes administratius que hagin posat fi a la via administrativa. Per tant, no es pot interposar contra qualsevol acte administratiu, concepte que inclouria també els que no posen fi a la via administrativa.",
+  "source": "Simulacre teòric 1 · pregunta 8",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-09",
+  "type": "teoric",
+  "topic": "t08",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons el Decret 76/1996, el sistema general de gestió de la documentació administrativa de la Generalitat es defineix com:",
+  "options": [
+   "El conjunt d’arxius històrics de Catalunya.",
+   "El conjunt d’operacions i tècniques integrades en la gestió administrativa general destinades a planificar, controlar, conservar i eliminar la documentació.",
+   "El conjunt de bases de dades corporatives de l’Administració.",
+   "Dissoldre el Parlament."
+  ],
+  "answer": 1,
+  "explanation": "L’art. 3 del Decret 76/1996 defineix el sistema general de gestió documental com el conjunt d’operacions i tècniques orientades a planificar, controlar, conservar, transferir o eliminar la documentació administrativa.",
+  "source": "Simulacre teòric 1 · pregunta 9",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-10",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En quin dels següents casos l'òrgan de contractació de la Generalitat de Catalunya no necessita l'autorització del Govern?",
+  "options": [
+   "En els contractes de caràcter pluriennal, si es modifica el nombre d'anualitats establertes per la Llei de finances públiques de Catalunya.",
+   "En la contractació d’estudis i dictàmens de pressupost superior a 30.000€ (IVA exclòs).",
+   "Si el pagament dels contractes es concerta mitjançant el sistema d'arrendament financer o mitjançant el sistema d'arrendament amb opció de compra i el nombre d'anualitats és superior a quatre anys a comptar de l'adjudicació del contracte.",
+   "Si el valor estimat del contracte és igual o superior a 10.000.000€, IVA exclòs."
+  ],
+  "answer": 3,
+  "explanation": "L’article 45.3 de la Llei 16/2008 estableix que l'òrgan de contractació necessita l'autorització del Govern en els casos següents: a) Si el valor estimat del contracte és igual o superior a 12.000.000 d'euros, IVA exclòs, llevat del que estableix la lletra c. b) En els contractes de caràcter pluriennal, si es modifica el nombre d'anualitats establertes per la Llei de finances públiques de Catalunya. c) En el cas de la contractació d'estudis i dictàmens de pressupost superior a 30.000 euros, IVA exclòs. d) Si el pagament dels contractes es concerta mitjançant el sistema d'arrendament financer o mitjançant el sistema d'arrendament amb opció de compra i el nombre d'anualitats és superior a quatre anys a comptar de l'adjudicació del contracte.",
+  "source": "Simulacre teòric 1 · pregunta 10",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-11",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "La Comissió d’Ètica en la Compra Pública té, entre les seves funcions…",
+  "options": [
+   "Fer el seguiment de l’aplicació del Codi ètic i de conducta en la contractació pública.",
+   "Proposar modificacions del Codi ètic i de conducta en la contractació pública per adequar-lo als nous requisits ètics i socials.",
+   "Determinar si hi ha un conflicte d'interessos durant la tramitació o execució d'un contracte, a petició dels òrgans de contractació i després que l'òrgan competent en matèria de supervisió de la contractació pública de la l'Administració de la Generalitat de Catalunya n'emeti un informe.",
+   "Totes les anteriors formen part de les seves funcions."
+  ],
+  "answer": 3,
+  "explanation": "D’acord amb l’article 2.2 de l’ACORD GOV/226/2023, de 7 de novembre, pel qual s'aprova el Codi ètic i de conducta en la contractació pública i es crea la Comissió d'Ètica en la Compra Pública, totes les anteriors són funcions de la Comissió.",
+  "source": "Simulacre teòric 1 · pregunta 11",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-12",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb la Disposició Addicional 15ª de la Llei 9/2017, de contractes del sector públic (LCSP), la presentació d’ofertes i sol·licituds de participació s’ha de fer utilitzant mitjans electrònics. No obstant, en quin dels següents casos els òrgans de contractació no estan obligats a exigir l’ús de mitjans electrònics en el procediment de presentació d’ofertes?",
+  "options": [
+   "Quan s’hagi previst en els plecs, per raons de força major degudament acreditades.",
+   "Quan l’empresa interessada acrediti degudament a l’òrgan de contractació problemes d’accés a la xarxa, sempre i quan ho faci dins del termini de presentació de les proposicions.",
+   "Quan els plecs de la contractació requereixin presentar models físics o a escala que no es poden transmetre utilitzant mitjans electrònics.",
+   "Totes les anteriors són excepcions previstes en la LCSP."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb la DA 15 de la LCSP, els òrgans de contractació no estan obligats a exigir l’ús de mitjans electrònics en el procediment de presentació d’ofertes en els casos següents: - Quan, a causa del caràcter especialitzat de la contractació, l’ús de mitjans electrònics requeriria eines, dispositius o formats d’arxiu específics que no estan generalment disponibles o que no accepten els programes generalment disponibles. - Quan les aplicacions que suporten formats d’arxiu adequats per descriure les ofertes utilitzen formats d’arxiu que no poden ser processats per altres programes oberts o generalment disponibles, o estan subjectes a un règim de llicències d’ús privatiu i l’òrgan de contractació no les pugui oferir per descarregar-les o per utilitzar-les a distància. - Quan la utilització de mitjans electrònics requereixi equips ofimàtics especialitzats dels quals no disposen generalment els òrgans de contractació. - Quan els plecs de la contractació requereixin presentar models físics o a escala que no es poden transmetre utilitzant mitjans electrònics. - Quan s’ha produït una violació de seguretat dels mitjans electrònics o per protegir informació especialment delicada que requereixi un nivell inusualment alt de seguretat.",
+  "source": "Simulacre teòric 1 · pregunta 12",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-13",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "Quina de les següents afirmacions relatives al principi de concurrència consagrat a l’article 132 de la Llei 9/2017, de contractes del sector públic (LCSP) és falsa?",
+  "options": [
+   "Persegueix restringir la competència en els contractes públics per afavorir l’obtenció d’ofertes adequades al mercat i, en conseqüència, òptimes per als poders adjudicadors.",
+   "Una de les seves manifestacions és que, si durant el procediment s'aprecien indicis d'acords o pràctiques que restringeixin o falsegin la competència entre els licitadors, l’òrgan de contractació ha de notificar-ho a les autoritats de competència (com la Comissió Nacional dels Mercats i la Competència).",
+   "Té per única finalitat la protecció dels interessos econòmics dels poders adjudicadors.",
+   "Té per finalitat tant la protecció dels interessos econòmics dels poders adjudicadors, promovent la màxima competència, com garantir la igualtat de tots els qui reuneixin els requisits necessaris per accedir a una licitació, i també dels qui no els tinguin en el moment de presentació de les ofertes."
+  ],
+  "answer": 1,
+  "explanation": "L'aplicació del principi de concurrència en un procés de contractació pública implica que els òrgans de contractació han de garantir la màxima participació possible d'operadors econòmics i assegurar un tracte igualitari i no discriminatori entre tots. Aquest principi és un pilar fonamental de la Llei de contractes del sector públic (LCSP) per salvaguardar la lliure competència i seleccionar l'oferta amb la millor relació qualitat-preu. Així, el mateix article 132 de la LCSP preveu que “Els òrgans de contractació vetllaran en tot el procediment d’adjudicació per la salvaguarda de la lliure competència. Així, tant ells com la Junta Consultiva de Contractació Pública de l'Estat o, si escau, els òrgans consultius o equivalents en matèria de contractació pública de les comunitats autònomes, i els òrgans competents per resoldre el recurs especial a què es refereix l'article 44 d'aquesta Llei, notificaran a la Comissió Nacional dels Mercats i la competència o, si escau, a les autoritats autonòmiques de fet que puguin constituir infracció a la legislació de defensa de la competència. En particular, comunicaran qualsevol indici d'acord, decisió o recomanació col·lectiva, o pràctica concertada o conscientment paral·lela entre els licitadors, que tingui per objecte, produeixi o pugui produir l'efecte d'impedir, restringir o falsejar la competència en el procés de contractació”",
+  "source": "Simulacre teòric 1 · pregunta 13",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-14",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de contractació pública, quina de les següents respostes no està relacionada amb la fase de preparació dels contractes de les administracions públiques?",
+  "options": [
+   "La determinació de l’objecte i condicions contractuals.",
+   "La confecció dels plecs de clàusules administratives i de prescripcions tècniques.",
+   "La resolució de dubtes de les empreses interessades.",
+   "L’autorització de la despesa."
+  ],
+  "answer": 2,
+  "explanation": "La fase de preparació d’una licitació consisteix es caracteritza per tot un seguit d’actuacions internes, durant la qual les persones licitadores no participen ni intervenen, ja que en aquesta fase s’estableixen les bases del contracte que es pretén realitzar. Aquesta fase culmina amb un acte administratiu d’aprovació de l’expedient (plecs, autoritzacions de la despesa i altra documentació), donant pas a la segona fase.",
+  "source": "Simulacre teòric 1 · pregunta 14",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-15",
+  "type": "teoric",
+  "topic": "t12",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "D’acord amb la Llei 9/2017, de Contractes del Sector Públic (LCSP), la garantia definitiva respon o cobreix…",
+  "options": [
+   "De l’obligació de formalitzar el contracte dins el termini.",
+   "De les penalitats imposades al contractista per incompliment parcial o compliment defectuós.",
+   "De les conseqüències de la resolució del contracte.",
+   "De totes les anteriors."
+  ],
+  "answer": 3,
+  "explanation": "D’acord amb l’article 110 de la LCSP, La garantia definitiva únicament respon o cobreix: - De l’obligació de formalitzar el contracte dins el termini. - De les penalitats imposades al contractista per incompliment parcial o compliment defectuós. - De la correcta execució del contracte. - De les despeses originades a l'Administració per la demora del contractista en el compliment de les seves obligacions, i dels danys i perjudicis ocasionats a aquesta amb motiu de l'execució del contracte o pel seu incompliment, quan no n'escaigui la resolució. - De les conseqüències de la resolució del contracte. - De la inexistència de vicis o defectes dels béns construïts o subministrats o dels serveis prestats durant el termini de garantia que s’hagi establert en el contracte.",
+  "source": "Simulacre teòric 1 · pregunta 15",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-16",
+  "type": "teoric",
+  "topic": "t14",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Poden els convenis tenir per objecte prestacions pròpies dels contractes públics?",
+  "options": [
+   "Sí, sempre que s'especifiqui la partida pressupostària corresponent.",
+   "Només si un dels signants és una entitat de dret privat.",
+   "No; en aquest cas, la seva naturalesa s'ha d'ajustar a la legislació de contractes del sector públic.",
+   "Sí, però només en els convenis intraadministratius."
+  ],
+  "answer": 2,
+  "explanation": "L'article 47.1 de la Llei 40/2015 prohibeix expressament que els convenis tinguin per objecte prestacions pròpies de contractes.",
+  "source": "Simulacre teòric 1 · pregunta 16",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-17",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Quin d'aquests requisits és indispensable per a la consideració jurídica de \"subvenció\"?",
+  "options": [
+   "Que hi hagi una contraprestació directa per part del beneficiari.",
+   "Que el lliurament sigui en espècie i no dinerari.",
+   "Que el projecte o acció tingui per objecte el foment d'una activitat d'utilitat pública o interès social.",
+   "Que la denominació de l'acte sigui obligatòriament \"contracte de foment\"."
+  ],
+  "answer": 2,
+  "explanation": "Segons l'article 2.1.c de la LGS, el projecte finançat ha de tenir per objecte el foment d'una activitat d'utilitat pública o interès social o promoció d'una finalitat pública.",
+  "source": "Simulacre teòric 1 · pregunta 17",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-18",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Qui és l'òrgan responsable de l'administració i custòdia del Registre de subvencions i ajuts de Catalunya (RAISC)?",
+  "options": [
+   "La Sindicatura de Comptes.",
+   "La persona titular del Departament competent en matèria de transparència.",
+   "La Intervenció General de la Generalitat de Catalunya.",
+   "La Direcció General competent en matèria de transparència."
+  ],
+  "answer": 2,
+  "explanation": "La Intervenció General és la responsable de la gestió i custòdia del RAISC segons el Reglament d'aquest registre.",
+  "source": "Simulacre teòric 1 · pregunta 18",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-19",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Segons el Decret Legislatiu 1/2002, quins béns són considerats de domini públic de la Generalitat?",
+  "options": [
+   "Tots els béns que són de titularitat pública de la Generalitat de Catalunya.",
+   "Els afectats a l'ús general o als serveis públics propis, els que una llei declari com a tals, i els edificis on s'allotgen els òrgans de la Generalitat definits per l'Estatut.",
+   "Només els béns immobles de titularitat pública de la Generalitat.",
+   "Només els béns mobles de titularitat pública de la Generalitat."
+  ],
+  "answer": 1,
+  "explanation": "L’art. 3 Decret legislatiu 1/2002 especifica que són béns de domini públic de la Generalitat els afectats a l'ús general o als serveis públics propis, els que una llei declari com a tals, i els edificis on s'allotgen els òrgans de la Generalitat definits per l'Estatut.",
+  "source": "Simulacre teòric 1 · pregunta 19",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-20",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "L’Administració de la Generalitat de Catalunya pot recuperar la possessió dels seus béns patrimonials en via administrativa:",
+  "options": [
+   "Si notifica la iniciació del procediment abans que transcorri el termini de sis mesos, comptat des de l’endemà de la usurpació. Transcorregut aquest termini, per recuperar la possessió d'aquests béns s'han d'exercitar les accions corresponents davant dels òrgans de l'ordre jurisdiccional civil.",
+   "En qualsevol moment.",
+   "Si notifica la iniciació del procediment abans que transcorri el termini d’un any, comptat des de l’endemà de la usurpació. Transcorregut aquest termini, per recuperar la possessió d'aquests béns s'han d'exercitar les accions corresponents davant dels òrgans de l'ordre jurisdiccional contenciós administratiu.",
+   "Si notifica la iniciació del procediment abans que transcorri el termini d’un any, comptat des de l’endemà de la usurpació. Transcorregut aquest termini, per recuperar la possessió d'aquests béns s'han d'exercitar les accions corresponents davant dels òrgans de l'ordre jurisdiccional civil."
+  ],
+  "answer": 3,
+  "explanation": "D'acord amb l’article 55.3 Llei 33/2003 (bàsic) i l’article 33 DL 1/2002, la Generalitat pot recuperar els béns patrimonials, però aquí no ho pot fer en qualsevol moment com passa en els béns demanials, sinó que disposa d’un termini d'1 any, comptat des de l'endemà de la data que s'hagi produït la usurpació. Un cop passat aquest temps, només ho podrà fer exercitant les accions corresponents davant la jurisdicció ordinària (civil).",
+  "source": "Simulacre teòric 1 · pregunta 20",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-21",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Per integrar la planificació estratègica i la pressupostació per resultats s’utilitza un model de memòria programa que combina una doble visió:",
+  "options": [
+   "Un enfocament estratègic comú per a cada programa de cada agrupació departamental en l’àmbit de cada gestor i una visió operativa estratègic comuna.",
+   "Un enfocament estratègic comú per a cada programa de cada agrupació departamental i una visió operativa en les memòries dels gestors.",
+   "Un enfocament estratègic comú per a cada programa de cada entitat del sector públic i una visió operativa en les memòries dels departaments assignats.",
+   "Un enfocament operatiu comú per a cada programa de cada agrupació departamental i una visió estratègica en les memòries dels gestors."
+  ],
+  "answer": 1,
+  "explanation": "Per integrar la planificació estratègica i la pressupostació per resultats s’utilitza un model de memòria programa que combina una doble visió: - Un enfocament estratègic comú per a cada programa en l’àmbit de cada agrupació departamental, que garanteix la visió del conjunt en la formulació estratègica de la política i que es reflecteix en les memòries de programa de cadascuna de les agrupacions departamentals. - D’altra banda, la visió operativa i d’execució en les memòries dels gestors dels programes (serveis i entitats).",
+  "source": "Simulacre teòric 1 · pregunta 21",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-22",
+  "type": "teoric",
+  "topic": "t18",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "És una funció de la Sindicatura de Comptes:",
+  "options": [
+   "Fiscalitzar l’activitat economicofinancera del sector públic de Catalunya, deixant el control de l’ordenament jurídic al Tribunal de Comptes.",
+   "Aprovar el compte general de la Generalitat.",
+   "Fiscalitzar la comptabilitat dels processos electorals en l’àmbit territorial de Catalunya.",
+   "Elaborar la comptabilitat dels processos electorals en l’àmbit territorial de Catalunya."
+  ],
+  "answer": 2,
+  "explanation": "L’article 2.g) de la Llei 18/2010, del 7 de juny, de la Sindicatura de Comptes, disposa: “Fiscalitzar la comptabilitat dels processos electorals l'àmbit dels quals se circumscriu a Catalunya, i també la comptabilitat i l'activitat econòmica i financera dels partits polítics, les federacions i les agrupacions d'electors que participen en aquests processos, d'acord amb la normativa reguladora del finançament dels partits polítics.”.",
+  "source": "Simulacre teòric 1 · pregunta 22",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-23",
+  "type": "teoric",
+  "topic": "t19",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "És correcte que una unitat administrativa pugui establir reforços temporals de personal sense modificar la Relació de Llocs de Treball (RLT)?",
+  "options": [
+   "Sí, sempre que es tracti de necessitats conjunturals i no impliqui la creació de llocs estructurals ni alteri el contingut de la RLT.",
+   "No, perquè qualsevol incorporació de personal requereix necessàriament una modificació prèvia de la RLT.",
+   "Sí, però exclusivament mitjançant nomenament de personal interí per vacant prèviament dotada a la RLT.",
+   "No, excepte en el cas de personal eventual, que no està subjecte a la RLT."
+  ],
+  "answer": 0,
+  "explanation": "La diferència essencial, recollida també al mateix article 29 del Decret legislatiu 1/1997, és que la RLT inclou només llocs estructurals, no la provisió temporal per raons de servei. Els reforços conjunturals, com substitucions, acumulacions de tasques o necessitats urgents en moments puntuals, no creen un lloc nou, sinó que s’atén la necessitat de personal sense afectar la configuració de la RLT.",
+  "source": "Simulacre teòric 1 · pregunta 23",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-24",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Els permisos per lactància poden ser acumulats i gaudits en jornades completes?",
+  "options": [
+   "Sí, i només per la mare.",
+   "Sí, i tant pel pare com per la mare.",
+   "No, sempre en fraccions d’una hora.",
+   "No, només a temps parcial."
+  ],
+  "answer": 1,
+  "explanation": "L’Estatut Bàsic permet acumulació de temps de lactància i gaudi compartit pels dos progenitors (RDL 5/2015, art. 48).",
+  "source": "Simulacre teòric 1 · pregunta 24",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-25",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MASTER",
+  "context": "",
+  "question": "Segons l’article 9 del Decret 56/2012 i els Acords de Govern 2022- 2023, quina afirmació és correcta sobre la flexibilitat horària per motius de conciliació?",
+  "options": [
+   "El personal amb fills menors de 14 anys pot començar l’horari fins a 1 hora més tard, i aquest temps no cal recuperar-lo.",
+   "El personal amb un familiar amb discapacitat fins al primer grau pot gaudir de fins a 1 hora de flexibilitat horària, recuperable setmanalment.",
+   "El personal amb discapacitat té dret a 1 hora de flexibilitat, que pot acumular-se i no recuperar-se.",
+   "Només els treballadors amb fills menors de 12 anys poden gaudir de flexibilitat horària, sense excepcions."
+  ],
+  "answer": 1,
+  "explanation": "La flexibilitat horària per conciliació és de fins a 1 hora per fills menors de 14 anys o familiars amb discapacitat, recuperable setmanalment, segons art. 9 Decret 56/2012 i Acords de Govern 2022-2023.",
+  "source": "Simulacre teòric 1 · pregunta 25",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-26",
+  "type": "teoric",
+  "topic": "t21",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En relació amb el règim retributiu dels funcionaris de carrera en situació de servei actiu ordinari, quina de les següents afirmacions és correcta?",
+  "options": [
+   "Les retribucions es componen de les retribucions bàsiques i del complement de destinació associat al nivell del lloc de treball que s’ocupa, sense perjudici de l’existència d’altres complements previstos normativament.",
+   "Els funcionaris de carrera perceben exclusivament retribucions bàsiques vinculades al grup o subgrup de classificació, atès que els complements només s’atribueixen en situacions específiques o extraordinàries.",
+   "Les retribucions inclouen les bàsiques i el complement específic vinculat a les condicions particulars del lloc de treball, però no el complement de destinació, ja que aquest només s’aplica en supòsits de provisió definitiva.",
+   "Els funcionaris de carrera en situació d’activitat ordinària no tenen dret a percebre retribucions mentre no es consolidi el grau personal corresponent al lloc de treball ocupat."
+  ],
+  "answer": 0,
+  "explanation": "Els funcionaris de carrera perceben retribucions bàsiques i complement de destinació corresponents al seu nivell i categoria, segons el RDL 5/2015 i l’art. 23 del TREBEP.",
+  "source": "Simulacre teòric 1 · pregunta 26",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-27",
+  "type": "teoric",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El Registre General de Personal té com a funció:",
+  "options": [
+   "Controlar sancions disciplinàries exclusivament.",
+   "Ordenar i inscriure dades del personal amb finalitats administratives.",
+   "Gestionar processos selectius.",
+   "Determinar retribucions."
+  ],
+  "answer": 1,
+  "explanation": "El Registre General de Personal ordena i inscripcions dades amb finalitats administratives, sense intervenir en processos selectius ni retribucions, segons art. 71 del TREBEP.",
+  "source": "Simulacre teòric 1 · pregunta 27",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-28",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de règim disciplinari, la responsabilitat disciplinària es fonamenta en:",
+  "options": [
+   "L’incompliment dels deures dels empleats públics.",
+   "Qualsevol error administratiu.",
+   "Decisions polítiques.",
+   "Actes sense transcendència jurídica."
+  ],
+  "answer": 0,
+  "explanation": "La responsabilitat disciplinària es fonamenta en l’incompliment dels deures dels empleats públics i no en errors administratius o decisions polítiques, segons art. 93 del TREBEP.",
+  "source": "Simulacre teòric 1 · pregunta 28",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-29",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MASTER",
+  "context": "",
+  "question": "En el marc del Protocol de 28 de març de 2023 per a la prevenció, detecció, actuació i resolució de situacions d’assetjament sexual i d’assetjament per raó de sexe, orientació sexual, identitat o expressió de gènere a l’Administració de la Generalitat, quin òrgan té la competència de rebre la sol·licitud d’intervenció, iniciar la constatació d’indicis d’assetjament i emetre, en un màxim de 15 dies hàbils, un informe amb proposta de mesures?",
+  "options": [
+   "La Subdirecció General de Coordinació en Matèria Preventiva, Salut Laboral i Inclusió, que és l’òrgan encarregat de gestionar totes les sol·licituds relatives a assetjament sexual o per raó de sexe i que, mitjançant personal especialitzat i amb plena garantia de confidencialitat, impulsa la recollida de declaracions, l’anàlisi tècnica i psicològica del cas, la valoració professional dels indicis i l’emissió de l’informe en el termini establert, coordinant alhora els òrgans competents perquè s’adoptin les mesures de protecció o cautelars que corresponguin.",
+   "La Secretaria General del departament afectat, que rep la informació reservada traslladada des de l’òrgan instructor i examina el contingut de l’informe per determinar, de manera motivada i atenent els criteris organitzatius interns, si s’ha d’incoar un expedient disciplinari o si cal adoptar mesures correctores, tot garantint la notificació de la resolució a les persones implicades.",
+   "Els Serveis de Prevenció del departament, que duen a terme les funcions d’assessorament tècnic, estudis sobre riscos psicosocials i suport mèdic i psicològic a les persones afectades, i que poden proposar actuacions preventives o recomanacions organitzatives, però que no tenen atribuïda la competència directa de liderar el procediment formal d’investigació ni d’emetre l’informe preceptiu en el termini màxim de quinze dies.",
+   "L’Òrgan Paritari de Polítiques d’Igualtat (OPPI), que supervisa periòdicament l’aplicació del Protocol, rep informació estadística, avalua les dades i proposa millores en matèria de prevenció i sensibilització, però no té atribuïdes funcions executives dins del procediment d’investigació concret d’un cas d’assetjament ni intervé en la redacció de l’informe inicial."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb el Protocol ratificat el 28 de març de 2023 i en coherència amb les definicions i garanties establertes per la Llei orgànica 3/2007, la Llei 17/2015 i la Llei 5/2008 sobre la protecció de la dignitat i la prevenció de conductes d’assetjament, la subdirecció general indicada a la resposta correcta assumeix la gestió immediata de la sol·licitud, inicia totes les diligències confidencials necessàries per constatar indicis, coordina professionals tècnics acreditats i emet l’informe resolutori dins del termini màxim de quinze dies hàbils.",
+  "source": "Simulacre teòric 1 · pregunta 29",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M1-30",
+  "type": "teoric",
+  "topic": "t23",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb el marc competencial en matèria de seguretat i salut en el treball, quin dels següents enunciats reflecteix una competència atribuïda específicament a les administracions públiques competents en matèria laboral segons l’article 7.1 de la Llei 31/1995 i encaixa amb el sistema de distribució competencial establert per la Constitució i l’Estatut d’Autonomia de Catalunya?",
+  "options": [
+   "Exercir funcions de promoció de la prevenció, assessorament tècnic, vigilància i control del compliment de la normativa preventiva, així com sancionar-ne els incompliments, mitjançant actuacions que inclouen la informació, la formació, la cooperació tècnica, la supervisió de l’activitat preventiva desplegada a les empreses i l’aplicació de procediments sancionadors eficients dirigits a garantir que totes les persones físiques i jurídiques subjectes a la normativa compleixin les seves obligacions preventives d’acord amb el marc laboral estatal i l’execució autonòmica prevista.",
+   "Establir directament la legislació substantiva en matèria de prevenció de riscos laborals, decidint de manera unilateral el contingut de les normes bàsiques, els requisits de les activitats preventives, els drets i deures dels empresaris i treballadors i tots els elements essencials del règim sancionador aplicable, amb independència del marc normatiu estatal i sense necessitat d’actuació coordinada o de compliment de les bases definides pel legislador estatal.",
+   "Crear sistemes propis de seguretat social que regulin la cobertura per contingències professionals, incloent els criteris d’afiliació, cotització, prestacions econòmiques i bases reguladores, amb plena autonomia organitzativa per dissenyar models diferenciats aplicables només al territori de Catalunya i sense subjecció als principis d’unitat econòmica i solidaritat financera.",
+   "Assumir la direcció centralitzada del Sistema d’Inspecció de Treball i Seguretat Social en tot el territori de l’Estat, establint protocols generals d’actuació, planificació estratègica global i criteris unificats d’intervenció per al conjunt de l’administració pública espanyola, incloent comunitats autònomes i administració general."
+  ],
+  "answer": 0,
+  "explanation": "L’article 7.1 de la Llei 31/1995 desenvolupa les competències executades per les administracions públiques en matèria de prevenció, funcions que encaixen amb la distribució constitucional establerta per l’article 149.1.7 CE i amb la competència executiva atribuïda a la Generalitat per l’article 170.1.g de l’EAC, mentre que la resta d’opcions atribueixen funcions legislatives, organitzatives o de direcció estatal que no corresponen a l’àmbit autonòmic ni al règim jurídic de la prevenció de riscos.",
+  "source": "Simulacre teòric 1 · pregunta 30",
+  "origin": "model",
+  "status": "revisada"
+ }
+]

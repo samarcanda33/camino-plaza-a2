@@ -1,0 +1,572 @@
+[
+ {
+  "id": "T-M5-01",
+  "type": "teoric",
+  "topic": "t01",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Per tal que una organització, pública o privada, s’adhereixi a l’Aliança Catalunya 2030 amb quines d’aquestes situacions no és necessari que compleixi?",
+  "options": [
+   "Comptar amb lideratge executiu.",
+   "Establir un pla de màrqueting digital.",
+   "Comptar amb el finançament adequat per garantir l'assoliment dels objectius als que s’adhereix.",
+   "Ser assolibles i tenir esperit de continuïtat i permanència."
+  ],
+  "answer": 1,
+  "explanation": "No es demana haver establert un pla de màrqueting digital, resposta b), però sí que cal que l’adhesió a l'Aliança Catalunya formi part de la seva estratègia comunicativa interna i externa.",
+  "source": "Simulacre teòric 5 · pregunta 1",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-02",
+  "type": "teoric",
+  "topic": "t04",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quin d’aquests no és un indicador de gestió dels serveis públics?",
+  "options": [
+   "Necessitats.",
+   "Inputs.",
+   "Processos.",
+   "Impactes."
+  ],
+  "answer": 0,
+  "explanation": "Hi ha indicadors de gestió d’inputs que quantifiquen els recursos, la despesa o el temps dels empleats públics que s’utilitzen per produir outputs i impactes. També n’hi ha de processos que fan referència als procediments organitzatius interns necessaris per a produir l'activitat. Finalment també n’hi ha d’impactes que mesures l’assoliment dels objectius de la política o programa, però no es defineixen indicadors de necessitats (resposta a)).",
+  "source": "Simulacre teòric 5 · pregunta 2",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-03",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria d’avaluació econòmica de polítiques públiques, quina part de la Memòria d’Avaluació d’Impacte no hi és en l’Informe d’Impacte Econòmic i Social?",
+  "options": [
+   "Descripció dels objectius.",
+   "Comparació de les opcions considerades.",
+   "Impacte normatiu.",
+   "Anàlisi de sensibilitat."
+  ],
+  "answer": 2,
+  "explanation": "L’informe d’impacte normatiu no és una part dels IIES. En aquest impacte es calculen els costos de les càrregues administratives per a les empreses i per a la societat de la proposta normativa en comparació amb la situació actual.",
+  "source": "Simulacre teòric 5 · pregunta 3",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-04",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En el cas dels serveis prestats mitjançant xarxes de centres, la normativa preveu:",
+  "options": [
+   "Únicament cartes individuals per centre.",
+   "Cartes base amb estàndards mínims comuns.",
+   "Cartes aprovades pel Parlament.",
+   "Cartes exclusives per a serveis digitals."
+  ],
+  "answer": 1,
+  "explanation": "Es poden aprovar cartes base que estableixin estàndards mínims comuns per a tots els centres d’una xarxa.",
+  "source": "Simulacre teòric 5 · pregunta 4",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-05",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons el previst a la Llei 39/2015, la interposició d'un recurs administratiu suspèn l'execució de l'acte impugnat?",
+  "options": [
+   "Sí, sempre.",
+   "No, mai.",
+   "No, excepte en els casos en què una disposició estableixi el contrari.",
+   "Només si ho sol·licita el recurrent."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’art. 117.1 Llei 39/2015, la interposició de qualsevol recurs, excepte en els casos en què una disposició estableixi el contrari, no suspèn l'execució de l'acte impugnat.",
+  "source": "Simulacre teòric 5 · pregunta 5",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-06",
+  "type": "teoric",
+  "topic": "t05",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Les facultats de revisió dels actes administratius que preveu la normativa de procediment administratiu comú:",
+  "options": [
+   "No es poden exercir quan, per prescripció d'accions, pel temps transcorregut o per altres circumstàncies, el seu exercici sigui contrari a l'equitat, a la bona fe, al dret dels particulars o a les lleis.",
+   "No es poden exercir quan, per caducitat de l’acció, pel temps transcorregut o per altres circumstàncies, el seu exercici sigui contrari a l'equitat, a la bona fe, al dret dels particulars o a les lleis.",
+   "No es poden exercir quan, per caducitat de l’acció, pel temps transcorregut o per altres circumstàncies, el seu exercici sigui contrari a l'equitat, a la bona fe, als principis generals del dret o a les lleis.",
+   "Es poden exercir sempre que no hagi transcorregut el termini de prescripció o de caducitat de l’acció."
+  ],
+  "answer": 0,
+  "explanation": "L’art. 110 Llei 39/2015 està dedicat als límits de la revisió dels actes, i disposa que les facultats de revisió no es poden exercir en els supòsits indicats a l’opció de resposta a).",
+  "source": "Simulacre teòric 5 · pregunta 6",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-07",
+  "type": "teoric",
+  "topic": "t06",
+  "level": "MASTER",
+  "context": "",
+  "question": "Segons el previst a l’art. 19 Llei 29/1998, no es reconeix legitimació activa per interposar recurs contenciós administratiu a…",
+  "options": [
+   "Les persones físiques o jurídiques que exerceixin un dret o interès legítim.",
+   "Les corporacions, associacions, sindicats i grups i entitats que siguin afectats o estiguin legalment habilitats per defensar els drets i interessos col·lectius.",
+   "L’Administració de les comunitats autònomes per impugnar qualsevol acte i/o disposició emanat de l’Administració de l’Estat i de qualsevol altra Administració.",
+   "Tots els anteriors tenen legitimació activa."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb l’art. 19 Llei 29/1998 l’Administració de les comunitats autònomes està legitimada per impugnar els actes i disposicions que afectin l'àmbit de la seva autonomia, emanats de l’Administració de l’Estat i de qualsevol altra Administració. Però no està legitimada si no hi ha tal afectació.",
+  "source": "Simulacre teòric 5 · pregunta 7",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-08",
+  "type": "teoric",
+  "topic": "t06",
+  "level": "MASTER",
+  "context": "",
+  "question": "Pel que fa a la via de fet prevista per la norma reguladora de la jurisdicció contenciosa administrativa (Llei 29/1998), és correcte que:",
+  "options": [
+   "La persona interessada pot formular requeriment a l'Administració actuant i intimar-ne la cessació. Si aquesta intimació no és formulada o no és atesa dins els deu dies següents a la presentació del requeriment, pot deduir directament recurs contenciós administratiu.",
+   "La persona interessada ha de formular requeriment a l'Administració actuant i intimar-ne la cessació. Si aquesta intimació no és formulada o no és atesa dins els deu dies següents a la presentació del requeriment, pot deduir directament recurs contenciós administratiu.",
+   "La persona interessada pot formular requeriment a l'Administració actuant i intimar-ne la cessació. Si aquesta intimació no és formulada o no és atesa dins els quinze dies següents a la presentació del requeriment, pot deduir directament recurs contenciós administratiu.",
+   "La persona interessada ha de formular requeriment a l'Administració actuant i intimar-ne la cessació. Si aquesta intimació no és formulada o no és atesa dins els quinze dies següents a la presentació del requeriment, pot deduir directament recurs contenciós administratiu."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’art. 30 LLei 29/1998, en cas de via de fet l’interessat podrà formular requeriment a l’Administració actuant, intimant la seva cessació. Si la dita intimació no s’hagués formulat o no fos atesa dins dels 10 dies següents a la presentació del requeriment, es pot interposar directament el recurs contenciós administratiu.",
+  "source": "Simulacre teòric 5 · pregunta 8",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-09",
+  "type": "teoric",
+  "topic": "t07",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "El Portasignatures digital està especialment indicat per:",
+  "options": [
+   "La ciutadania que vol signar tràmits puntuals.",
+   "Personal d’atenció ciutadana.",
+   "Alts càrrecs que han de signar resolucions finals.",
+   "Persones jurídiques."
+  ],
+  "answer": 2,
+  "explanation": "El Portasignatures digital està indicat per càrrecs directius que han de signar resolucions finals, concentrant les peticions de signatura en una interfície única i sense necessitat d’accedir als sistemes de gestió complets.",
+  "source": "Simulacre teòric 5 · pregunta 9",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-10",
+  "type": "teoric",
+  "topic": "t08",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons el cicle de vida dels documents d’arxiu, la fase en què els documents es troben en tramitació i tenen ús habitual correspon a:",
+  "options": [
+   "Fase semiactiva.",
+   "Fase activa.",
+   "Fase històrica.",
+   "Fase d’avaluació."
+  ],
+  "answer": 1,
+  "explanation": "La fase activa comprèn el període des de la creació del document fins a l’esgotament de la seva vigència administrativa, generalment durant els primers anys.",
+  "source": "Simulacre teòric 5 · pregunta 10",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-11",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "Pel que fa a la publicitat a les Meses de Contractació, quina de la següent informació no ha de ser objecte de publicació al perfil de contractant?",
+  "options": [
+   "Composició de les meses, indicant en tot cas el càrrec (no al·lusions genèriques o indeterminades).",
+   "Les actes de les meses, amb necessari respecte de la normativa de protecció de dades.",
+   "Informe de valoració de les ofertes, llevat informació declarada confidencial.",
+   "Totes les anteriors han de ser objecte de publicació."
+  ],
+  "answer": 3,
+  "explanation": "D’acord amb l’article 63.3 lletra e) de la Llei 9/2017, de contractes del sector públic (LCSP), ha de ser objecte de publicació, almenys, “El número i la identitat dels licitadors participants en el procediment, així com totes les actes de la mesa de contractació relatives al procediment d'adjudicació (...), l'informe de valoració dels criteris d'adjudicació quantificables mitjançant un judici de valor de cadascuna de les ofertes, si escau, els informes sobre les ofertes. 149.4 i, en tot cas, la resolució d’adjudicació del contracte”.",
+  "source": "Simulacre teòric 5 · pregunta 11",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-12",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "En matèria de contractació pública, estan subjectes a regulació harmonitzada, en l’àmbit de la Generalitat, amb caràcter general…",
+  "options": [
+   "Els contractes de serveis formalitzats per un poder adjudicador d’un valor estimat igual o superior a 140.000 euros.",
+   "Els contractes de serveis formalitzats per una entitat del sector públic d’un valor estimat igual o superior a 140.000€.",
+   "Els contractes de serveis formalitzats per un poder adjudicador d’un valor estimat igual o superior a 216.000€.",
+   "Els contractes de serveis formalitzats per una entitat del sector públic d’un valor estimat igual o superior a 216.000€."
+  ],
+  "answer": 2,
+  "explanation": "Reglaments delegats (UE) 2025/2150, 2025/2151 i 2025/2152, que modifiquen les Directives 2014/25/UE, 2014/23/UE i 2014/24/UE del Parlament Europeu i del Consell, respectivament, pel que fa als llindars d'aplicació en els procediments d'adjudicació de contractes públics, l'aplicabilitat dels quals es produirà a partir de l'1 de gener de 2026, per a 2026 i 2027.",
+  "source": "Simulacre teòric 5 · pregunta 12",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-13",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Són exemples de sistemes per racionalitzar la contractació del sector públic…",
+  "options": [
+   "La compra centralitzada.",
+   "Un sistema dinàmic d'adquisició.",
+   "Un acord marc.",
+   "Totes les anteriors en són exemples."
+  ],
+  "answer": 3,
+  "explanation": "Els acords marc, els sistemes dinàmics d'adquisició i la compra centralitzada són sistemes per racionalitzar la contractació del sector públic que tenen unes regles pròpies i específiques quant a la preparació, l'adjudicació, els efectes i l'extinció d’aquests contractes. Estan regulats en un capítol diferent de la resta de procediments d’adjudicació (articles 218 de la Llei 9/2017, de contractes del Sector Públic (LCSP) i ss).",
+  "source": "Simulacre teòric 5 · pregunta 13",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-14",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb l’article 122 de la Llei 9/2017, de Contractes del Sector Públic (LCSP) quina de la següent informació no s’ha d’incloure en els plecs de clàusules administratives particulars?",
+  "options": [
+   "Les consideracions socials, laborals i ambientals com a criteris de solvència, d’adjudicació o de condicions especials d’execució.",
+   "Els pactes i condicions definidores dels drets i obligacions de les parts del contracte.",
+   "En el cas de contractes mixtes, s’ha de detallar el règim jurídic aplicable als seus efectes, compliment i extinció, atenent a les normes aplicables.",
+   "Tota la informació anterior ha de constar en els plecs de condicions administratives particulars."
+  ],
+  "answer": 3,
+  "explanation": "D’acord amb l’article 122.2 de la LCSP, s’hi ha de preveure, entre d’altres (informació relativa a LOPD, criteris d’adjudicació, condicions de solvència, cessió/subcontractació…), la informació anterior.",
+  "source": "Simulacre teòric 5 · pregunta 14",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-15",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria de contractació pública, l’aprovació dels plecs de clàusules administratives particulars correspon a:",
+  "options": [
+   "L’òrgan de contractació.",
+   "la Mesa de contractació.",
+   "La unitat que té la necessitat de contractació, en la qual justificarà tal necessitat.",
+   "Tots els òrgans anteriors poden iniciar l’expedient de contractació, en funció del valor estimat del contracte."
+  ],
+  "answer": 0,
+  "explanation": "D’acord amb l’article 122.5 de la Llei 9/2017, de Contractes del Sector Públic (LCSP), “5. L'aprovació dels plecs de clàusules administratives particulars correspondrà a l'òrgan de contractació, que també podrà aprovar models de plecs particulars per a determinades categories de contractes de naturalesa anàloga.”",
+  "source": "Simulacre teòric 5 · pregunta 15",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-16",
+  "type": "teoric",
+  "topic": "t09",
+  "level": "MASTER",
+  "context": "",
+  "question": "D’acord amb les previsions de l’article 205 de la Llei 9/2017, de Contractes del Sector Públic (LCSP), les modificacions no previstes als plecs...",
+  "options": [
+   "Han de tenir el caràcter de substancial, que s’ha de justificar suficientment.",
+   "Han de trobar la seva justificació en algun dels supòsits previstos en la LCSP.",
+   "Són obligatòries per al contractista, si es notifiquen amb un termini anterior als 2 mesos a la finalització de contracte.",
+   "Requereixen sempre l’acord amb el contractista."
+  ],
+  "answer": 1,
+  "explanation": "L’article 205 de la LCSP preveu dos requisits acumulatius per a fer una modificació no prevista: Que trobi la seva justificació en algun dels supòsits previstos en l’article 205.2 de la LCSP (afegir obres, subministraments o serveis addicionals, circumstàncies sobrevingudes i imprevisibles, que siguin no substancials…), i que es limiti a introduir les variacions estrictament indispensables per respondre a la causa objectiva que la faci necessària.",
+  "source": "Simulacre teòric 5 · pregunta 16",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-17",
+  "type": "teoric",
+  "topic": "t14",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Per quin període addicional es pot acordar unànimement la pròrroga d'un conveni?",
+  "options": [
+   "Fins a 4 anys addicionals.",
+   "Fins a un any addicionals.",
+   "Fins a 2 anys addicionals, és a dir la meitat del termini inicial màxim.",
+   "Indefinidament si l'objecte no s'ha complert."
+  ],
+  "answer": 0,
+  "explanation": "L'article 49.h.2n de la Llei 40/2015 permet la pròrroga per un període de fins a quatre anys més.",
+  "source": "Simulacre teòric 5 · pregunta 17",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-18",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de subvencions públiques, quin és el procediment ordinari en la seva tramitació i atorgament?",
+  "options": [
+   "Concessió directa.",
+   "Règim de concurrència competitiva.",
+   "Prorrateig universal.",
+   "Adjudicació per ordre d'arribada de les sol·licituds."
+  ],
+  "answer": 1,
+  "explanation": "L'article 22.1 de la LGS i el 94.1 del TRLFPC estableixen la concurrència competitiva com el procediment ordinari de concessió de subvencions.",
+  "source": "Simulacre teòric 5 · pregunta 18",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-19",
+  "type": "teoric",
+  "topic": "t15",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria de subvencions, quina és la conseqüència si la quantia de les subvencions rebudes supera el cost de l'activitat subvencionada?",
+  "options": [
+   "Cap, el beneficiari pot quedar-se el romanent.",
+   "Procedeix el reintegrament de l'excés obtingut i l'exigència d'interessos de demora.",
+   "Procedeix el reintegrament de l'excés obtingut, però sense l'exigència d'interessos de demora.",
+   "La inhabilitació permanent per rebre ajuts."
+  ],
+  "answer": 1,
+  "explanation": "L'article 37 de la LGS i el 19.3 estableixen l'obligació de reintegrar l'excés sobre el cost de l'activitat, així com l’exigència de l’interès de demora corresponent.",
+  "source": "Simulacre teòric 5 · pregunta 19",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-20",
+  "type": "teoric",
+  "topic": "t16",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Segons la legislació d’expropiació forçosa, què és el preu just?",
+  "options": [
+   "El preu que fixa l'Administració de forma unilateral amb motiu de l’expropiació.",
+   "El preu que s'acorda entre l'expropiant i l'expropiat.",
+   "La indemnització econòmica que rep l'expropiat, com a garantia patrimonial per la pèrdua del bé o dret expropiat.",
+   "El valor de mercat del bé o dret expropiat."
+  ],
+  "answer": 2,
+  "explanation": "D’acord amb la Llei d’Expropiació Forçosa, el preu just és la indemnització econòmica que rep l'expropiat per la pèrdua del bé o dret expropiat, i ha de ser justa i compensar la pèrdua del bé o dret.",
+  "source": "Simulacre teòric 5 · pregunta 20",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-21",
+  "type": "teoric",
+  "topic": "t17",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria pressupostària, s’entén per aplicacions de crèdit:",
+  "options": [
+   "Aplicar als crèdits del departament (principal) les despeses que excedeixen el pressupost de l’entitat (agent).",
+   "Aplicar al romanent de tresoreria els crèdits d’exercicis anteriors.",
+   "Aplicar al pressupost de l’exercici en curs els compromisos de despeses degudament contrets en exercicis anteriors que per causes justificades no s'hagin pogut reconèixer.",
+   "Aplicar despeses no financeres a despeses financeres."
+  ],
+  "answer": 2,
+  "explanation": "Segons l’article 38.2.b) del Decret legislatiu 3/2002, de 24 de desembre, pel qual s'aprova el Text refós de la Llei de finances públiques de Catalunya: “No obstant, s'aplicaran als crèdits del pressupost vigent, en el moment d'expedició dels seus manaments de pagament, les obligacions següents: b) Les derivades de compromisos de despeses degudament contrets en exercicis anteriors que per causes justificades no s'hagin pogut reconèixer.”.",
+  "source": "Simulacre teòric 5 · pregunta 21",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-22",
+  "type": "teoric",
+  "topic": "t18",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "La Intervenció General té encomanades 3 funcions específiques a desenvolupar, que són:",
+  "options": [
+   "Ser el centre del control del mercat de valors, el centre de les entitats de crèdits i el centre de la política econòmica.",
+   "Ser el centre de control intern, el centre directiu de la comptabilitat pública i el centre de control del crèdit de l’Administració de la Generalitat.",
+   "Ser el centre de control intern, el centre directiu de la comptabilitat pública i el centre de control financer de l’Administració de la Generalitat.",
+   "Ser el centre de control del patrimoni, el centre directiu de la comptabilitat pública i el centre de control financer de l’Administració de la Generalitat."
+  ],
+  "answer": 2,
+  "explanation": "El Decret 133/1985, de 25 d'abril, de Reglament de la funció interventora, en l’article 2 disposa que: “La Intervenció General de l'Administració de la Generalitat, que actua amb plena autonomia respecte els òrgans i entitats subjectes a la seva fiscalització, té la triple funció d'ésser: a) El centre de control intern de l'Administració de la Generalitat. b) El centre directiu de la comptabilitat pública de l'Administració de la Generalitat. c) El centre de control financer intern”.",
+  "source": "Simulacre teòric 5 · pregunta 22",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-23",
+  "type": "teoric",
+  "topic": "t19",
+  "level": "MASTER",
+  "context": "",
+  "question": "En relació amb la Comissió Tècnica de la Funció Pública, assenyala l’afirmació incorrecta:",
+  "options": [
+   "La presideix la persona titular del departament competent en matèria de funció pública.",
+   "Són vocals nats les persones titulars de les secretaries generals de tots els departaments.",
+   "La persona titular de la secretaria general del departament competent en funció pública exerceix les funcions de secretaria de la Comissió.",
+   "Totes les respostes són correctes."
+  ],
+  "answer": 2,
+  "explanation": "Les funcions de secretaria de la Comissió les exerceix la personat titular de la direcció general competent en matèria d’ocupació pública, és a dir de la DGFP (Decret 74/2024).",
+  "source": "Simulacre teòric 5 · pregunta 23",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-24",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En matèria de personal, d’acord amb la Instrucció 2/2025 sobre mesures aplicables en situacions d’emergència amb restriccions de mobilitat, assenyala l’afirmació correcta:",
+  "options": [
+   "El personal que presta serveis essencials està sempre obligat a prestar serveis presencials, sense excepcions.",
+   "El personal no essencial queda exempt de prestar serveis en qualsevol cas, sense possibilitat de teletreball ni d’encàrrecs puntuals.",
+   "El personal essencial amb menors de 14 anys al seu càrrec pot gaudir automàticament d’un permís per deures inexcusables sense necessitat d’autorització.",
+   "El personal no essencial no està obligat a desplaçar-se al centre de treball i pot quedar en situació de permís per deures inexcusables si no es pot establir teletreball."
+  ],
+  "answer": 3,
+  "explanation": "La Instrucció 2/2025 estableix que el personal no essencial no té obligació de desplaçar- se, pot teletreballar si és possible i, en cas contrari, resta en permís per deures inexcusables.",
+  "source": "Simulacre teòric 5 · pregunta 24",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-25",
+  "type": "teoric",
+  "topic": "t20",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "En relació amb la distinció entre permís i llicència, assenyala l’opció més correcta:",
+  "options": [
+   "Ambdós conceptes són equivalents i intercanviables jurídicament.",
+   "Els permisos tenen una durada superior i caràcter no retribuït generalitzat.",
+   "Les llicències són sempre obligatòries per a l’Administració.",
+   "Les llicències solen implicar períodes més llargs i un règim jurídic diferenciat, sovint sense retribució."
+  ],
+  "answer": 3,
+  "explanation": "Les llicències acostumen a comportar períodes més llargs i un règim jurídic diferenciat, sovint sense retribució, mentre que els permisos són més breus i retribuïts, segons l’article 48 de l’EBEP i el Decret 56/2008, de règim jurídic del personal de l’Administració de la Generalitat de Catalunya, que desenvolupa de manera autonòmica la regulació de permisos i llicències per al personal al servei de la Generalitat.",
+  "source": "Simulacre teòric 5 · pregunta 25",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-26",
+  "type": "teoric",
+  "topic": "t21",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "Les indemnitzacions per raó del servei tenen per finalitat:",
+  "options": [
+   "Retribuir el rendiment laboral.",
+   "Compensar les despeses derivades del servei.",
+   "Retribuir la responsabilitat del lloc.",
+   "Retribuir l’antiguitat."
+  ],
+  "answer": 1,
+  "explanation": "Compensen despeses com dietes, desplaçaments o allotjament (art. 2 Decret 138/2008).",
+  "source": "Simulacre teòric 5 · pregunta 26",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-27",
+  "type": "teoric",
+  "topic": "t02",
+  "level": "MEDIUM",
+  "context": "",
+  "question": "Quin dels següents aspectes descriu correctament el nou sistema d’avaluació dels empleats públics de la Generalitat de Catalunya?",
+  "options": [
+   "És un sistema quinquennal que avalua només l’assoliment d’objectius individuals, sense valorar competències professionals.",
+   "És un sistema anual que combina avaluació de competències (360º) i assoliment d’objectius individuals i col·lectius.",
+   "Avalua únicament les competències professionals i personals mitjançant informes del superior jeràrquic directe.",
+   "Aplica només als funcionaris interins, excloent el personal laboral de l’Administració."
+  ],
+  "answer": 1,
+  "explanation": "El nou sistema d’avaluació anual de la Generalitat combina avaluació 360º de competències i avaluació d’objectius individuals i col·lectius, segons Acord MEPAGC 31/01/2024 i ratificat pel Govern 12/03/2024.",
+  "source": "Simulacre teòric 5 · pregunta 27",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-28",
+  "type": "teoric",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de situacions administratives del personal funcionari, el reingrés al servei actiu implica:",
+  "options": [
+   "Incorporació automàtica al mateix lloc.",
+   "Retorn des d’una altra situació administrativa.",
+   "Nova relació jurídica.",
+   "Finalització de la relació de servei."
+  ],
+  "answer": 1,
+  "explanation": "El reingrés al servei actiu implica retorn des d’una altra situació administrativa sense crear nova relació ni garantir automàticament el mateix lloc, segons art. 91 del TREBEP.",
+  "source": "Simulacre teòric 5 · pregunta 28",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-29",
+  "type": "teoric",
+  "topic": "t22",
+  "level": "PRINCIPIANTE",
+  "context": "",
+  "question": "En matèria de règim disciplinari del personal funcionari, durant la suspensió de funcions..",
+  "options": [
+   "Es manté la prestació normal.",
+   "Es produeix interrupció temporal del servei.",
+   "Es canvia automàticament de lloc.",
+   "S’extingeix la relació."
+  ],
+  "answer": 1,
+  "explanation": "Durant la suspensió de funcions hi ha interrupció temporal del servei sense extinció de la relació, segons art. 90 de l’EBEP.",
+  "source": "Simulacre teòric 5 · pregunta 29",
+  "origin": "model",
+  "status": "revisada"
+ },
+ {
+  "id": "T-M5-30",
+  "type": "teoric",
+  "topic": "t23",
+  "level": "MASTER",
+  "context": "",
+  "question": "Segons el règim jurídic dels Delegats de Prevenció, quin cercle de competències implica directament una funció de vigilància i control sobre el compliment de la normativa preventiva, exercida amb accés a informació, documents i observació directa del centre de treball?",
+  "options": [
+   "Supervisar la gestió econòmica del departament de prevenció, revisant pressupostos de compra d’equips de protecció individual i decidint sobre la seva adjudicació, com a mecanisme per assegurar que les inversions siguin suficients.",
+   "Participar activament en les avaluacions tècniques del medi ambient laboral, acompanyant tant personal inspector com tècnics preventius acreditats, revisant documentació rellevant i visitant zones de treball per detectar riscos, tot mantenint les limitacions d’accés a dades sanitàries de caràcter personal.",
+   "Decidir unilateralment sobre la paralització de l’activitat productiva, procedint a ordenar la suspensió del treball en qualsevol cas en què considerin que existeix un risc, sense necessitat d’acord col·legiat amb altres representants ni comunicació a l’autoritat laboral.",
+   "Imposar sancions disciplinàries al personal que incompleixi mesures de seguretat, aplicant directament criteris correctors sense intervenció de l’empresari ni de l’òrgan disciplinari corresponent."
+  ],
+  "answer": 2,
+  "explanation": "Les facultats de vigilància i control dels Delegats de Prevenció, descrites a la Llei 31/1995, inclouen l’acompanyament d’inspeccions, l’accés documentat a informació sobre condicions de treball i la realització de visites, sempre respectant les restriccions en matèria de dades de salut, d’acord amb els principis i garanties establerts a la normativa preventiva.",
+  "source": "Simulacre teòric 5 · pregunta 30",
+  "origin": "model",
+  "status": "revisada"
+ }
+]

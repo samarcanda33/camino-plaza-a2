@@ -1,0 +1,14 @@
+name: Valida el banc de preguntes
+on:
+  push:
+    paths: ["content/**", "data/**", "tools/**"]
+  pull_request:
+jobs:
+  valida:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Comprova que totes les preguntes tenen el format correcte
+        run: python3 tools/build.py --check

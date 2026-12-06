@@ -15,6 +15,21 @@ const channelCard = () => `<a class="btn secondary channel" href="${CHANNEL.url}
   ${bank.playlist() ? `<a class="btn secondary channel" href="${bank.playlist()}" target="_blank" rel="noopener">
   <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="var(--primary)"/><path d="M6 9h7M6 12h7M6 15h4M15 11l4 2.5-4 2.5z" stroke="#fff" stroke-width="1.6" fill="#fff" stroke-linecap="round"/></svg>
   <span class="grow">Vídeos del temari<small>Un vídeo per a cada tema de la part específica</small></span>↗</a>` : ""}`;
+// Comptador de visites (servei gratuït Abacus, sense registre ni galetes). Compta una visita per sessió.
+const COUNTER = "https://abacus.jasoncameron.dev/%s/camino-plaza-a2-samarcanda33/visites";
+let visitCount = (() => { try { return +localStorage.getItem("cap.visites") || 0; } catch { return 0; } })();
+const visitsHtml = () => `<p class="muted small center visits" id="visits"${visitCount ? "" : " hidden"}>👀 <b>${visitCount.toLocaleString("ca-ES")}</b> visites a l'app</p>`;
+function loadVisits() {
+  let first = true;
+  try { first = !sessionStorage.getItem("cap.visit"); sessionStorage.setItem("cap.visit", "1"); } catch {}
+  fetch(COUNTER.replace("%s", first ? "hit" : "get"), { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d || !Number.isFinite(d.value)) return;
+    visitCount = d.value;
+    try { localStorage.setItem("cap.visites", String(visitCount)); } catch {}
+    const el = document.getElementById("visits");
+    if (el) el.outerHTML = visitsHtml();
+  }).catch(() => {});
+}
 // Enllaços als vídeos del canal per a cada tema (definits a data/topics.json)
 const videoLinks = topicId => (bank.topic(topicId)?.videos || []).map(v =>
   `<a class="video-link" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.youtube)}" target="_blank" rel="noopener">
@@ -64,7 +79,8 @@ function viewProfiles() {
       <input type="file" id="imp" accept="application/json,.json" hidden>
       ${channelCard()}
     </div>
-    <p class="muted small center" style="margin-top:16px">Les dades es guarden només en aquest mòbil. Pots exportar-les des del teu perfil.</p>`);
+    <p class="muted small center" style="margin-top:16px">Les dades es guarden només en aquest mòbil. Pots exportar-les des del teu perfil.</p>
+    ${visitsHtml()}`);
   $app.querySelectorAll(".profile").forEach(b => b.onclick = () => login(b.dataset.id));
   $app.querySelector("#imp").onchange = importFile;
 }
@@ -134,7 +150,8 @@ function viewHome(p) {
       <a class="btn secondary" href="#/historial"><span class="grow">Historial de tests<small>Revisa qualsevol test anterior</small></span>›</a>
       ${channelCard()}
     </div>
-    <p class="muted small center" style="margin-top:16px">Banc actual: ${bank.available("teoric", [], bank.LEVELS)} preguntes teòriques i ${bank.available("practic", [], bank.LEVELS)} pràctiques.</p>`);
+    <p class="muted small center" style="margin-top:16px">Banc actual: ${bank.available("teoric", [], bank.LEVELS)} preguntes teòriques i ${bank.available("practic", [], bank.LEVELS)} pràctiques.</p>
+    ${visitsHtml()}`);
 }
 
 // ---------------------------------------------------------------- Configuració del test
@@ -512,6 +529,7 @@ document.getElementById("btn-back").onclick = () => history.length > 1 ? history
 document.getElementById("btn-profile").onclick = () => go("#/perfil");
 window.addEventListener("hashchange", route);
 applyTheme();
+loadVisits();
 bank.init().then(route).catch(e => {
   $app.innerHTML = `<div class="card"><h2>No s'han pogut carregar les preguntes</h2><p class="muted">Comprova la connexió i torna-ho a provar.</p><p class="small muted">${esc(e.message)}</p></div>`;
 });
